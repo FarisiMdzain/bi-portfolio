@@ -1,0 +1,26 @@
+name: build-and-reconcile
+
+# Rebuilds every dataset, model and dashboard feed from scratch and runs the
+# reconciliation tests on each push. A failing data-quality BLOCKER or a
+# number that does not reconcile fails the build.
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Build all projects and run reconciliation tests
+        run: python run_all.py
+      - name: Upload MI packs and health reports
+        uses: actions/upload-artifact@v4
+        with:
+          name: mi-reports
+          path: projects/*/reports/*.md
