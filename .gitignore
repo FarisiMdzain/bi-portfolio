@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+projects/02-iam-access-controls-mi/data/warehouse/
+.DS_Store
+.venv/
