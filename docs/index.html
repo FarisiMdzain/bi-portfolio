@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Muhammad Farisi | BI, ISMS &amp; Controls Reporting Portfolio</title>
+<meta name="description" content="BI portfolio: IAM controls reporting, MicroStrategy-style semantic layer, cube refresh operations and metrics governance.">
+<link rel="stylesheet" href="assets/style.css">
+<style>
+  .hero { display: grid; grid-template-columns: 1.5fr 1fr; gap: 24px; margin: 32px 0 20px; align-items: start; }
+  @media (max-width: 980px) { .hero { grid-template-columns: 1fr; } }
+  .hero h1 { font-size: 32px; line-height: 1.15; margin: 0 0 8px; letter-spacing: -.02em; }
+  .hero .role { font-size: 16px; color: var(--accent); font-weight: 600; margin-bottom: 14px; }
+  .hero p { color: var(--text-secondary); font-size: 15px; margin: 0 0 12px; max-width: 680px; }
+  .chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+  .chip { font-size: 12px; border: 1px solid var(--border); background: var(--surface-1); border-radius: 999px; padding: 3px 10px; }
+  .proj h3 { margin: 4px 0 6px; font-size: 17px; }
+  .proj .num { font-size: 12px; font-weight: 700; color: var(--accent); letter-spacing: .06em; }
+  .proj p { color: var(--text-secondary); margin: 0 0 10px; }
+  .proj ul { margin: 0 0 12px; padding-left: 18px; }
+  .proj li { margin-bottom: 4px; }
+  .links { display: flex; gap: 10px; flex-wrap: wrap; }
+  .btn { text-decoration: none; font-weight: 600; font-size: 13px; padding: 7px 12px; border-radius: 8px; border: 1px solid var(--border); background: var(--surface-1); color: var(--text-primary); }
+  .btn.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+  h2.section { font-size: 18px; margin: 28px 0 12px; }
+  .facts div { display: flex; justify-content: space-between; gap: 12px; padding: 7px 0; border-bottom: 1px solid var(--border); font-size: 13px; }
+  .facts div span:first-child { color: var(--text-secondary); }
+  .facts div span:last-child { text-align: right; font-weight: 500; }
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <div class="brand">Farisi Zain <small>BI Portfolio</small></div>
+  <nav class="tabs" aria-label="Dashboards"></nav>
+  <button id="theme" type="button" aria-label="Toggle dark mode">◐ Theme</button>
+</div></header>
+
+<main class="wrap">
+  <section class="hero">
+    <div>
+      <h1>Muhammad Farisi bin Md Zain</h1>
+      <div class="role">Business Intelligence · ISMS &amp; Controls Reporting · Kuala Lumpur</div>
+      <p>I build reporting that holds up under audit. I am an <b>ISO/IEC 27001:2022 Lead Auditor</b> who runs ISMS
+        reporting and builds management dashboards for the Operations Division at PUNB. I treat every report the way an
+        auditor tests it: one definition per metric, validation before every publish, and an exception list that names the owner and the next action.</p>
+      <p>This portfolio uses <b>synthetic data</b> and PUNB Operations Division Dept/Unit codes. It shows the work a
+        BI Analyst does in an IAM and controls function: <b>ISMS and IAM reporting</b>, <b>cube refresh operations</b> and <b>metrics governance</b>.</p>
+      <div class="chips">
+        <span class="chip">SQL</span><span class="chip">Python</span><span class="chip">MicroStrategy semantic design</span>
+        <span class="chip">Power BI (certified)</span><span class="chip">Power Query / Excel</span><span class="chip">ISO 27001 Lead Auditor</span>
+        <span class="chip">ISMS metrics · CAPA · change management</span><span class="chip">IAM: JML, recertification, SoD, PAM</span>
+        <span class="chip">ServiceNow · OneCert · CMDB data</span>
+      </div>
+    </div>
+    <div class="card facts">
+      <h2 style="font-size:15px;margin:0 0 6px">At a glance</h2>
+      <div><span>Current</span><span>Executive, Operations Division, PUNB<br>BI, ISMS reporting &amp; ISO 27001 compliance</span></div>
+      <div><span>Before</span><span>Quality Engineer, Samsung Electronics (M)<br>Assistant Engineer, BESI APAC</span></div>
+      <div><span>Education</span><span>B.Eng (Hons) Mechanical, UTeM</span></div>
+      <div><span>Certifications</span><span>Google Data Analytics · Power BI<br>SIRIM ISO/IEC 27001:2022 Lead Auditor</span></div>
+      <div><span>In progress</span><span>AWS re/Start (data analytics, cybersecurity)</span></div>
+      <div><span>Languages</span><span>Malay, English</span></div>
+    </div>
+  </section>
+
+  <h2 class="section">Projects</h2>
+  <section class="grid">
+    <div class="card span-6 proj">
+      <div class="num">PROJECT 01 · ISMS</div>
+      <h3>ISMS Compliance &amp; Security Metrics MI</h3>
+      <p>ISO/IEC 27001 clause 9.1 reporting from one single-source workbook, updated by the 15th.</p>
+      <ul>
+        <li>8 governed security metrics (Annex A mapped) with owner Dept/Unit, target and RAG</li>
+        <li>Reporting discipline tracked as a KPI: submissions by the 15th, routine activities on time</li>
+        <li>CAPA from SIRIM and internal audits, ServiceNow-style change requests, IS awareness</li>
+        <li>Versioned metric change (SM-03 → supplier evaluation, A.5.22) and an auto-generated Management Review pack</li>
+      </ul>
+      <div class="links"><a class="btn primary" href="isms.html">Open dashboard</a>
+        <a class="btn" href="https://github.com/FarisiMdzain/bi-portfolio/tree/main/projects/01-isms-compliance-mi">Code</a></div>
+    </div>
+    <div class="card span-6 proj">
+      <div class="num">PROJECT 02 · IAM</div>
+      <h3>IAM Access Controls MI</h3>
+      <p>Access-control monitoring (A.5.15–A.5.18, A.8.2) across OD Dept/Units and PUNB-style systems.</p>
+      <ul>
+        <li>Leaver revocation, orphaned accounts, request SLA, recertification, privileged access, SoD</li>
+        <li>Joins HR, CMDB, ServiceNow and OneCert-style extracts</li>
+        <li>Data-quality gate. A BLOCKER failure stops the publish</li>
+        <li>MicroStrategy design: attributes, metrics, Intelligent Cubes, security filters</li>
+      </ul>
+      <div class="links"><a class="btn primary" href="iam.html">Open dashboard</a>
+        <a class="btn" href="https://github.com/FarisiMdzain/bi-portfolio/tree/main/projects/02-iam-access-controls-mi">Code</a></div>
+    </div>
+    <div class="card span-6 proj">
+      <div class="num">PROJECT 03 · BI OPERATIONS</div>
+      <h3>BI Refresh Operations Monitor</h3>
+      <p>The 07:00 check behind "monitor cube refreshes and troubleshoot failures".</p>
+      <ul>
+        <li>On-time publish against the 07:30 SLA, first-time success rate, mean time to recover</li>
+        <li>Catches <b>silent failures</b> (row-count drift) and <b>duration creep</b></li>
+        <li>Data-contract validator for manual uploads. Triage runbook. mstrio-py adapter</li>
+      </ul>
+      <div class="links"><a class="btn primary" href="refresh.html">Open dashboard</a>
+        <a class="btn" href="https://github.com/FarisiMdzain/bi-portfolio/tree/main/projects/03-bi-refresh-ops-monitor">Code</a></div>
+    </div>
+    <div class="card span-6 proj">
+      <div class="num">PROJECT 04 · MANAGEMENT REPORTING</div>
+      <h3>OD Budget &amp; Initiative Tracker</h3>
+      <p>Based on the OD dashboard I built for senior management in my current role.</p>
+      <ul>
+        <li>ADAM procurement export kept untouched. PO-to-initiative mapping held in a separate governed table</li>
+        <li>Budget vs committed vs paid by Dept/Unit, RAG against planned progress</li>
+        <li>Reconciliation: unmapped POs must be zero before sign-off</li>
+      </ul>
+      <div class="links"><a class="btn primary" href="budget.html">Open dashboard</a>
+        <a class="btn" href="https://github.com/FarisiMdzain/bi-portfolio/tree/main/projects/04-od-budget-initiative-tracker">Code</a></div>
+    </div>
+  </section>
+
+  <h2 class="section">How this maps to the role</h2>
+  <section class="card" style="margin-bottom:16px">
+    <table class="data">
+      <thead><tr><th>Role requirement</th><th>Where it is shown</th></tr></thead>
+      <tbody>
+        <tr><td>Build and maintain IAM reporting solutions</td><td class="wraptext">Project 02: SQL model, KPI views, dashboard, MI pack. Project 01: user access review metric (SM-04, A.5.18)</td></tr>
+        <tr><td>Collate, validate and report metrics for governance</td><td class="wraptext">Project 01: metric catalogue with owners and targets, validation of owner submissions, versioned metric changes, Management Review pack</td></tr>
+        <tr><td>Refresh and publish dashboards; manual data uploads</td><td class="wraptext">Project 03: refresh monitor, upload validator, runbook. Projects 01 and 02: publish pipelines that stop on a BLOCKER</td></tr>
+        <tr><td>Monitor MicroStrategy cube refreshes and schedules, troubleshoot failures</td><td class="wraptext">Project 03: SLA tracking, failure pareto, row-drift detection, mstrio-py re-publish</td></tr>
+        <tr><td>MicroStrategy development and administration</td><td class="wraptext"><code>semantic_layer.md</code>: schema objects, metric syntax, IAM and ISMS cubes, security filters, subscriptions</td></tr>
+        <tr><td>Data integration: ServiceNow, OneCert, CMDB</td><td class="wraptext">Project 02 joins all three with the HR feed. Project 01 uses ServiceNow-style change records</td></tr>
+        <tr><td>Governance reporting and business communication</td><td class="wraptext">Management Review pack (clause 9.3), IAM MI pack, refresh health report, hold and resolution notices</td></tr>
+      </tbody>
+    </table>
+    <p class="note" style="margin:10px 0 0">New to the abbreviations? See the <a href="glossary.html">Abbreviations</a> tab. To publish, run or present this portfolio, see the <a href="guide.html">Guide</a>. One-page overview: <a href="https://github.com/FarisiMdzain/bi-portfolio/blob/main/EXECUTIVE_SUMMARY.md">Executive Summary</a>.</p>
+  </section>
+  <footer>All data in this portfolio is synthetic. Dept/Unit codes and system names are used for context only. No real records, people, vendors or figures.</footer>
+</main>
+<script src="assets/charts.js"></script>
+<script src="assets/nav.js"></script>
+<script>Kit.initTheme();</script>
+</body>
+</html>
