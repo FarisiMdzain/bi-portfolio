@@ -1,0 +1,125 @@
+po_number,po_line,po_date,vendor,description,line_value_rm,gr_value_rm,paid_value_rm
+4500100014,10,2026-02-22,Vendor B Sdn Bhd,ISMS Document Review & Standardisation - item 1,11008.52,11008.52,10851.88
+4500100014,20,2026-02-22,Vendor M Sdn Bhd,ISMS Document Review & Standardisation - item 2,11008.52,11008.52,10851.88
+4500100014,30,2026-02-22,Vendor K Sdn Bhd,ISMS Document Review & Standardisation - item 3,11008.52,11008.52,10851.88
+4500100014,40,2026-02-22,Vendor H Sdn Bhd,ISMS Document Review & Standardisation - item 4,11008.52,11008.52,10851.88
+4500100027,10,2026-01-12,Vendor D Sdn Bhd,ISMS Document Review & Standardisation - item 1,53364.06,53074.65,52604.75
+4500100045,10,2026-01-20,Vendor K Sdn Bhd,ISMS Document Review & Standardisation - item 1,16546.88,16546.88,16311.44
+4500100045,20,2026-01-20,Vendor J Sdn Bhd,ISMS Document Review & Standardisation - item 2,16546.88,16546.88,16311.44
+4500100045,30,2026-01-20,Vendor E Sdn Bhd,ISMS Document Review & Standardisation - item 3,16546.88,16546.88,16311.44
+4500100045,40,2026-01-20,Vendor L Sdn Bhd,ISMS Document Review & Standardisation - item 4,16546.88,16546.88,16311.44
+4500100054,10,2026-07-29,Vendor G Sdn Bhd,BCM Simulation Exercise - item 1,15611.58,15611.58,15611.58
+4500100061,10,2026-01-13,Vendor A Sdn Bhd,BCM Simulation Exercise - item 1,25701.6,25701.6,25701.6
+4500100094,10,2026-07-16,Vendor K Sdn Bhd,BCM Simulation Exercise - item 1,7364.74,7364.74,7364.74
+4500100094,20,2026-07-16,Vendor N Sdn Bhd,BCM Simulation Exercise - item 2,7364.74,7364.74,7364.74
+4500100094,30,2026-07-16,Vendor F Sdn Bhd,BCM Simulation Exercise - item 3,7364.74,7364.74,7364.74
+4500100094,40,2026-07-16,Vendor F Sdn Bhd,BCM Simulation Exercise - item 4,7364.74,7364.74,7364.74
+4500100097,10,2026-08-02,Vendor M Sdn Bhd,BCM Simulation Exercise - item 1,31119.36,31119.36,31119.36
+4500100124,10,2026-03-05,Vendor D Sdn Bhd,Security Log Monitoring Service - item 1,19970.06,19970.06,19970.06
+4500100124,20,2026-03-05,Vendor P Sdn Bhd,Security Log Monitoring Service - item 2,19970.06,19970.06,19970.06
+4500100124,30,2026-03-05,Vendor N Sdn Bhd,Security Log Monitoring Service - item 3,19970.06,19970.06,19970.06
+4500100124,40,2026-03-05,Vendor A Sdn Bhd,Security Log Monitoring Service - item 4,19970.06,19970.06,19970.06
+4500100140,10,2026-04-10,Vendor K Sdn Bhd,Security Log Monitoring Service - item 1,31713.09,31713.09,31713.09
+4500100140,20,2026-04-10,Vendor B Sdn Bhd,Security Log Monitoring Service - item 2,31713.09,31713.09,31713.09
+4500100140,30,2026-04-10,Vendor C Sdn Bhd,Security Log Monitoring Service - item 3,31713.09,31713.09,31713.09
+4500100140,40,2026-04-10,Vendor E Sdn Bhd,Security Log Monitoring Service - item 4,31713.09,31713.09,31713.09
+4500100143,10,2026-06-22,Vendor B Sdn Bhd,Security Log Monitoring Service - item 1,51928.17,51928.17,51928.17
+4500100143,20,2026-06-22,Vendor K Sdn Bhd,Security Log Monitoring Service - item 2,51928.17,51928.17,51928.17
+4500100143,30,2026-06-22,Vendor A Sdn Bhd,Security Log Monitoring Service - item 3,51928.17,51928.17,51928.17
+4500100158,10,2026-03-27,Vendor G Sdn Bhd,ISO/IEC 27001 Surveillance Audit - item 1,2881.25,2881.25,2881.25
+4500100158,20,2026-03-27,Vendor K Sdn Bhd,ISO/IEC 27001 Surveillance Audit - item 2,2881.25,2881.25,2881.25
+4500100166,10,2026-08-08,Vendor A Sdn Bhd,ISO/IEC 27001 Surveillance Audit - item 1,6262.62,6262.62,6262.62
+4500100201,10,2026-05-15,Vendor G Sdn Bhd,ISO/IEC 27001 Surveillance Audit - item 1,3712.35,3712.35,3712.35
+4500100201,20,2026-05-15,Vendor P Sdn Bhd,ISO/IEC 27001 Surveillance Audit - item 2,3712.35,3712.35,3712.35
+4500100235,10,2026-06-04,Vendor B Sdn Bhd,ISO/IEC 27001 Surveillance Audit - item 1,8665.16,8665.16,8665.16
+4500100235,20,2026-06-04,Vendor H Sdn Bhd,ISO/IEC 27001 Surveillance Audit - item 2,8665.16,8665.16,8665.16
+4500100273,10,2026-02-11,Vendor D Sdn Bhd,ISO/IEC 27001 Surveillance Audit - item 1,6303.29,6303.29,6303.29
+4500100273,20,2026-02-11,Vendor B Sdn Bhd,ISO/IEC 27001 Surveillance Audit - item 2,6303.29,6303.29,6303.29
+4500100273,30,2026-02-11,Vendor H Sdn Bhd,ISO/IEC 27001 Surveillance Audit - item 3,6303.29,6303.29,6303.29
+4500100309,10,2026-03-17,Vendor H Sdn Bhd,HIRARC Review & Safety Training - item 1,12502.96,12502.96,12502.96
+4500100334,10,2026-06-13,Vendor L Sdn Bhd,HIRARC Review & Safety Training - item 1,16013.62,16013.62,16013.62
+4500100341,10,2026-09-08,Vendor F Sdn Bhd,HIRARC Review & Safety Training - item 1,17357.13,17357.13,17357.13
+4500100374,10,2026-02-13,Vendor A Sdn Bhd,Core Network Refresh - item 1,106222.44,106222.44,102106.32
+4500100374,20,2026-02-13,Vendor K Sdn Bhd,Core Network Refresh - item 2,106222.44,106222.44,102106.32
+4500100374,30,2026-02-13,Vendor L Sdn Bhd,Core Network Refresh - item 3,106222.44,102328.9,102106.32
+4500100374,40,2026-02-13,Vendor K Sdn Bhd,Core Network Refresh - item 4,106222.44,106222.44,102106.32
+4500100377,10,2026-02-10,Vendor B Sdn Bhd,Core Network Refresh - item 1,779912.5,759884.64,749690.89
+4500100396,10,2026-08-06,Vendor M Sdn Bhd,Core Network Refresh - item 1,292606.25,292606.25,281267.76
+4500100396,20,2026-08-06,Vendor H Sdn Bhd,Core Network Refresh - item 2,292606.25,292606.25,281267.76
+4500100396,30,2026-08-06,Vendor P Sdn Bhd,Core Network Refresh - item 3,292606.25,292606.25,281267.76
+4500100430,10,2026-05-15,Vendor C Sdn Bhd,Endpoint Security (EDR) Upgrade - item 1,318849.42,283128.13,268318.89
+4500100445,10,2026-04-01,Vendor H Sdn Bhd,Endpoint Security (EDR) Upgrade - item 1,124780.38,115400.85,105005.47
+4500100445,20,2026-04-01,Vendor D Sdn Bhd,Endpoint Security (EDR) Upgrade - item 2,124780.38,112854.28,105005.47
+4500100445,30,2026-04-01,Vendor L Sdn Bhd,Endpoint Security (EDR) Upgrade - item 3,124780.38,110155.37,105005.47
+4500100479,10,2026-07-03,Vendor E Sdn Bhd,Microsoft 365 Licence Renewal - item 1,282073.51,282073.51,282073.51
+4500100492,10,2026-03-03,Vendor D Sdn Bhd,Microsoft 365 Licence Renewal - item 1,111187.91,111187.91,111187.91
+4500100492,20,2026-03-03,Vendor G Sdn Bhd,Microsoft 365 Licence Renewal - item 2,111187.91,111187.91,111187.91
+4500100492,30,2026-03-03,Vendor H Sdn Bhd,Microsoft 365 Licence Renewal - item 3,111187.91,111187.91,111187.91
+4500100492,40,2026-03-03,Vendor M Sdn Bhd,Microsoft 365 Licence Renewal - item 4,111187.91,111187.91,111187.91
+4500100523,10,2026-06-18,Vendor E Sdn Bhd,Microsoft 365 Licence Renewal - item 1,685299.49,685299.49,685299.49
+4500100538,10,2026-01-17,Vendor C Sdn Bhd,e-ORI Enhancement Phase 2 - item 1,471128.95,355534.34,343308.66
+4500100538,20,2026-01-17,Vendor L Sdn Bhd,e-ORI Enhancement Phase 2 - item 2,471128.95,384343.35,343308.66
+4500100538,30,2026-01-17,Vendor B Sdn Bhd,e-ORI Enhancement Phase 2 - item 3,471128.95,349246.43,343308.66
+4500100575,10,2026-07-12,Vendor D Sdn Bhd,e-ORI Enhancement Phase 2 - item 1,1986353.62,1596057.87,1447443.21
+4500100611,10,2026-09-18,Vendor N Sdn Bhd,Brand Awareness Campaign - item 1,90812.47,78438.24,74066.3
+4500100611,20,2026-09-18,Vendor D Sdn Bhd,Brand Awareness Campaign - item 2,90812.47,81840.93,74066.3
+4500100619,10,2026-08-03,Vendor H Sdn Bhd,Brand Awareness Campaign - item 1,52830.32,43927.84,43088.2
+4500100619,20,2026-08-03,Vendor A Sdn Bhd,Brand Awareness Campaign - item 2,52830.32,44360.66,43088.2
+4500100619,30,2026-08-03,Vendor K Sdn Bhd,Brand Awareness Campaign - item 3,52830.32,45523.56,43088.2
+4500100619,40,2026-08-03,Vendor J Sdn Bhd,Brand Awareness Campaign - item 4,52830.32,47306.58,43088.2
+4500100643,10,2026-08-30,Vendor D Sdn Bhd,Brand Awareness Campaign - item 1,117863.64,105520.79,96129.12
+4500100643,20,2026-08-30,Vendor P Sdn Bhd,Brand Awareness Campaign - item 2,117863.64,97556.13,96129.12
+4500100643,30,2026-08-30,Vendor L Sdn Bhd,Brand Awareness Campaign - item 3,117863.64,107929.15,96129.12
+4500100648,10,2026-08-18,Vendor N Sdn Bhd,Media Monitoring Service - item 1,6194.77,6194.77,5790.43
+4500100648,20,2026-08-18,Vendor A Sdn Bhd,Media Monitoring Service - item 2,6194.77,6029.51,5790.43
+4500100648,30,2026-08-18,Vendor P Sdn Bhd,Media Monitoring Service - item 3,6194.77,5980.03,5790.43
+4500100655,10,2026-08-12,Vendor F Sdn Bhd,Media Monitoring Service - item 1,42403.51,40663.7,39635.77
+4500100666,10,2026-09-02,Vendor M Sdn Bhd,Media Monitoring Service - item 1,32946.95,32946.95,30796.45
+4500100666,20,2026-09-02,Vendor L Sdn Bhd,Media Monitoring Service - item 2,32946.95,32946.95,30796.45
+4500100697,10,2026-09-14,Vendor H Sdn Bhd,Media Monitoring Service - item 1,86551.26,86551.26,80901.92
+4500100713,10,2026-06-09,Vendor J Sdn Bhd,Entrepreneur Showcase Programme - item 1,17749.05,14618.02,12763.87
+4500100713,20,2026-06-09,Vendor H Sdn Bhd,Entrepreneur Showcase Programme - item 2,17749.05,13286.48,12763.87
+4500100728,10,2026-08-03,Vendor K Sdn Bhd,Entrepreneur Showcase Programme - item 1,40553.33,31364.23,29163.11
+4500100755,10,2026-01-19,Vendor G Sdn Bhd,Entrepreneur Showcase Programme - item 1,74297.16,57564.87,53429.3
+4500100792,10,2026-03-08,Vendor C Sdn Bhd,Entrepreneur Showcase Programme - item 1,19578.96,14276.69,14079.81
+4500100792,20,2026-03-08,Vendor J Sdn Bhd,Entrepreneur Showcase Programme - item 2,19578.96,14218.99,14079.81
+4500100792,30,2026-03-08,Vendor N Sdn Bhd,Entrepreneur Showcase Programme - item 3,19578.96,15049.07,14079.81
+4500100792,40,2026-03-08,Vendor E Sdn Bhd,Entrepreneur Showcase Programme - item 4,19578.96,16030.04,14079.81
+4500100796,10,2026-01-23,Vendor A Sdn Bhd,Office Space Renovation - item 1,61081.11,47507.51,46424.46
+4500100796,20,2026-01-23,Vendor F Sdn Bhd,Office Space Renovation - item 2,61081.11,51208.74,46424.46
+4500100821,10,2026-05-10,Vendor M Sdn Bhd,Office Space Renovation - item 1,42288.82,32647.13,32141.46
+4500100821,20,2026-05-10,Vendor P Sdn Bhd,Office Space Renovation - item 2,42288.82,34948.55,32141.46
+4500100821,30,2026-05-10,Vendor E Sdn Bhd,Office Space Renovation - item 3,42288.82,34602.54,32141.46
+4500100821,40,2026-05-10,Vendor M Sdn Bhd,Office Space Renovation - item 4,42288.82,35601.63,32141.46
+4500100857,10,2026-08-16,Vendor G Sdn Bhd,Office Space Renovation - item 1,259112.84,208037.21,196937.72
+4500100893,10,2026-03-27,Vendor J Sdn Bhd,Office Space Renovation - item 1,176821.8,151806.78,134392.73
+4500100893,20,2026-03-27,Vendor J Sdn Bhd,Office Space Renovation - item 2,176821.8,147263.53,134392.73
+4500100909,10,2026-04-14,Vendor D Sdn Bhd,Building Maintenance Contract - item 1,87342.29,87342.29,87170.57
+4500100920,10,2026-02-19,Vendor G Sdn Bhd,Building Maintenance Contract - item 1,29166.54,29166.54,29109.2
+4500100920,20,2026-02-19,Vendor G Sdn Bhd,Building Maintenance Contract - item 2,29166.54,29166.54,29109.2
+4500100920,30,2026-02-19,Vendor M Sdn Bhd,Building Maintenance Contract - item 3,29166.54,29166.54,29109.2
+4500100931,10,2026-04-17,Vendor N Sdn Bhd,Building Maintenance Contract - item 1,47946.65,47946.65,47852.39
+4500100931,20,2026-04-17,Vendor D Sdn Bhd,Building Maintenance Contract - item 2,47946.65,47946.65,47852.39
+4500100931,30,2026-04-17,Vendor F Sdn Bhd,Building Maintenance Contract - item 3,47946.65,47946.65,47852.39
+4500100931,40,2026-04-17,Vendor F Sdn Bhd,Building Maintenance Contract - item 4,47946.65,47946.65,47852.39
+4500100941,10,2026-09-20,Vendor L Sdn Bhd,Building Maintenance Contract - item 1,65118.97,65118.97,64990.95
+4500100941,20,2026-09-20,Vendor N Sdn Bhd,Building Maintenance Contract - item 2,65118.97,65118.97,64990.95
+4500100941,30,2026-09-20,Vendor B Sdn Bhd,Building Maintenance Contract - item 3,65118.97,65118.97,64990.95
+4500100962,10,2026-02-22,Vendor L Sdn Bhd,Property Insurance Renewal - item 1,74333.6,74333.6,74333.6
+4500100994,10,2026-02-13,Vendor H Sdn Bhd,Property Insurance Renewal - item 1,198677.47,198677.47,198677.47
+4500101022,10,2026-04-14,Vendor N Sdn Bhd,Process Improvement Pilot - item 1,7763.42,4018.31,3961.97
+4500101022,20,2026-04-14,Vendor B Sdn Bhd,Process Improvement Pilot - item 2,7763.42,3971.14,3961.97
+4500101050,10,2026-04-12,Vendor E Sdn Bhd,Process Improvement Pilot - item 1,9120.65,5216.54,4654.62
+4500101050,20,2026-04-12,Vendor B Sdn Bhd,Process Improvement Pilot - item 2,9120.65,4849.78,4654.62
+4500101050,30,2026-04-12,Vendor N Sdn Bhd,Process Improvement Pilot - item 3,9120.65,5174.38,4654.62
+4500101063,10,2026-07-31,Vendor J Sdn Bhd,Process Improvement Pilot - item 1,19874.16,11506.54,10142.56
+4500101063,20,2026-07-31,Vendor N Sdn Bhd,Process Improvement Pilot - item 2,19874.16,11199.61,10142.56
+4500101069,10,2026-05-03,Vendor L Sdn Bhd,Sustainability Reporting Framework - item 1,7070.72,5453.95,4777.04
+4500101069,20,2026-05-03,Vendor D Sdn Bhd,Sustainability Reporting Framework - item 2,7070.72,4991.19,4777.04
+4500101069,30,2026-05-03,Vendor K Sdn Bhd,Sustainability Reporting Framework - item 3,7070.72,5249.79,4777.04
+4500101083,10,2026-02-13,Vendor H Sdn Bhd,Sustainability Reporting Framework - item 1,15084.52,10978.04,10191.23
+4500101083,20,2026-02-13,Vendor M Sdn Bhd,Sustainability Reporting Framework - item 2,15084.52,11173.05,10191.23
+4500101083,30,2026-02-13,Vendor G Sdn Bhd,Sustainability Reporting Framework - item 3,15084.52,10374.08,10191.23
+4500101083,40,2026-02-13,Vendor A Sdn Bhd,Sustainability Reporting Framework - item 4,15084.52,11689.47,10191.23
+4500101100,10,2026-11-21,Vendor B Sdn Bhd,Unmapped purchase - pending initiative tagging,63077.75,0,0
+4500101117,10,2026-11-21,Vendor M Sdn Bhd,Unmapped purchase - pending initiative tagging,36592.18,0,0

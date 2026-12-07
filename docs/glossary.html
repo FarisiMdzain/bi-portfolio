@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Abbreviations | Farisi BI Portfolio</title>
+<link rel="stylesheet" href="assets/style.css">
+<style>
+  .search { flex: 1; min-width: 220px; max-width: 360px; font: inherit; padding: 7px 10px; border-radius: 8px;
+    border: 1px solid var(--border); background: var(--surface-1); color: var(--text-primary); }
+  .cats button[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: #fff; }
+  .cats { display: flex; gap: 6px; flex-wrap: wrap; }
+  .tbc { color: var(--warning-text); font-weight: 600; }
+  td.abbr { font-weight: 700; white-space: nowrap; }
+  #list table.data td { white-space: normal; }
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <div class="brand">Farisi Zain <small>BI Portfolio</small></div>
+  <nav class="tabs" aria-label="Dashboards"></nav>
+  <button id="theme" type="button" aria-label="Toggle dark mode">◐ Theme</button>
+</div></header>
+<main class="wrap">
+  <div class="page-head">
+    <div>
+      <h1>Abbreviations</h1>
+      <p>Every short form used across the portfolio: PUNB Operations Division Dept/Units and systems, ISMS and ISO/IEC 27001 terms,
+        IAM, BI and MicroStrategy, and reporting terms.</p>
+    </div>
+  </div>
+  <section class="card" style="margin-bottom:16px">
+    <div class="filters" style="margin-bottom:12px">
+      <input id="q" class="search" type="search" placeholder="Search, e.g. CAPA, OPERA, cube" aria-label="Search abbreviations">
+      <div class="cats" id="cats" role="group" aria-label="Category"></div>
+    </div>
+    <div id="count" class="note" style="margin-bottom:6px"></div>
+    <div id="list"></div>
+  </section>
+  <footer>Generated from <code>tools/glossary.py</code>. Also available as <code>GLOSSARY.md</code> in the repository.</footer>
+</main>
+<script src="assets/charts.js"></script>
+<script src="assets/nav.js"></script>
+<script src="data/glossary.js"></script>
+<script>
+const G = window.GLOSSARY, cats = ["All", ...new Set(G.map(g => g.category))];
+let cat = "All";
+const catBox = document.getElementById("cats");
+cats.forEach(c => { const b = h("button", { type: "button", "aria-pressed": c === "All" }, c);
+  b.onclick = () => { cat = c; catBox.querySelectorAll("button").forEach(x => x.setAttribute("aria-pressed", x === b)); draw(); };
+  catBox.appendChild(b); });
+const q = document.getElementById("q");
+q.addEventListener("input", draw);
+function draw() {
+  const s = q.value.trim().toLowerCase();
+  const rows = G.filter(g => (cat === "All" || g.category === cat) &&
+    (!s || [g.abbr, g.full, g.note, g.category].join(" ").toLowerCase().includes(s)));
+  const t = h("table", { class: "data" }), hr = h("tr");
+  ["Abbreviation", "Full form", "Category", "Meaning in this portfolio"].forEach(x => hr.appendChild(h("th", {}, x)));
+  const th = h("thead"); th.appendChild(hr); t.appendChild(th);
+  const tb = h("tbody");
+  for (const g of rows) {
+    const tr = h("tr");
+    tr.appendChild(h("td", { class: "abbr" }, g.abbr));
+    tr.appendChild(h("td", g.full.includes("TBC") ? { class: "tbc" } : {}, g.full));
+    tr.appendChild(h("td", {}, g.category));
+    tr.appendChild(h("td", {}, g.note || "–"));
+    tb.appendChild(tr);
+  }
+  t.appendChild(tb);
+  document.getElementById("list").replaceChildren(t);
+  document.getElementById("count").textContent = `${rows.length} of ${G.length} terms`;
+}
+Kit.initTheme(); draw();
+</script>
+</body>
+</html>

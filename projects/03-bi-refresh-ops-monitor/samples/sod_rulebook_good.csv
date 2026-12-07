@@ -1,0 +1,5 @@
+rule_id,app_name,role_a,role_b,risk,risk_rating
+SOD-01,ADAM Procurement,Requisitioner,PO Approver,Self-approved purchase order,High
+SOD-02,Finance & General Ledger,Journal Maker,Journal Approver,Fraudulent journal posting,High
+SOD-03,Asset & Facilities Management,Asset Officer,Work Order Approver,Self-approved maintenance spend,Medium
+SOD-04,Financing & Collection System,Collection Officer,Restructure Checker,Unauthorised restructuring,High

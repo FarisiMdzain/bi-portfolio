@@ -1,0 +1,2729 @@
+{
+ "as_of": "2026-11-30",
+ "generated_on": "2026-12-08",
+ "synthetic_data": true,
+ "thresholds": {
+  "leaver_1day_pct": {
+   "green": 95.0,
+   "amber": 90.0,
+   "higher_is_better": true
+  },
+  "orphaned_accounts": {
+   "green": 0,
+   "amber": 5,
+   "higher_is_better": false
+  },
+  "sla_attainment_pct": {
+   "green": 90.0,
+   "amber": 80.0,
+   "higher_is_better": true
+  },
+  "recert_on_time_pct": {
+   "green": 95.0,
+   "amber": 90.0,
+   "higher_is_better": true
+  },
+  "priv_certified_pct": {
+   "green": 98.0,
+   "amber": 95.0,
+   "higher_is_better": true
+  },
+  "sod_conflicts": {
+   "green": 0,
+   "amber": 3,
+   "higher_is_better": false
+  }
+ },
+ "business_units": [
+  "AMU",
+  "CCU",
+  "EMDU",
+  "GM-OD",
+  "ICTD",
+  "OMQI",
+  "OPERA",
+  "OSH",
+  "PMU",
+  "STU"
+ ],
+ "slices": {
+  "All": {
+   "kpis": {
+    "leaver_1day_pct": {
+     "value": 80.7,
+     "rag": "Red"
+    },
+    "orphaned_accounts": {
+     "value": 14,
+     "rag": "Red"
+    },
+    "sla_attainment_pct": {
+     "value": 91.0,
+     "rag": "Green"
+    },
+    "recert_on_time_pct": {
+     "value": 94.2,
+     "rag": "Amber"
+    },
+    "priv_certified_pct": {
+     "value": 93.3,
+     "rag": "Red"
+    },
+    "sod_conflicts": {
+     "value": 8,
+     "rag": "Red"
+    }
+   },
+   "kpi_context": {
+    "leaver_grants": 176,
+    "requests": 534,
+    "median_fulfilment_hours": 33.7,
+    "last_closed_campaign": "CERT-2026-Q3",
+    "privileged_grants": 179
+   },
+   "sla_trend": [
+    {
+     "month": "2025-12",
+     "pct": 86.7,
+     "n": 30,
+     "avg_h": 39.3
+    },
+    {
+     "month": "2026-01",
+     "pct": 76.9,
+     "n": 26,
+     "avg_h": 45.9
+    },
+    {
+     "month": "2026-02",
+     "pct": 96.9,
+     "n": 32,
+     "avg_h": 34.1
+    },
+    {
+     "month": "2026-03",
+     "pct": 85.4,
+     "n": 41,
+     "avg_h": 42.5
+    },
+    {
+     "month": "2026-04",
+     "pct": 97.1,
+     "n": 35,
+     "avg_h": 35.2
+    },
+    {
+     "month": "2026-05",
+     "pct": 89.5,
+     "n": 57,
+     "avg_h": 37.3
+    },
+    {
+     "month": "2026-06",
+     "pct": 93.1,
+     "n": 58,
+     "avg_h": 37.1
+    },
+    {
+     "month": "2026-07",
+     "pct": 89.4,
+     "n": 47,
+     "avg_h": 38.7
+    },
+    {
+     "month": "2026-08",
+     "pct": 91.2,
+     "n": 68,
+     "avg_h": 32.5
+    },
+    {
+     "month": "2026-09",
+     "pct": 98.0,
+     "n": 49,
+     "avg_h": 28.5
+    },
+    {
+     "month": "2026-10",
+     "pct": 88.1,
+     "n": 42,
+     "avg_h": 35.3
+    },
+    {
+     "month": "2026-11",
+     "pct": 93.9,
+     "n": 49,
+     "avg_h": 32.0
+    }
+   ],
+   "recert": [
+    {
+     "campaign": "CERT-2026-Q1",
+     "items": 149,
+     "completion_pct": 100.0,
+     "on_time_pct": 89.3,
+     "overdue": 0,
+     "revoke_rate_pct": 7.4
+    },
+    {
+     "campaign": "CERT-2026-Q2",
+     "items": 1449,
+     "completion_pct": 100.0,
+     "on_time_pct": 90.0,
+     "overdue": 0,
+     "revoke_rate_pct": 3.6
+    },
+    {
+     "campaign": "CERT-2026-Q3",
+     "items": 172,
+     "completion_pct": 100.0,
+     "on_time_pct": 94.2,
+     "overdue": 0,
+     "revoke_rate_pct": 5.2
+    },
+    {
+     "campaign": "CERT-2026-Q4",
+     "items": 1591,
+     "completion_pct": 60.1,
+     "on_time_pct": 60.1,
+     "overdue": 0,
+     "revoke_rate_pct": 5.2
+    }
+   ],
+   "leaver_buckets": [
+    {
+     "bucket": "Within 1 day",
+     "count": 142
+    },
+    {
+     "bucket": "2-7 days",
+     "count": 11
+    },
+    {
+     "bucket": "Over 7 days",
+     "count": 9
+    },
+    {
+     "bucket": "Not revoked",
+     "count": 14
+    }
+   ],
+   "privileged_by_app": [
+    {
+     "app": "Server & Network Infrastructure",
+     "total": 36,
+     "certified": 34,
+     "uncertified": 2
+    },
+    {
+     "app": "Data Warehouse & BI",
+     "total": 22,
+     "certified": 21,
+     "uncertified": 1
+    },
+    {
+     "app": "ADAM Procurement",
+     "total": 18,
+     "certified": 18,
+     "uncertified": 0
+    },
+    {
+     "app": "Corporate Website CMS",
+     "total": 16,
+     "certified": 15,
+     "uncertified": 1
+    },
+    {
+     "app": "Microsoft 365 / Exchange Online",
+     "total": 14,
+     "certified": 14,
+     "uncertified": 0
+    },
+    {
+     "app": "Log Monitoring (SIEM)",
+     "total": 13,
+     "certified": 11,
+     "uncertified": 2
+    },
+    {
+     "app": "Financing & Collection System",
+     "total": 13,
+     "certified": 11,
+     "uncertified": 2
+    },
+    {
+     "app": "Document Management System",
+     "total": 12,
+     "certified": 10,
+     "uncertified": 2
+    },
+    {
+     "app": "e-ORI (e-Origination)",
+     "total": 9,
+     "certified": 9,
+     "uncertified": 0
+    },
+    {
+     "app": "HR Management System",
+     "total": 9,
+     "certified": 9,
+     "uncertified": 0
+    },
+    {
+     "app": "Finance & General Ledger",
+     "total": 9,
+     "certified": 7,
+     "uncertified": 2
+    },
+    {
+     "app": "Asset & Facilities Management",
+     "total": 8,
+     "certified": 8,
+     "uncertified": 0
+    }
+   ]
+  },
+  "AMU": {
+   "kpis": {
+    "leaver_1day_pct": {
+     "value": 85.7,
+     "rag": "Red"
+    },
+    "orphaned_accounts": {
+     "value": 0,
+     "rag": "Green"
+    },
+    "sla_attainment_pct": {
+     "value": 90.9,
+     "rag": "Green"
+    },
+    "recert_on_time_pct": {
+     "value": 94.1,
+     "rag": "Amber"
+    },
+    "priv_certified_pct": {
+     "value": 89.5,
+     "rag": "Red"
+    },
+    "sod_conflicts": {
+     "value": 2,
+     "rag": "Amber"
+    }
+   },
+   "kpi_context": {
+    "leaver_grants": 21,
+    "requests": 55,
+    "median_fulfilment_hours": 37.6,
+    "last_closed_campaign": "CERT-2026-Q3",
+    "privileged_grants": 19
+   },
+   "sla_trend": [
+    {
+     "month": "2025-12",
+     "pct": 100.0,
+     "n": 4,
+     "avg_h": 27.7
+    },
+    {
+     "month": "2026-01",
+     "pct": 100.0,
+     "n": 1,
+     "avg_h": 7.7
+    },
+    {
+     "month": "2026-02",
+     "pct": 100.0,
+     "n": 2,
+     "avg_h": 26.1
+    },
+    {
+     "month": "2026-03",
+     "pct": 100.0,
+     "n": 3,
+     "avg_h": 49.3
+    },
+    {
+     "month": "2026-04",
+     "pct": 100.0,
+     "n": 3,
+     "avg_h": 44.8
+    },
+    {
+     "month": "2026-05",
+     "pct": 77.8,
+     "n": 9,
+     "avg_h": 43.2
+    },
+    {
+     "month": "2026-06",
+     "pct": 100.0,
+     "n": 3,
+     "avg_h": 31.1
+    },
+    {
+     "month": "2026-07",
+     "pct": 70.0,
+     "n": 10,
+     "avg_h": 55.2
+    },
+    {
+     "month": "2026-08",
+     "pct": 100.0,
+     "n": 3,
+     "avg_h": 46.4
+    },
+    {
+     "month": "2026-09",
+     "pct": 100.0,
+     "n": 7,
+     "avg_h": 32.9
+    },
+    {
+     "month": "2026-10",
+     "pct": 100.0,
+     "n": 5,
+     "avg_h": 38.3
+    },
+    {
+     "month": "2026-11",
+     "pct": 100.0,
+     "n": 5,
+     "avg_h": 27.4
+    }
+   ],
+   "recert": [
+    {
+     "campaign": "CERT-2026-Q1",
+     "items": 18,
+     "completion_pct": 100.0,
+     "on_time_pct": 88.9,
+     "overdue": 0,
+     "revoke_rate_pct": 11.1
+    },
+    {
+     "campaign": "CERT-2026-Q2",
+     "items": 121,
+     "completion_pct": 100.0,
+     "on_time_pct": 92.6,
+     "overdue": 0,
+     "revoke_rate_pct": 1.7
+    },
+    {
+     "campaign": "CERT-2026-Q3",
+     "items": 17,
+     "completion_pct": 100.0,
+     "on_time_pct": 94.1,
+     "overdue": 0,
+     "revoke_rate_pct": 0.0
+    },
+    {
+     "campaign": "CERT-2026-Q4",
+     "items": 139,
+     "completion_pct": 63.3,
+     "on_time_pct": 63.3,
+     "overdue": 0,
+     "revoke_rate_pct": 8.0
+    }
+   ],
+   "leaver_buckets": [
+    {
+     "bucket": "Within 1 day",
+     "count": 18
+    },
+    {
+     "bucket": "2-7 days",
+     "count": 1
+    },
+    {
+     "bucket": "Over 7 days",
+     "count": 2
+    }
+   ],
+   "privileged_by_app": [
+    {
+     "app": "Server & Network Infrastructure",
+     "total": 8,
+     "certified": 7,
+     "uncertified": 1
+    },
+    {
+     "app": "Corporate Website CMS",
+     "total": 3,
+     "certified": 3,
+     "uncertified": 0
+    },
+    {
+     "app": "Financing & Collection System",
+     "total": 2,
+     "certified": 1,
+     "uncertified": 1
+    },
+    {
+     "app": "Data Warehouse & BI",
+     "total": 2,
+     "certified": 2,
+     "uncertified": 0
+    },
+    {
+     "app": "Microsoft 365 / Exchange Online",
+     "total": 1,
+     "certified": 1,
+     "uncertified": 0
+    },
+    {
+     "app": "Log Monitoring (SIEM)",
+     "total": 1,
+     "certified": 1,
+     "uncertified": 0
+    },
+    {
+     "app": "Finance & General Ledger",
+     "total": 1,
+     "certified": 1,
+     "uncertified": 0
+    },
+    {
+     "app": "Document Management System",
+     "total": 1,
+     "certified": 1,
+     "uncertified": 0
+    }
+   ]
+  },
+  "CCU": {
+   "kpis": {
+    "leaver_1day_pct": {
+     "value": 70.0,
+     "rag": "Red"
+    },
+    "orphaned_accounts": {
+     "value": 0,
+     "rag": "Green"
+    },
+    "sla_attainment_pct": {
+     "value": 90.7,
+     "rag": "Green"
+    },
+    "recert_on_time_pct": {
+     "value": 100.0,
+     "rag": "Green"
+    },
+    "priv_certified_pct": {
+     "value": 85.7,
+     "rag": "Red"
+    },
+    "sod_conflicts": {
+     "value": 0,
+     "rag": "Green"
+    }
+   },
+   "kpi_context": {
+    "leaver_grants": 10,
+    "requests": 54,
+    "median_fulfilment_hours": 38.3,
+    "last_closed_campaign": "CERT-2026-Q3",
+    "privileged_grants": 14
+   },
+   "sla_trend": [
+    {
+     "month": "2025-12",
+     "pct": 50.0,
+     "n": 2,
+     "avg_h": 53.5
+    },
+    {
+     "month": "2026-01",
+     "pct": 100.0,
+     "n": 2,
+     "avg_h": 51.8
+    },
+    {
+     "month": "2026-02",
+     "pct": 100.0,
+     "n": 2,
+     "avg_h": 21.8
+    },
+    {
+     "month": "2026-03",
+     "pct": 66.7,
+     "n": 3,
+     "avg_h": 51.0
+    },
+    {
+     "month": "2026-04",
+     "pct": 100.0,
+     "n": 3,
+     "avg_h": 46.7
+    },
+    {
+     "month": "2026-05",
+     "pct": 87.5,
+     "n": 8,
+     "avg_h": 45.2
+    },
+    {
+     "month": "2026-06",
+     "pct": 88.9,
+     "n": 9,
+     "avg_h": 32.0
+    },
+    {
+     "month": "2026-07",
+     "pct": 100.0,
+     "n": 1,
+     "avg_h": 28.8
+    },
+    {
+     "month": "2026-08",
+     "pct": 100.0,
+     "n": 7,
+     "avg_h": 32.2
+    },
+    {
+     "month": "2026-09",
+     "pct": 100.0,
+     "n": 8,
+     "avg_h": 30.4
+    },
+    {
+     "month": "2026-10",
+     "pct": 66.7,
+     "n": 3,
+     "avg_h": 46.4
+    },
+    {
+     "month": "2026-11",
+     "pct": 100.0,
+     "n": 6,
+     "avg_h": 29.5
+    }
+   ],
+   "recert": [
+    {
+     "campaign": "CERT-2026-Q1",
+     "items": 10,
+     "completion_pct": 100.0,
+     "on_time_pct": 80.0,
+     "overdue": 0,
+     "revoke_rate_pct": 10.0
+    },
+    {
+     "campaign": "CERT-2026-Q2",
+     "items": 133,
+     "completion_pct": 100.0,
+     "on_time_pct": 85.0,
+     "overdue": 0,
+     "revoke_rate_pct": 3.8
+    },
+    {
+     "campaign": "CERT-2026-Q3",
+     "items": 13,
+     "completion_pct": 100.0,
+     "on_time_pct": 100.0,
+     "overdue": 0,
+     "revoke_rate_pct": 15.4
+    },
+    {
+     "campaign": "CERT-2026-Q4",
+     "items": 153,
+     "completion_pct": 60.1,
+     "on_time_pct": 60.1,
+     "overdue": 0,
+     "revoke_rate_pct": 4.3
+    }
+   ],
+   "leaver_buckets": [
+    {
+     "bucket": "Within 1 day",
+     "count": 7
+    },
+    {
+     "bucket": "2-7 days",
+     "count": 1
+    },
+    {
+     "bucket": "Over 7 days",
+     "count": 2
+    }
+   ],
+   "privileged_by_app": [
+    {
+     "app": "Server & Network Infrastructure",
+     "total": 2,
+     "certified": 2,
+     "uncertified": 0
+    },
+    {
+     "app": "HR Management System",
+     "total": 2,
+     "certified": 2,
+     "uncertified": 0
+    },
+    {
+     "app": "Financing & Collection System",
+     "total": 2,
+     "certified": 2,
+     "uncertified": 0
+    },
+    {
+     "app": "Document Management System",
+     "total": 2,
+     "certified": 0,
+     "uncertified": 2
+    },
+    {
+     "app": "Corporate Website CMS",
+     "total": 2,
+     "certified": 2,
+     "uncertified": 0
+    },
+    {
+     "app": "ADAM Procurement",
+     "total": 2,
+     "certified": 2,
+     "uncertified": 0
+    },
+    {
+     "app": "Microsoft 365 / Exchange Online",
+     "total": 1,
+     "certified": 1,
+     "uncertified": 0
+    },
+    {
+     "app": "Finance & General Ledger",
+     "total": 1,
+     "certified": 1,
+     "uncertified": 0
+    }
+   ]
+  },
+  "EMDU": {
+   "kpis": {
+    "leaver_1day_pct": {
+     "value": 73.0,
+     "rag": "Red"
+    },
+    "orphaned_accounts": {
+     "value": 4,
+     "rag": "Amber"
+    },
+    "sla_attainment_pct": {
+     "value": 88.6,
+     "rag": "Amber"
+    },
+    "recert_on_time_pct": {
+     "value": 96.6,
+     "rag": "Green"
+    },
+    "priv_certified_pct": {
+     "value": 92.9,
+     "rag": "Red"
+    },
+    "sod_conflicts": {
+     "value": 0,
+     "rag": "Green"
+    }
+   },
+   "kpi_context": {
+    "leaver_grants": 37,
+    "requests": 70,
+    "median_fulfilment_hours": 30.1,
+    "last_closed_campaign": "CERT-2026-Q3",
+    "privileged_grants": 28
+   },
+   "sla_trend": [
+    {
+     "month": "2025-12",
+     "pct": 100.0,
+     "n": 3,
+     "avg_h": 21.8
+    },
+    {
+     "month": "2026-01",
+     "pct": 60.0,
+     "n": 5,
+     "avg_h": 50.8
+    },
+    {
+     "month": "2026-02",
+     "pct": 85.7,
+     "n": 7,
+     "avg_h": 33.5
+    },
+    {
+     "month": "2026-03",
+     "pct": 75.0,
+     "n": 8,
+     "avg_h": 50.7
+    },
+    {
+     "month": "2026-04",
+     "pct": 100.0,
+     "n": 8,
+     "avg_h": 24.4
+    },
+    {
+     "month": "2026-05",
+     "pct": 81.8,
+     "n": 11,
+     "avg_h": 49.4
+    },
+    {
+     "month": "2026-06",
+     "pct": 100.0,
+     "n": 8,
+     "avg_h": 22.8
+    },
+    {
+     "month": "2026-07",
+     "pct": 100.0,
+     "n": 1,
+     "avg_h": 39.6
+    },
+    {
+     "month": "2026-08",
+     "pct": 87.5,
+     "n": 8,
+     "avg_h": 29.0
+    },
+    {
+     "month": "2026-09",
+     "pct": 100.0,
+     "n": 2,
+     "avg_h": 16.7
+    },
+    {
+     "month": "2026-10",
+     "pct": 100.0,
+     "n": 4,
+     "avg_h": 24.7
+    },
+    {
+     "month": "2026-11",
+     "pct": 100.0,
+     "n": 5,
+     "avg_h": 19.7
+    }
+   ],
+   "recert": [
+    {
+     "campaign": "CERT-2026-Q1",
+     "items": 22,
+     "completion_pct": 100.0,
+     "on_time_pct": 100.0,
+     "overdue": 0,
+     "revoke_rate_pct": 4.5
+    },
+    {
+     "campaign": "CERT-2026-Q2",
+     "items": 218,
+     "completion_pct": 100.0,
+     "on_time_pct": 89.4,
+     "overdue": 0,
+     "revoke_rate_pct": 2.3
+    },
+    {
+     "campaign": "CERT-2026-Q3",
+     "items": 29,
+     "completion_pct": 100.0,
+     "on_time_pct": 96.6,
+     "overdue": 0,
+     "revoke_rate_pct": 6.9
+    },
+    {
+     "campaign": "CERT-2026-Q4",
+     "items": 215,
+     "completion_pct": 61.9,
+     "on_time_pct": 61.9,
+     "overdue": 0,
+     "revoke_rate_pct": 6.0
+    }
+   ],
+   "leaver_buckets": [
+    {
+     "bucket": "Within 1 day",
+     "count": 27
+    },
+    {
+     "bucket": "2-7 days",
+     "count": 3
+    },
+    {
+     "bucket": "Over 7 days",
+     "count": 3
+    },
+    {
+     "bucket": "Not revoked",
+     "count": 4
+    }
+   ],
+   "privileged_by_app": [
+    {
+     "app": "Server & Network Infrastructure",
+     "total": 6,
+     "certified": 5,
+     "uncertified": 1
+    },
+    {
+     "app": "ADAM Procurement",
+     "total": 5,
+     "certified": 5,
+     "uncertified": 0
+    },
+    {
+     "app": "Log Monitoring (SIEM)",
+     "total": 3,
+     "certified": 3,
+     "uncertified": 0
+    },
+    {
+     "app": "Document Management System",
+     "total": 3,
+     "certified": 3,
+     "uncertified": 0
+    },
+    {
+     "app": "e-ORI (e-Origination)",
+     "total": 2,
+     "certified": 2,
+     "uncertified": 0
+    },
+    {
+     "app": "Microsoft 365 / Exchange Online",
+     "total": 2,
+     "certified": 2,
+     "uncertified": 0
+    },
+    {
+     "app": "Finance & General Ledger",
+     "total": 2,
+     "certified": 1,
+     "uncertified": 1
+    },
+    {
+     "app": "HR Management System",
+     "total": 1,
+     "certified": 1,
+     "uncertified": 0
+    },
+    {
+     "app": "Financing & Collection System",
+     "total": 1,
+     "certified": 1,
+     "uncertified": 0
+    },
+    {
+     "app": "Data Warehouse & BI",
+     "total": 1,
+     "certified": 1,
+     "uncertified": 0
+    },
+    {
+     "app": "Corporate Website CMS",
+     "total": 1,
+     "certified": 1,
+     "uncertified": 0
+    },
+    {
+     "app": "Asset & Facilities Management",
+     "total": 1,
+     "certified": 1,
+     "uncertified": 0
+    }
+   ]
+  },
+  "GM-OD": {
+   "kpis": {
+    "leaver_1day_pct": {
+     "value": 100.0,
+     "rag": "Green"
+    },
+    "orphaned_accounts": {
+     "value": 0,
+     "rag": "Green"
+    },
+    "sla_attainment_pct": {
+     "value": 100.0,
+     "rag": "Green"
+    },
+    "recert_on_time_pct": {
+     "value": 100.0,
+     "rag": "Green"
+    },
+    "priv_certified_pct": {
+     "value": 100.0,
+     "rag": "Green"
+    },
+    "sod_conflicts": {
+     "value": 0,
+     "rag": "Green"
+    }
+   },
+   "kpi_context": {
+    "leaver_grants": 4,
+    "requests": 9,
+    "median_fulfilment_hours": 34.0,
+    "last_closed_campaign": "CERT-2026-Q3",
+    "privileged_grants": 4
+   },
+   "sla_trend": [
+    {
+     "month": "2026-02",
+     "pct": 100.0,
+     "n": 1,
+     "avg_h": 35.4
+    },
+    {
+     "month": "2026-03",
+     "pct": 100.0,
+     "n": 1,
+     "avg_h": 34.0
+    },
+    {
+     "month": "2026-05",
+     "pct": 100.0,
+     "n": 2,
+     "avg_h": 24.0
+    },
+    {
+     "month": "2026-06",
+     "pct": 100.0,
+     "n": 2,
+     "avg_h": 20.8
+    },
+    {
+     "month": "2026-08",
+     "pct": 100.0,
+     "n": 2,
+     "avg_h": 39.0
+    },
+    {
+     "month": "2026-11",
+     "pct": 100.0,
+     "n": 1,
+     "avg_h": 40.4
+    }
+   ],
+   "recert": [
+    {
+     "campaign": "CERT-2026-Q1",
+     "items": 4,
+     "completion_pct": 100.0,
+     "on_time_pct": 75.0,
+     "overdue": 0,
+     "revoke_rate_pct": 0.0
+    },
+    {
+     "campaign": "CERT-2026-Q2",
+     "items": 38,
+     "completion_pct": 100.0,
+     "on_time_pct": 92.1,
+     "overdue": 0,
+     "revoke_rate_pct": 10.5
+    },
+    {
+     "campaign": "CERT-2026-Q3",
+     "items": 4,
+     "completion_pct": 100.0,
+     "on_time_pct": 100.0,
+     "overdue": 0,
+     "revoke_rate_pct": 50.0
+    },
+    {
+     "campaign": "CERT-2026-Q4",
+     "items": 38,
+     "completion_pct": 44.7,
+     "on_time_pct": 44.7,
+     "overdue": 0,
+     "revoke_rate_pct": 5.9
+    }
+   ],
+   "leaver_buckets": [
+    {
+     "bucket": "Within 1 day",
+     "count": 4
+    }
+   ],
+   "privileged_by_app": [
+    {
+     "app": "Server & Network Infrastructure",
+     "total": 1,
+     "certified": 1,
+     "uncertified": 0
+    },
+    {
+     "app": "Data Warehouse & BI",
+     "total": 1,
+     "certified": 1,
+     "uncertified": 0
+    },
+    {
+     "app": "Asset & Facilities Management",
+     "total": 1,
+     "certified": 1,
+     "uncertified": 0
+    },
+    {
+     "app": "ADAM Procurement",
+     "total": 1,
+     "certified": 1,
+     "uncertified": 0
+    }
+   ]
+  },
+  "ICTD": {
+   "kpis": {
+    "leaver_1day_pct": {
+     "value": 87.2,
+     "rag": "Red"
+    },
+    "orphaned_accounts": {
+     "value": 4,
+     "rag": "Amber"
+    },
+    "sla_attainment_pct": {
+     "value": 94.2,
+     "rag": "Green"
+    },
+    "recert_on_time_pct": {
+     "value": 91.9,
+     "rag": "Amber"
+    },
+    "priv_certified_pct": {
+     "value": 92.7,
+     "rag": "Red"
+    },
+    "sod_conflicts": {
+     "value": 0,
+     "rag": "Green"
+    }
+   },
+   "kpi_context": {
+    "leaver_grants": 47,
+    "requests": 139,
+    "median_fulfilment_hours": 32.2,
+    "last_closed_campaign": "CERT-2026-Q3",
+    "privileged_grants": 41
+   },
+   "sla_trend": [
+    {
+     "month": "2025-12",
+     "pct": 100.0,
+     "n": 6,
+     "avg_h": 42.0
+    },
+    {
+     "month": "2026-01",
+     "pct": 100.0,
+     "n": 7,
+     "avg_h": 34.3
+    },
+    {
+     "month": "2026-02",
+     "pct": 100.0,
+     "n": 6,
+     "avg_h": 28.7
+    },
+    {
+     "month": "2026-03",
+     "pct": 87.5,
+     "n": 8,
+     "avg_h": 38.9
+    },
+    {
+     "month": "2026-04",
+     "pct": 87.5,
+     "n": 8,
+     "avg_h": 42.2
+    },
+    {
+     "month": "2026-05",
+     "pct": 100.0,
+     "n": 10,
+     "avg_h": 22.4
+    },
+    {
+     "month": "2026-06",
+     "pct": 100.0,
+     "n": 19,
+     "avg_h": 38.1
+    },
+    {
+     "month": "2026-07",
+     "pct": 94.1,
+     "n": 17,
+     "avg_h": 35.1
+    },
+    {
+     "month": "2026-08",
+     "pct": 94.1,
+     "n": 17,
+     "avg_h": 32.9
+    },
+    {
+     "month": "2026-09",
+     "pct": 100.0,
+     "n": 12,
+     "avg_h": 27.9
+    },
+    {
+     "month": "2026-10",
+     "pct": 90.9,
+     "n": 11,
+     "avg_h": 32.9
+    },
+    {
+     "month": "2026-11",
+     "pct": 83.3,
+     "n": 18,
+     "avg_h": 42.0
+    }
+   ],
+   "recert": [
+    {
+     "campaign": "CERT-2026-Q1",
+     "items": 33,
+     "completion_pct": 100.0,
+     "on_time_pct": 97.0,
+     "overdue": 0,
+     "revoke_rate_pct": 0.0
+    },
+    {
+     "campaign": "CERT-2026-Q2",
+     "items": 349,
+     "completion_pct": 100.0,
+     "on_time_pct": 92.3,
+     "overdue": 0,
+     "revoke_rate_pct": 3.7
+    },
+    {
+     "campaign": "CERT-2026-Q3",
+     "items": 37,
+     "completion_pct": 100.0,
+     "on_time_pct": 91.9,
+     "overdue": 0,
+     "revoke_rate_pct": 0.0
+    },
+    {
+     "campaign": "CERT-2026-Q4",
+     "items": 397,
+     "completion_pct": 58.7,
+     "on_time_pct": 58.7,
+     "overdue": 0,
+     "revoke_rate_pct": 5.2
+    }
+   ],
+   "leaver_buckets": [
+    {
+     "bucket": "Within 1 day",
+     "count": 41
+    },
+    {
+     "bucket": "2-7 days",
+     "count": 2
+    },
+    {
+     "bucket": "Not revoked",
+     "count": 4
+    }
+   ],
+   "privileged_by_app": [
+    {
+     "app": "Server & Network Infrastructure",
+     "total": 7,
+     "certified": 7,
+     "uncertified": 0
+    },
+    {
+     "app": "Data Warehouse & BI",
+     "total": 6,
+     "certified": 6,
+     "uncertified": 0
+    },
+    {
+     "app": "Log Monitoring (SIEM)",
+     "total": 5,
+     "certified": 4,
+     "uncertified": 1
+    },
+    {
+     "app": "Financing & Collection System",
+     "total": 4,
+     "certified": 3,
+     "uncertified": 1
+    },
+    {
+     "app": "Corporate Website CMS",
+     "total": 4,
+     "certified": 4,
+     "uncertified": 0
+    },
+    {
+     "app": "ADAM Procurement",
+     "total": 3,
+     "certified": 3,
+     "uncertified": 0
+    },
+    {
+     "app": "e-ORI (e-Origination)",
+     "total": 2,
+     "certified": 2,
+     "uncertified": 0
+    },
+    {
+     "app": "Microsoft 365 / Exchange Online",
+     "total": 2,
+     "certified": 2,
+     "uncertified": 0
+    },
+    {
+     "app": "HR Management System",
+     "total": 2,
+     "certified": 2,
+     "uncertified": 0
+    },
+    {
+     "app": "Finance & General Ledger",
+     "total": 2,
+     "certified": 1,
+     "uncertified": 1
+    },
+    {
+     "app": "Document Management System",
+     "total": 2,
+     "certified": 2,
+     "uncertified": 0
+    },
+    {
+     "app": "Asset & Facilities Management",
+     "total": 2,
+     "certified": 2,
+     "uncertified": 0
+    }
+   ]
+  },
+  "OMQI": {
+   "kpis": {
+    "leaver_1day_pct": {
+     "value": 91.7,
+     "rag": "Amber"
+    },
+    "orphaned_accounts": {
+     "value": 0,
+     "rag": "Green"
+    },
+    "sla_attainment_pct": {
+     "value": 87.5,
+     "rag": "Amber"
+    },
+    "recert_on_time_pct": {
+     "value": 100.0,
+     "rag": "Green"
+    },
+    "priv_certified_pct": {
+     "value": 92.3,
+     "rag": "Red"
+    },
+    "sod_conflicts": {
+     "value": 1,
+     "rag": "Amber"
+    }
+   },
+   "kpi_context": {
+    "leaver_grants": 12,
+    "requests": 8,
+    "median_fulfilment_hours": 41.7,
+    "last_closed_campaign": "CERT-2026-Q3",
+    "privileged_grants": 13
+   },
+   "sla_trend": [
+    {
+     "month": "2026-02",
+     "pct": 100.0,
+     "n": 1,
+     "avg_h": 44.2
+    },
+    {
+     "month": "2026-03",
+     "pct": 100.0,
+     "n": 1,
+     "avg_h": 54.5
+    },
+    {
+     "month": "2026-05",
+     "pct": 100.0,
+     "n": 2,
+     "avg_h": 41.7
+    },
+    {
+     "month": "2026-08",
+     "pct": 50.0,
+     "n": 2,
+     "avg_h": 44.3
+    },
+    {
+     "month": "2026-09",
+     "pct": 100.0,
+     "n": 1,
+     "avg_h": 28.2
+    },
+    {
+     "month": "2026-11",
+     "pct": 100.0,
+     "n": 1,
+     "avg_h": 19.9
+    }
+   ],
+   "recert": [
+    {
+     "campaign": "CERT-2026-Q1",
+     "items": 13,
+     "completion_pct": 100.0,
+     "on_time_pct": 69.2,
+     "overdue": 0,
+     "revoke_rate_pct": 23.1
+    },
+    {
+     "campaign": "CERT-2026-Q2",
+     "items": 80,
+     "completion_pct": 100.0,
+     "on_time_pct": 88.8,
+     "overdue": 0,
+     "revoke_rate_pct": 0.0
+    },
+    {
+     "campaign": "CERT-2026-Q3",
+     "items": 14,
+     "completion_pct": 100.0,
+     "on_time_pct": 100.0,
+     "overdue": 0,
+     "revoke_rate_pct": 0.0
+    },
+    {
+     "campaign": "CERT-2026-Q4",
+     "items": 70,
+     "completion_pct": 64.3,
+     "on_time_pct": 64.3,
+     "overdue": 0,
+     "revoke_rate_pct": 6.7
+    }
+   ],
+   "leaver_buckets": [
+    {
+     "bucket": "Within 1 day",
+     "count": 11
+    },
+    {
+     "bucket": "2-7 days",
+     "count": 1
+    }
+   ],
+   "privileged_by_app": [
+    {
+     "app": "Server & Network Infrastructure",
+     "total": 2,
+     "certified": 2,
+     "uncertified": 0
+    },
+    {
+     "app": "Log Monitoring (SIEM)",
+     "total": 2,
+     "certified": 2,
+     "uncertified": 0
+    },
+    {
+     "app": "Document Management System",
+     "total": 2,
+     "certified": 2,
+     "uncertified": 0
+    },
+    {
+     "app": "Data Warehouse & BI",
+     "total": 2,
+     "certified": 1,
+     "uncertified": 1
+    },
+    {
+     "app": "Corporate Website CMS",
+     "total": 2,
+     "certified": 2,
+     "uncertified": 0
+    },
+    {
+     "app": "e-ORI (e-Origination)",
+     "total": 1,
+     "certified": 1,
+     "uncertified": 0
+    },
+    {
+     "app": "Microsoft 365 / Exchange Online",
+     "total": 1,
+     "certified": 1,
+     "uncertified": 0
+    },
+    {
+     "app": "ADAM Procurement",
+     "total": 1,
+     "certified": 1,
+     "uncertified": 0
+    }
+   ]
+  },
+  "OPERA": {
+   "kpis": {
+    "leaver_1day_pct": {
+     "value": 75.0,
+     "rag": "Red"
+    },
+    "orphaned_accounts": {
+     "value": 1,
+     "rag": "Amber"
+    },
+    "sla_attainment_pct": {
+     "value": 86.3,
+     "rag": "Amber"
+    },
+    "recert_on_time_pct": {
+     "value": 100.0,
+     "rag": "Green"
+    },
+    "priv_certified_pct": {
+     "value": 100.0,
+     "rag": "Green"
+    },
+    "sod_conflicts": {
+     "value": 1,
+     "rag": "Amber"
+    }
+   },
+   "kpi_context": {
+    "leaver_grants": 12,
+    "requests": 51,
+    "median_fulfilment_hours": 34.4,
+    "last_closed_campaign": "CERT-2026-Q3",
+    "privileged_grants": 14
+   },
+   "sla_trend": [
+    {
+     "month": "2025-12",
+     "pct": 100.0,
+     "n": 3,
+     "avg_h": 30.8
+    },
+    {
+     "month": "2026-01",
+     "pct": 33.3,
+     "n": 3,
+     "avg_h": 65.0
+    },
+    {
+     "month": "2026-02",
+     "pct": 100.0,
+     "n": 1,
+     "avg_h": 41.3
+    },
+    {
+     "month": "2026-03",
+     "pct": 66.7,
+     "n": 3,
+     "avg_h": 52.7
+    },
+    {
+     "month": "2026-04",
+     "pct": 100.0,
+     "n": 3,
+     "avg_h": 52.8
+    },
+    {
+     "month": "2026-05",
+     "pct": 100.0,
+     "n": 5,
+     "avg_h": 39.6
+    },
+    {
+     "month": "2026-06",
+     "pct": 83.3,
+     "n": 6,
+     "avg_h": 53.3
+    },
+    {
+     "month": "2026-07",
+     "pct": 66.7,
+     "n": 3,
+     "avg_h": 67.8
+    },
+    {
+     "month": "2026-08",
+     "pct": 92.3,
+     "n": 13,
+     "avg_h": 25.3
+    },
+    {
+     "month": "2026-09",
+     "pct": 100.0,
+     "n": 4,
+     "avg_h": 30.9
+    },
+    {
+     "month": "2026-10",
+     "pct": 75.0,
+     "n": 4,
+     "avg_h": 38.0
+    },
+    {
+     "month": "2026-11",
+     "pct": 100.0,
+     "n": 3,
+     "avg_h": 19.8
+    }
+   ],
+   "recert": [
+    {
+     "campaign": "CERT-2026-Q1",
+     "items": 10,
+     "completion_pct": 100.0,
+     "on_time_pct": 100.0,
+     "overdue": 0,
+     "revoke_rate_pct": 20.0
+    },
+    {
+     "campaign": "CERT-2026-Q2",
+     "items": 136,
+     "completion_pct": 100.0,
+     "on_time_pct": 89.0,
+     "overdue": 0,
+     "revoke_rate_pct": 0.7
+    },
+    {
+     "campaign": "CERT-2026-Q3",
+     "items": 13,
+     "completion_pct": 100.0,
+     "on_time_pct": 100.0,
+     "overdue": 0,
+     "revoke_rate_pct": 0.0
+    },
+    {
+     "campaign": "CERT-2026-Q4",
+     "items": 157,
+     "completion_pct": 54.8,
+     "on_time_pct": 54.8,
+     "overdue": 0,
+     "revoke_rate_pct": 4.7
+    }
+   ],
+   "leaver_buckets": [
+    {
+     "bucket": "Within 1 day",
+     "count": 9
+    },
+    {
+     "bucket": "2-7 days",
+     "count": 1
+    },
+    {
+     "bucket": "Over 7 days",
+     "count": 1
+    },
+    {
+     "bucket": "Not revoked",
+     "count": 1
+    }
+   ],
+   "privileged_by_app": [
+    {
+     "app": "Server & Network Infrastructure",
+     "total": 6,
+     "certified": 6,
+     "uncertified": 0
+    },
+    {
+     "app": "Data Warehouse & BI",
+     "total": 3,
+     "certified": 3,
+     "uncertified": 0
+    },
+    {
+     "app": "HR Management System",
+     "total": 2,
+     "certified": 2,
+     "uncertified": 0
+    },
+    {
+     "app": "e-ORI (e-Origination)",
+     "total": 1,
+     "certified": 1,
+     "uncertified": 0
+    },
+    {
+     "app": "Finance & General Ledger",
+     "total": 1,
+     "certified": 1,
+     "uncertified": 0
+    },
+    {
+     "app": "Asset & Facilities Management",
+     "total": 1,
+     "certified": 1,
+     "uncertified": 0
+    }
+   ]
+  },
+  "OSH": {
+   "kpis": {
+    "leaver_1day_pct": {
+     "value": 72.7,
+     "rag": "Red"
+    },
+    "orphaned_accounts": {
+     "value": 1,
+     "rag": "Amber"
+    },
+    "sla_attainment_pct": {
+     "value": 85.5,
+     "rag": "Amber"
+    },
+    "recert_on_time_pct": {
+     "value": 90.9,
+     "rag": "Amber"
+    },
+    "priv_certified_pct": {
+     "value": 91.7,
+     "rag": "Red"
+    },
+    "sod_conflicts": {
+     "value": 1,
+     "rag": "Amber"
+    }
+   },
+   "kpi_context": {
+    "leaver_grants": 11,
+    "requests": 55,
+    "median_fulfilment_hours": 35.7,
+    "last_closed_campaign": "CERT-2026-Q3",
+    "privileged_grants": 12
+   },
+   "sla_trend": [
+    {
+     "month": "2025-12",
+     "pct": 57.1,
+     "n": 7,
+     "avg_h": 52.8
+    },
+    {
+     "month": "2026-01",
+     "pct": 66.7,
+     "n": 3,
+     "avg_h": 43.5
+    },
+    {
+     "month": "2026-02",
+     "pct": 100.0,
+     "n": 4,
+     "avg_h": 38.4
+    },
+    {
+     "month": "2026-03",
+     "pct": 83.3,
+     "n": 6,
+     "avg_h": 41.5
+    },
+    {
+     "month": "2026-04",
+     "pct": 100.0,
+     "n": 4,
+     "avg_h": 28.8
+    },
+    {
+     "month": "2026-05",
+     "pct": 100.0,
+     "n": 4,
+     "avg_h": 27.9
+    },
+    {
+     "month": "2026-06",
+     "pct": 66.7,
+     "n": 3,
+     "avg_h": 47.8
+    },
+    {
+     "month": "2026-07",
+     "pct": 100.0,
+     "n": 6,
+     "avg_h": 36.7
+    },
+    {
+     "month": "2026-08",
+     "pct": 88.9,
+     "n": 9,
+     "avg_h": 36.0
+    },
+    {
+     "month": "2026-09",
+     "pct": 75.0,
+     "n": 4,
+     "avg_h": 44.3
+    },
+    {
+     "month": "2026-10",
+     "pct": 100.0,
+     "n": 3,
+     "avg_h": 18.1
+    },
+    {
+     "month": "2026-11",
+     "pct": 100.0,
+     "n": 2,
+     "avg_h": 31.5
+    }
+   ],
+   "recert": [
+    {
+     "campaign": "CERT-2026-Q1",
+     "items": 7,
+     "completion_pct": 100.0,
+     "on_time_pct": 71.4,
+     "overdue": 0,
+     "revoke_rate_pct": 14.3
+    },
+    {
+     "campaign": "CERT-2026-Q2",
+     "items": 127,
+     "completion_pct": 100.0,
+     "on_time_pct": 90.6,
+     "overdue": 0,
+     "revoke_rate_pct": 7.1
+    },
+    {
+     "campaign": "CERT-2026-Q3",
+     "items": 11,
+     "completion_pct": 100.0,
+     "on_time_pct": 90.9,
+     "overdue": 0,
+     "revoke_rate_pct": 0.0
+    },
+    {
+     "campaign": "CERT-2026-Q4",
+     "items": 143,
+     "completion_pct": 60.8,
+     "on_time_pct": 60.8,
+     "overdue": 0,
+     "revoke_rate_pct": 2.3
+    }
+   ],
+   "leaver_buckets": [
+    {
+     "bucket": "Within 1 day",
+     "count": 8
+    },
+    {
+     "bucket": "2-7 days",
+     "count": 1
+    },
+    {
+     "bucket": "Over 7 days",
+     "count": 1
+    },
+    {
+     "bucket": "Not revoked",
+     "count": 1
+    }
+   ],
+   "privileged_by_app": [
+    {
+     "app": "Financing & Collection System",
+     "total": 3,
+     "certified": 3,
+     "uncertified": 0
+    },
+    {
+     "app": "Data Warehouse & BI",
+     "total": 2,
+     "certified": 2,
+     "uncertified": 0
+    },
+    {
+     "app": "ADAM Procurement",
+     "total": 2,
+     "certified": 2,
+     "uncertified": 0
+    },
+    {
+     "app": "e-ORI (e-Origination)",
+     "total": 1,
+     "certified": 1,
+     "uncertified": 0
+    },
+    {
+     "app": "Server & Network Infrastructure",
+     "total": 1,
+     "certified": 1,
+     "uncertified": 0
+    },
+    {
+     "app": "Microsoft 365 / Exchange Online",
+     "total": 1,
+     "certified": 1,
+     "uncertified": 0
+    },
+    {
+     "app": "Finance & General Ledger",
+     "total": 1,
+     "certified": 1,
+     "uncertified": 0
+    },
+    {
+     "app": "Corporate Website CMS",
+     "total": 1,
+     "certified": 0,
+     "uncertified": 1
+    }
+   ]
+  },
+  "PMU": {
+   "kpis": {
+    "leaver_1day_pct": {
+     "value": 100.0,
+     "rag": "Green"
+    },
+    "orphaned_accounts": {
+     "value": 0,
+     "rag": "Green"
+    },
+    "sla_attainment_pct": {
+     "value": 93.5,
+     "rag": "Green"
+    },
+    "recert_on_time_pct": {
+     "value": 93.3,
+     "rag": "Amber"
+    },
+    "priv_certified_pct": {
+     "value": 100.0,
+     "rag": "Green"
+    },
+    "sod_conflicts": {
+     "value": 2,
+     "rag": "Amber"
+    }
+   },
+   "kpi_context": {
+    "leaver_grants": 2,
+    "requests": 46,
+    "median_fulfilment_hours": 25.2,
+    "last_closed_campaign": "CERT-2026-Q3",
+    "privileged_grants": 16
+   },
+   "sla_trend": [
+    {
+     "month": "2025-12",
+     "pct": 100.0,
+     "n": 5,
+     "avg_h": 36.6
+    },
+    {
+     "month": "2026-01",
+     "pct": 50.0,
+     "n": 2,
+     "avg_h": 49.1
+    },
+    {
+     "month": "2026-02",
+     "pct": 100.0,
+     "n": 4,
+     "avg_h": 34.9
+    },
+    {
+     "month": "2026-03",
+     "pct": 100.0,
+     "n": 5,
+     "avg_h": 26.6
+    },
+    {
+     "month": "2026-04",
+     "pct": 100.0,
+     "n": 4,
+     "avg_h": 9.9
+    },
+    {
+     "month": "2026-05",
+     "pct": 80.0,
+     "n": 5,
+     "avg_h": 29.4
+    },
+    {
+     "month": "2026-06",
+     "pct": 80.0,
+     "n": 5,
+     "avg_h": 49.5
+    },
+    {
+     "month": "2026-07",
+     "pct": 100.0,
+     "n": 3,
+     "avg_h": 28.6
+    },
+    {
+     "month": "2026-08",
+     "pct": 100.0,
+     "n": 1,
+     "avg_h": 34.6
+    },
+    {
+     "month": "2026-09",
+     "pct": 100.0,
+     "n": 7,
+     "avg_h": 21.6
+    },
+    {
+     "month": "2026-10",
+     "pct": 100.0,
+     "n": 3,
+     "avg_h": 37.1
+    },
+    {
+     "month": "2026-11",
+     "pct": 100.0,
+     "n": 2,
+     "avg_h": 17.3
+    }
+   ],
+   "recert": [
+    {
+     "campaign": "CERT-2026-Q1",
+     "items": 11,
+     "completion_pct": 100.0,
+     "on_time_pct": 81.8,
+     "overdue": 0,
+     "revoke_rate_pct": 9.1
+    },
+    {
+     "campaign": "CERT-2026-Q2",
+     "items": 118,
+     "completion_pct": 100.0,
+     "on_time_pct": 88.1,
+     "overdue": 0,
+     "revoke_rate_pct": 6.8
+    },
+    {
+     "campaign": "CERT-2026-Q3",
+     "items": 15,
+     "completion_pct": 100.0,
+     "on_time_pct": 93.3,
+     "overdue": 0,
+     "revoke_rate_pct": 13.3
+    },
+    {
+     "campaign": "CERT-2026-Q4",
+     "items": 133,
+     "completion_pct": 59.4,
+     "on_time_pct": 59.4,
+     "overdue": 0,
+     "revoke_rate_pct": 6.3
+    }
+   ],
+   "leaver_buckets": [
+    {
+     "bucket": "Within 1 day",
+     "count": 2
+    }
+   ],
+   "privileged_by_app": [
+    {
+     "app": "Microsoft 365 / Exchange Online",
+     "total": 3,
+     "certified": 3,
+     "uncertified": 0
+    },
+    {
+     "app": "Data Warehouse & BI",
+     "total": 3,
+     "certified": 3,
+     "uncertified": 0
+    },
+    {
+     "app": "Server & Network Infrastructure",
+     "total": 2,
+     "certified": 2,
+     "uncertified": 0
+    },
+    {
+     "app": "Document Management System",
+     "total": 2,
+     "certified": 2,
+     "uncertified": 0
+    },
+    {
+     "app": "Corporate Website CMS",
+     "total": 2,
+     "certified": 2,
+     "uncertified": 0
+    },
+    {
+     "app": "e-ORI (e-Origination)",
+     "total": 1,
+     "certified": 1,
+     "uncertified": 0
+    },
+    {
+     "app": "Financing & Collection System",
+     "total": 1,
+     "certified": 1,
+     "uncertified": 0
+    },
+    {
+     "app": "Asset & Facilities Management",
+     "total": 1,
+     "certified": 1,
+     "uncertified": 0
+    },
+    {
+     "app": "ADAM Procurement",
+     "total": 1,
+     "certified": 1,
+     "uncertified": 0
+    }
+   ]
+  },
+  "STU": {
+   "kpis": {
+    "leaver_1day_pct": {
+     "value": 75.0,
+     "rag": "Red"
+    },
+    "orphaned_accounts": {
+     "value": 4,
+     "rag": "Amber"
+    },
+    "sla_attainment_pct": {
+     "value": 93.6,
+     "rag": "Green"
+    },
+    "recert_on_time_pct": {
+     "value": 82.4,
+     "rag": "Red"
+    },
+    "priv_certified_pct": {
+     "value": 93.8,
+     "rag": "Red"
+    },
+    "sod_conflicts": {
+     "value": 1,
+     "rag": "Amber"
+    }
+   },
+   "kpi_context": {
+    "leaver_grants": 20,
+    "requests": 47,
+    "median_fulfilment_hours": 31.4,
+    "last_closed_campaign": "CERT-2026-Q3",
+    "privileged_grants": 16
+   },
+   "sla_trend": [
+    {
+     "month": "2026-01",
+     "pct": 100.0,
+     "n": 3,
+     "avg_h": 54.9
+    },
+    {
+     "month": "2026-02",
+     "pct": 100.0,
+     "n": 4,
+     "avg_h": 43.8
+    },
+    {
+     "month": "2026-03",
+     "pct": 100.0,
+     "n": 3,
+     "avg_h": 32.4
+    },
+    {
+     "month": "2026-04",
+     "pct": 100.0,
+     "n": 2,
+     "avg_h": 55.0
+    },
+    {
+     "month": "2026-05",
+     "pct": 100.0,
+     "n": 1,
+     "avg_h": 18.1
+    },
+    {
+     "month": "2026-06",
+     "pct": 100.0,
+     "n": 3,
+     "avg_h": 37.9
+    },
+    {
+     "month": "2026-07",
+     "pct": 100.0,
+     "n": 6,
+     "avg_h": 15.1
+    },
+    {
+     "month": "2026-08",
+     "pct": 83.3,
+     "n": 6,
+     "avg_h": 33.6
+    },
+    {
+     "month": "2026-09",
+     "pct": 100.0,
+     "n": 4,
+     "avg_h": 19.0
+    },
+    {
+     "month": "2026-10",
+     "pct": 77.8,
+     "n": 9,
+     "avg_h": 41.4
+    },
+    {
+     "month": "2026-11",
+     "pct": 100.0,
+     "n": 6,
+     "avg_h": 30.4
+    }
+   ],
+   "recert": [
+    {
+     "campaign": "CERT-2026-Q1",
+     "items": 18,
+     "completion_pct": 100.0,
+     "on_time_pct": 100.0,
+     "overdue": 0,
+     "revoke_rate_pct": 0.0
+    },
+    {
+     "campaign": "CERT-2026-Q2",
+     "items": 115,
+     "completion_pct": 100.0,
+     "on_time_pct": 90.4,
+     "overdue": 0,
+     "revoke_rate_pct": 4.3
+    },
+    {
+     "campaign": "CERT-2026-Q3",
+     "items": 17,
+     "completion_pct": 100.0,
+     "on_time_pct": 82.4,
+     "overdue": 0,
+     "revoke_rate_pct": 5.9
+    },
+    {
+     "campaign": "CERT-2026-Q4",
+     "items": 133,
+     "completion_pct": 64.7,
+     "on_time_pct": 64.7,
+     "overdue": 0,
+     "revoke_rate_pct": 3.5
+    }
+   ],
+   "leaver_buckets": [
+    {
+     "bucket": "Within 1 day",
+     "count": 15
+    },
+    {
+     "bucket": "2-7 days",
+     "count": 1
+    },
+    {
+     "bucket": "Not revoked",
+     "count": 4
+    }
+   ],
+   "privileged_by_app": [
+    {
+     "app": "Microsoft 365 / Exchange Online",
+     "total": 2,
+     "certified": 2,
+     "uncertified": 0
+    },
+    {
+     "app": "Log Monitoring (SIEM)",
+     "total": 2,
+     "certified": 1,
+     "uncertified": 1
+    },
+    {
+     "app": "HR Management System",
+     "total": 2,
+     "certified": 2,
+     "uncertified": 0
+    },
+    {
+     "app": "Data Warehouse & BI",
+     "total": 2,
+     "certified": 2,
+     "uncertified": 0
+    },
+    {
+     "app": "Asset & Facilities Management",
+     "total": 2,
+     "certified": 2,
+     "uncertified": 0
+    },
+    {
+     "app": "ADAM Procurement",
+     "total": 2,
+     "certified": 2,
+     "uncertified": 0
+    },
+    {
+     "app": "e-ORI (e-Origination)",
+     "total": 1,
+     "certified": 1,
+     "uncertified": 0
+    },
+    {
+     "app": "Server & Network Infrastructure",
+     "total": 1,
+     "certified": 1,
+     "uncertified": 0
+    },
+    {
+     "app": "Finance & General Ledger",
+     "total": 1,
+     "certified": 1,
+     "uncertified": 0
+    },
+    {
+     "app": "Corporate Website CMS",
+     "total": 1,
+     "certified": 1,
+     "uncertified": 0
+    }
+   ]
+  }
+ },
+ "exceptions": {
+  "orphaned": [
+   {
+    "employee_id": "E100038",
+    "business_unit": "OPERA",
+    "app_name": "Data Warehouse & BI",
+    "criticality_tier": 2,
+    "is_privileged": 0,
+    "termination_date": "2026-01-04",
+    "days_after_exit": 330
+   },
+   {
+    "employee_id": "E100423",
+    "business_unit": "STU",
+    "app_name": "Financing & Collection System",
+    "criticality_tier": 1,
+    "is_privileged": 0,
+    "termination_date": "2026-01-14",
+    "days_after_exit": 320
+   },
+   {
+    "employee_id": "E100379",
+    "business_unit": "EMDU",
+    "app_name": "ADAM Procurement",
+    "criticality_tier": 1,
+    "is_privileged": 0,
+    "termination_date": "2026-03-20",
+    "days_after_exit": 255
+   },
+   {
+    "employee_id": "E100111",
+    "business_unit": "ICTD",
+    "app_name": "Legacy Reporting Tool",
+    "criticality_tier": 3,
+    "is_privileged": 0,
+    "termination_date": "2026-03-30",
+    "days_after_exit": 245
+   },
+   {
+    "employee_id": "E100111",
+    "business_unit": "ICTD",
+    "app_name": "Data Warehouse & BI",
+    "criticality_tier": 2,
+    "is_privileged": 0,
+    "termination_date": "2026-03-30",
+    "days_after_exit": 245
+   },
+   {
+    "employee_id": "E100072",
+    "business_unit": "ICTD",
+    "app_name": "Document Management System",
+    "criticality_tier": 3,
+    "is_privileged": 0,
+    "termination_date": "2026-04-26",
+    "days_after_exit": 218
+   },
+   {
+    "employee_id": "E100072",
+    "business_unit": "ICTD",
+    "app_name": "Financing & Collection System",
+    "criticality_tier": 1,
+    "is_privileged": 0,
+    "termination_date": "2026-04-26",
+    "days_after_exit": 218
+   },
+   {
+    "employee_id": "E100275",
+    "business_unit": "EMDU",
+    "app_name": "ADAM Procurement",
+    "criticality_tier": 1,
+    "is_privileged": 0,
+    "termination_date": "2026-08-10",
+    "days_after_exit": 112
+   },
+   {
+    "employee_id": "E100266",
+    "business_unit": "EMDU",
+    "app_name": "e-ORI (e-Origination)",
+    "criticality_tier": 1,
+    "is_privileged": 0,
+    "termination_date": "2026-08-11",
+    "days_after_exit": 111
+   },
+   {
+    "employee_id": "E100303",
+    "business_unit": "STU",
+    "app_name": "Data Warehouse & BI",
+    "criticality_tier": 2,
+    "is_privileged": 0,
+    "termination_date": "2026-09-07",
+    "days_after_exit": 84
+   },
+   {
+    "employee_id": "E100453",
+    "business_unit": "OSH",
+    "app_name": "Microsoft 365 / Exchange Online",
+    "criticality_tier": 2,
+    "is_privileged": 0,
+    "termination_date": "2026-09-20",
+    "days_after_exit": 71
+   },
+   {
+    "employee_id": "E100239",
+    "business_unit": "STU",
+    "app_name": "Corporate Website CMS",
+    "criticality_tier": 3,
+    "is_privileged": 0,
+    "termination_date": "2026-10-23",
+    "days_after_exit": 38
+   },
+   {
+    "employee_id": "E100239",
+    "business_unit": "STU",
+    "app_name": "ADAM Procurement",
+    "criticality_tier": 1,
+    "is_privileged": 0,
+    "termination_date": "2026-10-23",
+    "days_after_exit": 38
+   },
+   {
+    "employee_id": "E100088",
+    "business_unit": "EMDU",
+    "app_name": "ADAM Procurement",
+    "criticality_tier": 1,
+    "is_privileged": 0,
+    "termination_date": "2026-10-28",
+    "days_after_exit": 33
+   }
+  ],
+  "sod": [
+   {
+    "rule_id": "SOD-01",
+    "risk": "Self-approved purchase order",
+    "employee_id": "E100099",
+    "business_unit": "OPERA",
+    "app_name": "ADAM Procurement",
+    "role_a": "Requisitioner",
+    "role_b": "PO Approver"
+   },
+   {
+    "rule_id": "SOD-01",
+    "risk": "Self-approved purchase order",
+    "employee_id": "E100235",
+    "business_unit": "STU",
+    "app_name": "ADAM Procurement",
+    "role_a": "Requisitioner",
+    "role_b": "PO Approver"
+   },
+   {
+    "rule_id": "SOD-01",
+    "risk": "Self-approved purchase order",
+    "employee_id": "E100235",
+    "business_unit": "STU",
+    "app_name": "ADAM Procurement",
+    "role_a": "Requisitioner",
+    "role_b": "PO Approver"
+   },
+   {
+    "rule_id": "SOD-02",
+    "risk": "Fraudulent journal posting",
+    "employee_id": "E100064",
+    "business_unit": "AMU",
+    "app_name": "Finance & General Ledger",
+    "role_a": "Journal Maker",
+    "role_b": "Journal Approver"
+   },
+   {
+    "rule_id": "SOD-02",
+    "risk": "Fraudulent journal posting",
+    "employee_id": "E100064",
+    "business_unit": "AMU",
+    "app_name": "Finance & General Ledger",
+    "role_a": "Journal Maker",
+    "role_b": "Journal Approver"
+   },
+   {
+    "rule_id": "SOD-02",
+    "risk": "Fraudulent journal posting",
+    "employee_id": "E100495",
+    "business_unit": "OSH",
+    "app_name": "Finance & General Ledger",
+    "role_a": "Journal Maker",
+    "role_b": "Journal Approver"
+   },
+   {
+    "rule_id": "SOD-02",
+    "risk": "Fraudulent journal posting",
+    "employee_id": "E100519",
+    "business_unit": "PMU",
+    "app_name": "Finance & General Ledger",
+    "role_a": "Journal Maker",
+    "role_b": "Journal Approver"
+   },
+   {
+    "rule_id": "SOD-03",
+    "risk": "Self-approved maintenance spend",
+    "employee_id": "E100147",
+    "business_unit": "PMU",
+    "app_name": "Asset & Facilities Management",
+    "role_a": "Asset Officer",
+    "role_b": "Work Order Approver"
+   },
+   {
+    "rule_id": "SOD-03",
+    "risk": "Self-approved maintenance spend",
+    "employee_id": "E100209",
+    "business_unit": "AMU",
+    "app_name": "Asset & Facilities Management",
+    "role_a": "Asset Officer",
+    "role_b": "Work Order Approver"
+   },
+   {
+    "rule_id": "SOD-03",
+    "risk": "Self-approved maintenance spend",
+    "employee_id": "E100511",
+    "business_unit": "OMQI",
+    "app_name": "Asset & Facilities Management",
+    "role_a": "Asset Officer",
+    "role_b": "Work Order Approver"
+   }
+  ]
+ },
+ "apps": [
+  {
+   "app_id": "APP0014",
+   "app_name": "Legacy Reporting Tool",
+   "criticality_tier": 3,
+   "owning_business_unit": "OPERA",
+   "is_regulated": 0,
+   "is_onecert_onboarded": 0,
+   "has_owner": 0,
+   "active_grants": 146
+  },
+  {
+   "app_id": "APP0013",
+   "app_name": "Entrepreneur Events Portal",
+   "criticality_tier": 3,
+   "owning_business_unit": "EMDU",
+   "is_regulated": 0,
+   "is_onecert_onboarded": 0,
+   "has_owner": 1,
+   "active_grants": 122
+  },
+  {
+   "app_id": "APP0002",
+   "app_name": "ADAM Procurement",
+   "criticality_tier": 1,
+   "owning_business_unit": "OPERA",
+   "is_regulated": 1,
+   "is_onecert_onboarded": 1,
+   "has_owner": 1,
+   "active_grants": 150
+  },
+  {
+   "app_id": "APP0003",
+   "app_name": "Finance & General Ledger",
+   "criticality_tier": 1,
+   "owning_business_unit": "GM-OD",
+   "is_regulated": 1,
+   "is_onecert_onboarded": 1,
+   "has_owner": 1,
+   "active_grants": 149
+  },
+  {
+   "app_id": "APP0004",
+   "app_name": "Financing & Collection System",
+   "criticality_tier": 1,
+   "owning_business_unit": "ICTD",
+   "is_regulated": 1,
+   "is_onecert_onboarded": 1,
+   "has_owner": 1,
+   "active_grants": 143
+  },
+  {
+   "app_id": "APP0008",
+   "app_name": "Log Monitoring (SIEM)",
+   "criticality_tier": 1,
+   "owning_business_unit": "ICTD",
+   "is_regulated": 1,
+   "is_onecert_onboarded": 1,
+   "has_owner": 1,
+   "active_grants": 128
+  },
+  {
+   "app_id": "APP0007",
+   "app_name": "Server & Network Infrastructure",
+   "criticality_tier": 1,
+   "owning_business_unit": "ICTD",
+   "is_regulated": 1,
+   "is_onecert_onboarded": 1,
+   "has_owner": 1,
+   "active_grants": 129
+  },
+  {
+   "app_id": "APP0001",
+   "app_name": "e-ORI (e-Origination)",
+   "criticality_tier": 1,
+   "owning_business_unit": "ICTD",
+   "is_regulated": 1,
+   "is_onecert_onboarded": 1,
+   "has_owner": 1,
+   "active_grants": 122
+  },
+  {
+   "app_id": "APP0010",
+   "app_name": "Asset & Facilities Management",
+   "criticality_tier": 2,
+   "owning_business_unit": "AMU",
+   "is_regulated": 1,
+   "is_onecert_onboarded": 1,
+   "has_owner": 1,
+   "active_grants": 127
+  },
+  {
+   "app_id": "APP0009",
+   "app_name": "Data Warehouse & BI",
+   "criticality_tier": 2,
+   "owning_business_unit": "OPERA",
+   "is_regulated": 1,
+   "is_onecert_onboarded": 1,
+   "has_owner": 1,
+   "active_grants": 127
+  },
+  {
+   "app_id": "APP0005",
+   "app_name": "HR Management System",
+   "criticality_tier": 2,
+   "owning_business_unit": "GM-OD",
+   "is_regulated": 1,
+   "is_onecert_onboarded": 1,
+   "has_owner": 1,
+   "active_grants": 150
+  },
+  {
+   "app_id": "APP0006",
+   "app_name": "Microsoft 365 / Exchange Online",
+   "criticality_tier": 2,
+   "owning_business_unit": "ICTD",
+   "is_regulated": 1,
+   "is_onecert_onboarded": 1,
+   "has_owner": 1,
+   "active_grants": 123
+  },
+  {
+   "app_id": "APP0012",
+   "app_name": "Corporate Website CMS",
+   "criticality_tier": 3,
+   "owning_business_unit": "CCU",
+   "is_regulated": 0,
+   "is_onecert_onboarded": 1,
+   "has_owner": 1,
+   "active_grants": 121
+  },
+  {
+   "app_id": "APP0011",
+   "app_name": "Document Management System",
+   "criticality_tier": 3,
+   "owning_business_unit": "OMQI",
+   "is_regulated": 0,
+   "is_onecert_onboarded": 1,
+   "has_owner": 1,
+   "active_grants": 144
+  }
+ ],
+ "dq": [
+  {
+   "check_id": "DQ-01",
+   "description": "Grants referencing an employee not in HR feed",
+   "severity": "BLOCKER",
+   "failed_rows": 0,
+   "status": "PASS"
+  },
+  {
+   "check_id": "DQ-02",
+   "description": "Grants referencing an application not in CMDB",
+   "severity": "BLOCKER",
+   "failed_rows": 0,
+   "status": "PASS"
+  },
+  {
+   "check_id": "DQ-03",
+   "description": "Duplicate grant_id in entitlement extract",
+   "severity": "BLOCKER",
+   "failed_rows": 0,
+   "status": "PASS"
+  },
+  {
+   "check_id": "DQ-04",
+   "description": "ServiceNow requests for unknown employee_id",
+   "severity": "WARN",
+   "failed_rows": 3,
+   "status": "WARN"
+  },
+  {
+   "check_id": "DQ-05",
+   "description": "HR identities with blank business unit",
+   "severity": "WARN",
+   "failed_rows": 4,
+   "status": "WARN"
+  },
+  {
+   "check_id": "DQ-06",
+   "description": "CMDB applications without an accountable owner",
+   "severity": "WARN",
+   "failed_rows": 1,
+   "status": "WARN"
+  },
+  {
+   "check_id": "DQ-07",
+   "description": "Requests fulfilled before they were opened",
+   "severity": "BLOCKER",
+   "failed_rows": 0,
+   "status": "PASS"
+  },
+  {
+   "check_id": "DQ-08",
+   "description": "Review items whose grant is missing from entitlement extract",
+   "severity": "BLOCKER",
+   "failed_rows": 0,
+   "status": "PASS"
+  },
+  {
+   "check_id": "DQ-09",
+   "description": "Grants revoked before they were granted",
+   "severity": "BLOCKER",
+   "failed_rows": 0,
+   "status": "PASS"
+  }
+ ]
+}

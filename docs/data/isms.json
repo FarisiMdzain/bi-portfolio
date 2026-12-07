@@ -1,0 +1,2840 @@
+{
+ "as_of": "2026-11-30",
+ "latest_period": "2026-10",
+ "generated_on": "2026-12-08",
+ "synthetic_data": true,
+ "units": [
+  "GM-OD",
+  "OPERA",
+  "OSH",
+  "ICTD",
+  "CCU",
+  "EMDU",
+  "AMU",
+  "PMU",
+  "OMQI",
+  "STU"
+ ],
+ "thresholds": {
+  "metrics_on_target_pct": {
+   "green": 85,
+   "amber": 70,
+   "higher_is_better": true
+  },
+  "submissions_on_time_pct": {
+   "green": 100,
+   "amber": 90,
+   "higher_is_better": true
+  },
+  "overdue_capa": {
+   "green": 0,
+   "amber": 3,
+   "higher_is_better": false
+  },
+  "capa_closed_on_time_pct": {
+   "green": 90,
+   "amber": 80,
+   "higher_is_better": true
+  },
+  "unauthorised_changes_90d": {
+   "green": 0,
+   "amber": 1,
+   "higher_is_better": false
+  },
+  "change_success_pct_90d": {
+   "green": 95,
+   "amber": 90,
+   "higher_is_better": true
+  },
+  "awareness_pct": {
+   "green": 90,
+   "amber": 80,
+   "higher_is_better": true
+  },
+  "activities_on_time_pct": {
+   "green": 95,
+   "amber": 85,
+   "higher_is_better": true
+  }
+ },
+ "kpis": {
+  "metrics_on_target_pct": {
+   "value": 50.0,
+   "rag": "Red",
+   "label": "Security metrics on target"
+  },
+  "submissions_on_time_pct": {
+   "value": 87.5,
+   "rag": "Red",
+   "label": "Metric submissions by the 15th"
+  },
+  "overdue_capa": {
+   "value": 14,
+   "rag": "Red",
+   "label": "Overdue CAPA"
+  },
+  "capa_closed_on_time_pct": {
+   "value": 84.9,
+   "rag": "Amber",
+   "label": "CAPA closed within target date"
+  },
+  "unauthorised_changes_90d": {
+   "value": 0,
+   "rag": "Green",
+   "label": "Unauthorised changes (90 days)"
+  },
+  "change_success_pct_90d": {
+   "value": 89.2,
+   "rag": "Red",
+   "label": "Change success rate (90 days)"
+  },
+  "awareness_pct": {
+   "value": 90.7,
+   "rag": "Green",
+   "label": "IS awareness completion"
+  },
+  "activities_on_time_pct": {
+   "value": 100.0,
+   "rag": "Green",
+   "label": "Routine ISMS activities on time (Nov)"
+  }
+ },
+ "periods": [
+  "2026-01",
+  "2026-02",
+  "2026-03",
+  "2026-04",
+  "2026-05",
+  "2026-06",
+  "2026-07",
+  "2026-08",
+  "2026-09",
+  "2026-10"
+ ],
+ "metrics": [
+  {
+   "metric_id": "SM-01",
+   "metric_name": "Critical patches applied within 30 days",
+   "iso_ref": "A.8.8",
+   "owner_unit": "ICTD",
+   "uom": "%",
+   "target": 95.0,
+   "amber_threshold": 90.0,
+   "higher_is_better": 1,
+   "data_source": "Patch management console",
+   "effective_from": "2026-01",
+   "effective_to": null,
+   "values": {
+    "2026-01": {
+     "value": 84.8,
+     "rag": "Red",
+     "on_time": false
+    },
+    "2026-02": {
+     "value": 86.7,
+     "rag": "Red",
+     "on_time": false
+    },
+    "2026-03": {
+     "value": 87.6,
+     "rag": "Red",
+     "on_time": true
+    },
+    "2026-04": {
+     "value": 88.7,
+     "rag": "Red",
+     "on_time": false
+    },
+    "2026-05": {
+     "value": 88.2,
+     "rag": "Red",
+     "on_time": true
+    },
+    "2026-06": {
+     "value": 91.0,
+     "rag": "Amber",
+     "on_time": false
+    },
+    "2026-07": {
+     "value": 94.0,
+     "rag": "Amber",
+     "on_time": true
+    },
+    "2026-08": {
+     "value": 90.5,
+     "rag": "Amber",
+     "on_time": true
+    },
+    "2026-09": {
+     "value": 95.2,
+     "rag": "Green",
+     "on_time": true
+    },
+    "2026-10": {
+     "value": 97.4,
+     "rag": "Green",
+     "on_time": true
+    }
+   }
+  },
+  {
+   "metric_id": "SM-02",
+   "metric_name": "Endpoints with active EDR protection",
+   "iso_ref": "A.8.7",
+   "owner_unit": "ICTD",
+   "uom": "%",
+   "target": 98.0,
+   "amber_threshold": 95.0,
+   "higher_is_better": 1,
+   "data_source": "EDR console / CMDB",
+   "effective_from": "2026-01",
+   "effective_to": null,
+   "values": {
+    "2026-01": {
+     "value": 96.4,
+     "rag": "Amber",
+     "on_time": false
+    },
+    "2026-02": {
+     "value": 96.8,
+     "rag": "Amber",
+     "on_time": true
+    },
+    "2026-03": {
+     "value": 94.6,
+     "rag": "Red",
+     "on_time": true
+    },
+    "2026-04": {
+     "value": 97.3,
+     "rag": "Amber",
+     "on_time": true
+    },
+    "2026-05": {
+     "value": 96.2,
+     "rag": "Amber",
+     "on_time": true
+    },
+    "2026-06": {
+     "value": 96.7,
+     "rag": "Amber",
+     "on_time": false
+    },
+    "2026-07": {
+     "value": 96.8,
+     "rag": "Amber",
+     "on_time": true
+    },
+    "2026-08": {
+     "value": 98.3,
+     "rag": "Green",
+     "on_time": false
+    },
+    "2026-09": {
+     "value": 96.6,
+     "rag": "Amber",
+     "on_time": true
+    },
+    "2026-10": {
+     "value": 100.0,
+     "rag": "Green",
+     "on_time": true
+    }
+   }
+  },
+  {
+   "metric_id": "SM-03",
+   "metric_name": "Changes implemented with an approved CR",
+   "iso_ref": "A.8.32",
+   "owner_unit": "ICTD",
+   "uom": "%",
+   "target": 100.0,
+   "amber_threshold": 95.0,
+   "higher_is_better": 1,
+   "data_source": "ServiceNow CHG",
+   "effective_from": "2026-01",
+   "effective_to": "2026-11",
+   "values": {
+    "2026-01": {
+     "value": 95.4,
+     "rag": "Amber",
+     "on_time": false
+    },
+    "2026-02": {
+     "value": 92.4,
+     "rag": "Red",
+     "on_time": true
+    },
+    "2026-03": {
+     "value": 93.8,
+     "rag": "Red",
+     "on_time": false
+    },
+    "2026-04": {
+     "value": 93.6,
+     "rag": "Red",
+     "on_time": true
+    },
+    "2026-05": {
+     "value": 93.4,
+     "rag": "Red",
+     "on_time": true
+    },
+    "2026-06": {
+     "value": 94.8,
+     "rag": "Red",
+     "on_time": false
+    },
+    "2026-07": {
+     "value": 96.4,
+     "rag": "Amber",
+     "on_time": true
+    },
+    "2026-08": {
+     "value": 98.2,
+     "rag": "Amber",
+     "on_time": true
+    },
+    "2026-09": {
+     "value": 97.4,
+     "rag": "Amber",
+     "on_time": true
+    },
+    "2026-10": {
+     "value": 96.2,
+     "rag": "Amber",
+     "on_time": false
+    }
+   }
+  },
+  {
+   "metric_id": "SM-04",
+   "metric_name": "User access reviews completed on time",
+   "iso_ref": "A.5.18",
+   "owner_unit": "OPERA",
+   "uom": "%",
+   "target": 95.0,
+   "amber_threshold": 90.0,
+   "higher_is_better": 1,
+   "data_source": "OneCert / access review records",
+   "effective_from": "2026-01",
+   "effective_to": null,
+   "values": {
+    "2026-01": {
+     "value": 89.3,
+     "rag": "Red",
+     "on_time": false
+    },
+    "2026-02": {
+     "value": 88.2,
+     "rag": "Red",
+     "on_time": true
+    },
+    "2026-03": {
+     "value": 90.6,
+     "rag": "Amber",
+     "on_time": true
+    },
+    "2026-04": {
+     "value": 89.6,
+     "rag": "Red",
+     "on_time": true
+    },
+    "2026-05": {
+     "value": 91.7,
+     "rag": "Amber",
+     "on_time": false
+    },
+    "2026-06": {
+     "value": 91.3,
+     "rag": "Amber",
+     "on_time": false
+    },
+    "2026-07": {
+     "value": 93.2,
+     "rag": "Amber",
+     "on_time": true
+    },
+    "2026-08": {
+     "value": 93.7,
+     "rag": "Amber",
+     "on_time": true
+    },
+    "2026-09": {
+     "value": 95.2,
+     "rag": "Green",
+     "on_time": true
+    },
+    "2026-10": {
+     "value": 91.8,
+     "rag": "Amber",
+     "on_time": true
+    }
+   }
+  },
+  {
+   "metric_id": "SM-05",
+   "metric_name": "Backup restore tests successful",
+   "iso_ref": "A.8.13",
+   "owner_unit": "ICTD",
+   "uom": "%",
+   "target": 100.0,
+   "amber_threshold": 90.0,
+   "higher_is_better": 1,
+   "data_source": "Backup restore test log",
+   "effective_from": "2026-01",
+   "effective_to": null,
+   "values": {
+    "2026-01": {
+     "value": 90.0,
+     "rag": "Amber",
+     "on_time": true
+    },
+    "2026-02": {
+     "value": 100.0,
+     "rag": "Green",
+     "on_time": false
+    },
+    "2026-03": {
+     "value": 100.0,
+     "rag": "Green",
+     "on_time": false
+    },
+    "2026-04": {
+     "value": 100.0,
+     "rag": "Green",
+     "on_time": true
+    },
+    "2026-05": {
+     "value": 100.0,
+     "rag": "Green",
+     "on_time": false
+    },
+    "2026-06": {
+     "value": 90.0,
+     "rag": "Amber",
+     "on_time": true
+    },
+    "2026-07": {
+     "value": 100.0,
+     "rag": "Green",
+     "on_time": true
+    },
+    "2026-08": {
+     "value": 90.0,
+     "rag": "Amber",
+     "on_time": false
+    },
+    "2026-09": {
+     "value": 100.0,
+     "rag": "Green",
+     "on_time": true
+    },
+    "2026-10": {
+     "value": 100.0,
+     "rag": "Green",
+     "on_time": true
+    }
+   }
+  },
+  {
+   "metric_id": "SM-06",
+   "metric_name": "Phishing simulation click rate",
+   "iso_ref": "A.6.3",
+   "owner_unit": "OPERA",
+   "uom": "%",
+   "target": 5.0,
+   "amber_threshold": 10.0,
+   "higher_is_better": 0,
+   "data_source": "Phishing simulation platform",
+   "effective_from": "2026-01",
+   "effective_to": null,
+   "values": {
+    "2026-01": {
+     "value": 15.0,
+     "rag": "Red",
+     "on_time": false
+    },
+    "2026-02": {
+     "value": 12.4,
+     "rag": "Red",
+     "on_time": false
+    },
+    "2026-03": {
+     "value": 12.8,
+     "rag": "Red",
+     "on_time": false
+    },
+    "2026-04": {
+     "value": 9.9,
+     "rag": "Amber",
+     "on_time": true
+    },
+    "2026-05": {
+     "value": 9.3,
+     "rag": "Amber",
+     "on_time": false
+    },
+    "2026-06": {
+     "value": 10.2,
+     "rag": "Red",
+     "on_time": true
+    },
+    "2026-07": {
+     "value": 7.4,
+     "rag": "Amber",
+     "on_time": true
+    },
+    "2026-08": {
+     "value": 8.7,
+     "rag": "Amber",
+     "on_time": true
+    },
+    "2026-09": {
+     "value": 7.4,
+     "rag": "Amber",
+     "on_time": true
+    },
+    "2026-10": {
+     "value": 6.1,
+     "rag": "Amber",
+     "on_time": true
+    }
+   }
+  },
+  {
+   "metric_id": "SM-07",
+   "metric_name": "Security incidents responded to within SLA",
+   "iso_ref": "A.5.26",
+   "owner_unit": "ICTD",
+   "uom": "%",
+   "target": 90.0,
+   "amber_threshold": 80.0,
+   "higher_is_better": 1,
+   "data_source": "ServiceNow incident",
+   "effective_from": "2026-01",
+   "effective_to": null,
+   "values": {
+    "2026-01": {
+     "value": 83.6,
+     "rag": "Amber",
+     "on_time": false
+    },
+    "2026-02": {
+     "value": 84.4,
+     "rag": "Amber",
+     "on_time": true
+    },
+    "2026-03": {
+     "value": 86.2,
+     "rag": "Amber",
+     "on_time": true
+    },
+    "2026-04": {
+     "value": 86.1,
+     "rag": "Amber",
+     "on_time": true
+    },
+    "2026-05": {
+     "value": 88.5,
+     "rag": "Amber",
+     "on_time": false
+    },
+    "2026-06": {
+     "value": 88.3,
+     "rag": "Amber",
+     "on_time": false
+    },
+    "2026-07": {
+     "value": 88.5,
+     "rag": "Amber",
+     "on_time": true
+    },
+    "2026-08": {
+     "value": 90.4,
+     "rag": "Green",
+     "on_time": true
+    },
+    "2026-09": {
+     "value": 91.7,
+     "rag": "Green",
+     "on_time": true
+    },
+    "2026-10": {
+     "value": 91.6,
+     "rag": "Green",
+     "on_time": true
+    }
+   }
+  },
+  {
+   "metric_id": "SM-08",
+   "metric_name": "Staff completed IS awareness (YTD)",
+   "iso_ref": "A.6.3",
+   "owner_unit": "OPERA",
+   "uom": "%",
+   "target": 90.0,
+   "amber_threshold": 80.0,
+   "higher_is_better": 1,
+   "data_source": "LMS completion report",
+   "effective_from": "2026-01",
+   "effective_to": null,
+   "values": {
+    "2026-01": {
+     "value": 7.1,
+     "rag": "Red",
+     "on_time": true
+    },
+    "2026-02": {
+     "value": 16.2,
+     "rag": "Red",
+     "on_time": false
+    },
+    "2026-03": {
+     "value": 24.5,
+     "rag": "Red",
+     "on_time": false
+    },
+    "2026-04": {
+     "value": 33.2,
+     "rag": "Red",
+     "on_time": false
+    },
+    "2026-05": {
+     "value": 42.2,
+     "rag": "Red",
+     "on_time": true
+    },
+    "2026-06": {
+     "value": 51.1,
+     "rag": "Red",
+     "on_time": false
+    },
+    "2026-07": {
+     "value": 59.3,
+     "rag": "Red",
+     "on_time": true
+    },
+    "2026-08": {
+     "value": 69.9,
+     "rag": "Red",
+     "on_time": true
+    },
+    "2026-09": {
+     "value": 77.3,
+     "rag": "Red",
+     "on_time": true
+    },
+    "2026-10": {
+     "value": 84.8,
+     "rag": "Amber",
+     "on_time": true
+    }
+   }
+  }
+ ],
+ "metric_change_log": [
+  {
+   "effective": "2026-12",
+   "change": "SM-03 'Changes implemented with an approved CR' (A.8.32) replaced by SM-03R 'Critical suppliers evaluated for IS requirements' (A.5.22)",
+   "reason": "SIRIM surveillance audit OFI on supplier review (CAPA-26-071). Change control stays monitored through the change-request KPIs on this page"
+  }
+ ],
+ "submission_timeliness": [
+  {
+   "period": "2026-01",
+   "submissions": 8,
+   "on_time": 2,
+   "on_time_pct": 25.0
+  },
+  {
+   "period": "2026-02",
+   "submissions": 8,
+   "on_time": 4,
+   "on_time_pct": 50.0
+  },
+  {
+   "period": "2026-03",
+   "submissions": 8,
+   "on_time": 4,
+   "on_time_pct": 50.0
+  },
+  {
+   "period": "2026-04",
+   "submissions": 8,
+   "on_time": 6,
+   "on_time_pct": 75.0
+  },
+  {
+   "period": "2026-05",
+   "submissions": 8,
+   "on_time": 4,
+   "on_time_pct": 50.0
+  },
+  {
+   "period": "2026-06",
+   "submissions": 8,
+   "on_time": 2,
+   "on_time_pct": 25.0
+  },
+  {
+   "period": "2026-07",
+   "submissions": 8,
+   "on_time": 8,
+   "on_time_pct": 100.0
+  },
+  {
+   "period": "2026-08",
+   "submissions": 8,
+   "on_time": 6,
+   "on_time_pct": 75.0
+  },
+  {
+   "period": "2026-09",
+   "submissions": 8,
+   "on_time": 8,
+   "on_time_pct": 100.0
+  },
+  {
+   "period": "2026-10",
+   "submissions": 8,
+   "on_time": 7,
+   "on_time_pct": 87.5
+  }
+ ],
+ "capa": [
+  {
+   "capa_id": "CAPA-26-001",
+   "source": "Internal ISMS Audit",
+   "finding_type": "Minor NC",
+   "iso_ref": "A.8.15",
+   "owner_unit": "ICTD",
+   "raised_date": "2026-01-08",
+   "target_date": "2026-03-09",
+   "closed_date": "2026-02-06",
+   "root_cause": "Resource constraint",
+   "status": "Closed on time",
+   "days_overdue": null
+  },
+  {
+   "capa_id": "CAPA-26-002",
+   "source": "Management Review",
+   "finding_type": "OFI",
+   "iso_ref": "A.8.8",
+   "owner_unit": "ICTD",
+   "raised_date": "2026-03-07",
+   "target_date": "2026-06-05",
+   "closed_date": "2026-05-06",
+   "root_cause": "System limitation",
+   "status": "Closed on time",
+   "days_overdue": null
+  },
+  {
+   "capa_id": "CAPA-26-003",
+   "source": "Risk Assessment",
+   "finding_type": "OFI",
+   "iso_ref": "A.5.15",
+   "owner_unit": "OPERA",
+   "raised_date": "2026-03-03",
+   "target_date": "2026-06-01",
+   "closed_date": "2026-06-17",
+   "root_cause": "Owner not assigned",
+   "status": "Closed late",
+   "days_overdue": null
+  },
+  {
+   "capa_id": "CAPA-26-004",
+   "source": "Internal ISMS Audit",
+   "finding_type": "Minor NC",
+   "iso_ref": "A.5.15",
+   "owner_unit": "ICTD",
+   "raised_date": "2026-10-13",
+   "target_date": "2026-12-12",
+   "closed_date": null,
+   "root_cause": "Process not documented",
+   "status": "Open (within target)",
+   "days_overdue": null
+  },
+  {
+   "capa_id": "CAPA-26-005",
+   "source": "SIRIM Surveillance Audit",
+   "finding_type": "OFI",
+   "iso_ref": "Clause 10.2",
+   "owner_unit": "OSH",
+   "raised_date": "2026-06-18",
+   "target_date": "2026-09-16",
+   "closed_date": "2026-08-30",
+   "root_cause": "Evidence not retained",
+   "status": "Closed on time",
+   "days_overdue": null
+  },
+  {
+   "capa_id": "CAPA-26-006",
+   "source": "Internal ISMS Audit",
+   "finding_type": "OFI",
+   "iso_ref": "Clause 9.1",
+   "owner_unit": "CCU",
+   "raised_date": "2026-07-19",
+   "target_date": "2026-10-17",
+   "closed_date": "2026-09-06",
+   "root_cause": "Evidence not retained",
+   "status": "Closed on time",
+   "days_overdue": null
+  },
+  {
+   "capa_id": "CAPA-26-007",
+   "source": "Risk Assessment",
+   "finding_type": "OFI",
+   "iso_ref": "A.8.32",
+   "owner_unit": "AMU",
+   "raised_date": "2026-03-20",
+   "target_date": "2026-06-18",
+   "closed_date": "2026-04-25",
+   "root_cause": "Process not documented",
+   "status": "Closed on time",
+   "days_overdue": null
+  },
+  {
+   "capa_id": "CAPA-26-008",
+   "source": "Internal ISMS Audit",
+   "finding_type": "Major NC",
+   "iso_ref": "Clause 10.2",
+   "owner_unit": "ICTD",
+   "raised_date": "2026-08-30",
+   "target_date": "2026-09-29",
+   "closed_date": "2026-09-24",
+   "root_cause": "Process not documented",
+   "status": "Closed on time",
+   "days_overdue": null
+  },
+  {
+   "capa_id": "CAPA-26-009",
+   "source": "Risk Assessment",
+   "finding_type": "OFI",
+   "iso_ref": "Clause 10.2",
+   "owner_unit": "OMQI",
+   "raised_date": "2026-08-04",
+   "target_date": "2026-11-02",
+   "closed_date": "2026-09-22",
+   "root_cause": "System limitation",
+   "status": "Closed on time",
+   "days_overdue": null
+  },
+  {
+   "capa_id": "CAPA-26-010",
+   "source": "Internal ISMS Audit",
+   "finding_type": "OFI",
+   "iso_ref": "Clause 9.1",
+   "owner_unit": "CCU",
+   "raised_date": "2026-01-05",
+   "target_date": "2026-04-05",
+   "closed_date": null,
+   "root_cause": "Evidence not retained",
+   "status": "Overdue",
+   "days_overdue": 239
+  },
+  {
+   "capa_id": "CAPA-26-011",
+   "source": "Risk Assessment",
+   "finding_type": "OFI",
+   "iso_ref": "A.5.9",
+   "owner_unit": "ICTD",
+   "raised_date": "2026-06-14",
+   "target_date": "2026-09-12",
+   "closed_date": null,
+   "root_cause": "Owner not assigned",
+   "status": "Overdue",
+   "days_overdue": 79
+  },
+  {
+   "capa_id": "CAPA-26-012",
+   "source": "SIRIM Surveillance Audit",
+   "finding_type": "OFI",
+   "iso_ref": "A.7.10",
+   "owner_unit": "OSH",
+   "raised_date": "2026-06-18",
+   "target_date": "2026-09-16",
+   "closed_date": "2026-08-31",
+   "root_cause": "Awareness gap",
+   "status": "Closed on time",
+   "days_overdue": null
+  },
+  {
+   "capa_id": "CAPA-26-013",
+   "source": "Internal ISMS Audit",
+   "finding_type": "Minor NC",
+   "iso_ref": "Clause 7.5",
+   "owner_unit": "PMU",
+   "raised_date": "2026-10-12",
+   "target_date": "2026-12-11",
+   "closed_date": "2026-11-14",
+   "root_cause": "Evidence not retained",
+   "status": "Closed on time",
+   "days_overdue": null
+  },
+  {
+   "capa_id": "CAPA-26-014",
+   "source": "SIRIM Surveillance Audit",
+   "finding_type": "Minor NC",
+   "iso_ref": "A.5.30",
+   "owner_unit": "OSH",
+   "raised_date": "2026-06-18",
+   "target_date": "2026-08-17",
+   "closed_date": "2026-08-11",
+   "root_cause": "Process not documented",
+   "status": "Closed on time",
+   "days_overdue": null
+  },
+  {
+   "capa_id": "CAPA-26-015",
+   "source": "Internal ISMS Audit",
+   "finding_type": "OFI",
+   "iso_ref": "Clause 9.1",
+   "owner_unit": "CCU",
+   "raised_date": "2026-07-29",
+   "target_date": "2026-10-27",
+   "closed_date": "2026-09-13",
+   "root_cause": "Owner not assigned",
+   "status": "Closed on time",
+   "days_overdue": null
+  },
+  {
+   "capa_id": "CAPA-26-016",
+   "source": "Risk Assessment",
+   "finding_type": "OFI",
+   "iso_ref": "A.8.13",
+   "owner_unit": "EMDU",
+   "raised_date": "2026-08-25",
+   "target_date": "2026-11-23",
+   "closed_date": "2026-10-05",
+   "root_cause": "Owner not assigned",
+   "status": "Closed on time",
+   "days_overdue": null
+  },
+  {
+   "capa_id": "CAPA-26-017",
+   "source": "Security Incident",
+   "finding_type": "Major NC",
+   "iso_ref": "Clause 6.1.3",
+   "owner_unit": "ICTD",
+   "raised_date": "2026-07-23",
+   "target_date": "2026-08-22",
+   "closed_date": "2026-08-16",
+   "root_cause": "Process not documented",
+   "status": "Closed on time",
+   "days_overdue": null
+  },
+  {
+   "capa_id": "CAPA-26-018",
+   "source": "Risk Assessment",
+   "finding_type": "OFI",
+   "iso_ref": "A.5.15",
+   "owner_unit": "AMU",
+   "raised_date": "2026-02-13",
+   "target_date": "2026-05-14",
+   "closed_date": "2026-03-28",
+   "root_cause": "Owner not assigned",
+   "status": "Closed on time",
+   "days_overdue": null
+  },
+  {
+   "capa_id": "CAPA-26-019",
+   "source": "SIRIM Surveillance Audit",
+   "finding_type": "OFI",
+   "iso_ref": "A.5.22",
+   "owner_unit": "PMU",
+   "raised_date": "2026-06-18",
+   "target_date": "2026-09-16",
+   "closed_date": null,
+   "root_cause": "Resource constraint",
+   "status": "Overdue",
+   "days_overdue": 75
+  },
+  {
+   "capa_id": "CAPA-26-020",
+   "source": "SIRIM Surveillance Audit",
+   "finding_type": "Minor NC",
+   "iso_ref": "A.7.10",
+   "owner_unit": "ICTD",
+   "raised_date": "2026-06-18",
+   "target_date": "2026-08-17",
+   "closed_date": "2026-07-24",
+   "root_cause": "Process not documented",
+   "status": "Closed on time",
+   "days_overdue": null
+  },
+  {
+   "capa_id": "CAPA-26-021",
+   "source": "Management Review",
+   "finding_type": "OFI",
+   "iso_ref": "A.6.3",
+   "owner_unit": "ICTD",
+   "raised_date": "2026-04-02",
+   "target_date": "2026-07-01",
+   "closed_date": "2026-08-11",
+   "root_cause": "System limitation",
+   "status": "Closed late",
+   "days_overdue": null
+  },
+  {
+   "capa_id": "CAPA-26-022",
+   "source": "Risk Assessment",
+   "finding_type": "OFI",
+   "iso_ref": "A.8.15",
+   "owner_unit": "ICTD",
+   "raised_date": "2026-07-18",
+   "target_date": "2026-10-16",
+   "closed_date": "2026-08-30",
+   "root_cause": "System limitation",
+   "status": "Closed on time",
+   "days_overdue": null
+  },
+  {
+   "capa_id": "CAPA-26-023",
+   "source": "Internal ISMS Audit",
+   "finding_type": "OFI",
+   "iso_ref": "Clause 9.1",
+   "owner_unit": "AMU",
+   "raised_date": "2026-04-12",
+   "target_date": "2026-07-11",
+   "closed_date": "2026-06-30",
+   "root_cause": "Resource constraint",
+   "status": "Closed on time",
+   "days_overdue": null
+  },
+  {
+   "capa_id": "CAPA-26-024",
+   "source": "Risk Assessment",
+   "finding_type": "OFI",
+   "iso_ref": "A.8.15",
+   "owner_unit": "OPERA",
+   "raised_date": "2026-01-29",
+   "target_date": "2026-04-29",
+   "closed_date": "2026-04-17",
+   "root_cause": "Owner not assigned",
+   "status": "Closed on time",
+   "days_overdue": null
+  },
+  {
+   "capa_id": "CAPA-26-025",
+   "source": "Internal ISMS Audit",
+   "finding_type": "Minor NC",
+   "iso_ref": "Clause 9.1",
+   "owner_unit": "GM-OD",
+   "raised_date": "2026-05-01",
+   "target_date": "2026-06-30",
+   "closed_date": null,
+   "root_cause": "Evidence not retained",
+   "status": "Overdue",
+   "days_overdue": 153
+  },
+  {
+   "capa_id": "CAPA-26-026",
+   "source": "Management Review",
+   "finding_type": "Minor NC",
+   "iso_ref": "Clause 6.1.3",
+   "owner_unit": "ICTD",
+   "raised_date": "2026-10-23",
+   "target_date": "2026-12-22",
+   "closed_date": "2026-11-16",
+   "root_cause": "System limitation",
+   "status": "Closed on time",
+   "days_overdue": null
+  },
+  {
+   "capa_id": "CAPA-26-027",
+   "source": "Internal ISMS Audit",
+   "finding_type": "Minor NC",
+   "iso_ref": "A.5.22",
+   "owner_unit": "GM-OD",
+   "raised_date": "2026-05-30",
+   "target_date": "2026-07-29",
+   "closed_date": "2026-07-10",
+   "root_cause": "Awareness gap",
+   "status": "Closed on time",
+   "days_overdue": null
+  },
+  {
+   "capa_id": "CAPA-26-028",
+   "source": "Risk Assessment",
+   "finding_type": "OFI",
+   "iso_ref": "A.5.18",
+   "owner_unit": "OPERA",
+   "raised_date": "2026-07-07",
+   "target_date": "2026-10-05",
+   "closed_date": "2026-08-27",
+   "root_cause": "Awareness gap",
+   "status": "Closed on time",
+   "days_overdue": null
+  },
+  {
+   "capa_id": "CAPA-26-029",
+   "source": "Internal ISMS Audit",
+   "finding_type": "Minor NC",
+   "iso_ref": "A.5.30",
+   "owner_unit": "OSH",
+   "raised_date": "2026-08-02",
+   "target_date": "2026-10-01",
+   "closed_date": "2026-08-26",
+   "root_cause": "Awareness gap",
+   "status": "Closed on time",
+   "days_overdue": null
+  },
+  {
+   "capa_id": "CAPA-26-030",
+   "source": "Security Incident",
+   "finding_type": "Minor NC",
+   "iso_ref": "A.8.13",
+   "owner_unit": "ICTD",
+   "raised_date": "2026-09-16",
+   "target_date": "2026-11-15",
+   "closed_date": null,
+   "root_cause": "Owner not assigned",
+   "status": "Overdue",
+   "days_overdue": 15
+  },
+  {
+   "capa_id": "CAPA-26-031",
+   "source": "SIRIM Surveillance Audit",
+   "finding_type": "OFI",
+   "iso_ref": "Clause 6.1.3",
+   "owner_unit": "OPERA",
+   "raised_date": "2026-06-18",
+   "target_date": "2026-09-16",
+   "closed_date": "2026-08-17",
+   "root_cause": "Evidence not retained",
+   "status": "Closed on time",
+   "days_overdue": null
+  },
+  {
+   "capa_id": "CAPA-26-032",
+   "source": "Internal ISMS Audit",
+   "finding_type": "Minor NC",
+   "iso_ref": "A.5.9",
+   "owner_unit": "ICTD",
+   "raised_date": "2026-10-25",
+   "target_date": "2026-12-24",
+   "closed_date": "2026-11-23",
+   "root_cause": "Evidence not retained",
+   "status": "Closed on time",
+   "days_overdue": null
+  },
+  {
+   "capa_id": "CAPA-26-033",
+   "source": "Internal ISMS Audit",
+   "finding_type": "OFI",
+   "iso_ref": "A.5.18",
+   "owner_unit": "ICTD",
+   "raised_date": "2026-03-03",
+   "target_date": "2026-06-01",
+   "closed_date": "2026-04-15",
+   "root_cause": "Process not documented",
+   "status": "Closed on time",
+   "days_overdue": null
+  },
+  {
+   "capa_id": "CAPA-26-034",
+   "source": "SIRIM Surveillance Audit",
+   "finding_type": "Minor NC",
+   "iso_ref": "Clause 9.2",
+   "owner_unit": "CCU",
+   "raised_date": "2026-06-18",
+   "target_date": "2026-08-17",
+   "closed_date": "2026-09-12",
+   "root_cause": "Evidence not retained",
+   "status": "Closed late",
+   "days_overdue": null
+  },
+  {
+   "capa_id": "CAPA-26-035",
+   "source": "Internal ISMS Audit",
+   "finding_type": "Minor NC",
+   "iso_ref": "A.8.15",
+   "owner_unit": "OSH",
+   "raised_date": "2026-06-07",
+   "target_date": "2026-08-06",
+   "closed_date": "2026-07-24",
+   "root_cause": "Process not documented",
+   "status": "Closed on time",
+   "days_overdue": null
+  },
+  {
+   "capa_id": "CAPA-26-036",
+   "source": "SIRIM Surveillance Audit",
+   "finding_type": "OFI",
+   "iso_ref": "A.8.13",
+   "owner_unit": "OPERA",
+   "raised_date": "2026-06-18",
+   "target_date": "2026-09-16",
+   "closed_date": null,
+   "root_cause": "Process not documented",
+   "status": "Overdue",
+   "days_overdue": 75
+  },
+  {
+   "capa_id": "CAPA-26-037",
+   "source": "Internal ISMS Audit",
+   "finding_type": "OFI",
+   "iso_ref": "A.5.15",
+   "owner_unit": "OMQI",
+   "raised_date": "2026-02-15",
+   "target_date": "2026-05-16",
+   "closed_date": null,
+   "root_cause": "Awareness gap",
+   "status": "Overdue",
+   "days_overdue": 198
+  },
+  {
+   "capa_id": "CAPA-26-038",
+   "source": "Internal ISMS Audit",
+   "finding_type": "OFI",
+   "iso_ref": "A.8.15",
+   "owner_unit": "ICTD",
+   "raised_date": "2026-01-11",
+   "target_date": "2026-04-11",
+   "closed_date": "2026-02-16",
+   "root_cause": "Process not documented",
+   "status": "Closed on time",
+   "days_overdue": null
+  },
+  {
+   "capa_id": "CAPA-26-039",
+   "source": "SIRIM Surveillance Audit",
+   "finding_type": "OFI",
+   "iso_ref": "Clause 6.1.3",
+   "owner_unit": "AMU",
+   "raised_date": "2026-06-18",
+   "target_date": "2026-09-16",
+   "closed_date": "2026-07-24",
+   "root_cause": "Evidence not retained",
+   "status": "Closed on time",
+   "days_overdue": null
+  },
+  {
+   "capa_id": "CAPA-26-040",
+   "source": "SIRIM Surveillance Audit",
+   "finding_type": "Minor NC",
+   "iso_ref": "A.7.10",
+   "owner_unit": "AMU",
+   "raised_date": "2026-06-18",
+   "target_date": "2026-08-17",
+   "closed_date": "2026-07-23",
+   "root_cause": "Process not documented",
+   "status": "Closed on time",
+   "days_overdue": null
+  },
+  {
+   "capa_id": "CAPA-26-041",
+   "source": "Risk Assessment",
+   "finding_type": "OFI",
+   "iso_ref": "A.5.30",
+   "owner_unit": "PMU",
+   "raised_date": "2026-07-01",
+   "target_date": "2026-09-29",
+   "closed_date": null,
+   "root_cause": "Process not documented",
+   "status": "Overdue",
+   "days_overdue": 62
+  },
+  {
+   "capa_id": "CAPA-26-042",
+   "source": "Management Review",
+   "finding_type": "OFI",
+   "iso_ref": "A.5.23",
+   "owner_unit": "OSH",
+   "raised_date": "2026-07-11",
+   "target_date": "2026-10-09",
+   "closed_date": "2026-11-15",
+   "root_cause": "Resource constraint",
+   "status": "Closed late",
+   "days_overdue": null
+  },
+  {
+   "capa_id": "CAPA-26-043",
+   "source": "Security Incident",
+   "finding_type": "Minor NC",
+   "iso_ref": "Clause 9.2",
+   "owner_unit": "OSH",
+   "raised_date": "2026-10-15",
+   "target_date": "2026-12-14",
+   "closed_date": null,
+   "root_cause": "Awareness gap",
+   "status": "Open (within target)",
+   "days_overdue": null
+  },
+  {
+   "capa_id": "CAPA-26-044",
+   "source": "Security Incident",
+   "finding_type": "Minor NC",
+   "iso_ref": "A.6.3",
+   "owner_unit": "ICTD",
+   "raised_date": "2026-05-31",
+   "target_date": "2026-07-30",
+   "closed_date": "2026-07-15",
+   "root_cause": "Resource constraint",
+   "status": "Closed on time",
+   "days_overdue": null
+  },
+  {
+   "capa_id": "CAPA-26-045",
+   "source": "Management Review",
+   "finding_type": "OFI",
+   "iso_ref": "A.8.32",
+   "owner_unit": "OPERA",
+   "raised_date": "2026-10-12",
+   "target_date": "2027-01-10",
+   "closed_date": null,
+   "root_cause": "Process not documented",
+   "status": "Open (within target)",
+   "days_overdue": null
+  },
+  {
+   "capa_id": "CAPA-26-046",
+   "source": "Internal ISMS Audit",
+   "finding_type": "Minor NC",
+   "iso_ref": "A.5.22",
+   "owner_unit": "OSH",
+   "raised_date": "2026-07-27",
+   "target_date": "2026-09-25",
+   "closed_date": "2026-09-16",
+   "root_cause": "Process not documented",
+   "status": "Closed on time",
+   "days_overdue": null
+  },
+  {
+   "capa_id": "CAPA-26-047",
+   "source": "Management Review",
+   "finding_type": "OFI",
+   "iso_ref": "A.8.8",
+   "owner_unit": "ICTD",
+   "raised_date": "2026-03-08",
+   "target_date": "2026-06-06",
+   "closed_date": "2026-06-14",
+   "root_cause": "Owner not assigned",
+   "status": "Closed late",
+   "days_overdue": null
+  },
+  {
+   "capa_id": "CAPA-26-048",
+   "source": "Internal ISMS Audit",
+   "finding_type": "OFI",
+   "iso_ref": "Clause 9.1",
+   "owner_unit": "ICTD",
+   "raised_date": "2026-01-09",
+   "target_date": "2026-04-09",
+   "closed_date": "2026-02-15",
+   "root_cause": "Owner not assigned",
+   "status": "Closed on time",
+   "days_overdue": null
+  },
+  {
+   "capa_id": "CAPA-26-049",
+   "source": "SIRIM Surveillance Audit",
+   "finding_type": "Minor NC",
+   "iso_ref": "A.8.13",
+   "owner_unit": "OSH",
+   "raised_date": "2026-06-18",
+   "target_date": "2026-08-17",
+   "closed_date": "2026-07-14",
+   "root_cause": "Awareness gap",
+   "status": "Closed on time",
+   "days_overdue": null
+  },
+  {
+   "capa_id": "CAPA-26-050",
+   "source": "Internal ISMS Audit",
+   "finding_type": "OFI",
+   "iso_ref": "A.5.22",
+   "owner_unit": "CCU",
+   "raised_date": "2026-03-23",
+   "target_date": "2026-06-21",
+   "closed_date": "2026-07-14",
+   "root_cause": "Resource constraint",
+   "status": "Closed late",
+   "days_overdue": null
+  },
+  {
+   "capa_id": "CAPA-26-051",
+   "source": "Management Review",
+   "finding_type": "Minor NC",
+   "iso_ref": "Clause 6.1.3",
+   "owner_unit": "OPERA",
+   "raised_date": "2026-06-12",
+   "target_date": "2026-08-11",
+   "closed_date": "2026-08-10",
+   "root_cause": "System limitation",
+   "status": "Closed on time",
+   "days_overdue": null
+  },
+  {
+   "capa_id": "CAPA-26-052",
+   "source": "Internal ISMS Audit",
+   "finding_type": "OFI",
+   "iso_ref": "A.6.3",
+   "owner_unit": "OMQI",
+   "raised_date": "2026-04-10",
+   "target_date": "2026-07-09",
+   "closed_date": "2026-08-06",
+   "root_cause": "Evidence not retained",
+   "status": "Closed late",
+   "days_overdue": null
+  },
+  {
+   "capa_id": "CAPA-26-053",
+   "source": "Internal ISMS Audit",
+   "finding_type": "OFI",
+   "iso_ref": "Clause 10.2",
+   "owner_unit": "CCU",
+   "raised_date": "2026-07-16",
+   "target_date": "2026-10-14",
+   "closed_date": "2026-09-23",
+   "root_cause": "Process not documented",
+   "status": "Closed on time",
+   "days_overdue": null
+  },
+  {
+   "capa_id": "CAPA-26-054",
+   "source": "SIRIM Surveillance Audit",
+   "finding_type": "OFI",
+   "iso_ref": "A.5.22",
+   "owner_unit": "OSH",
+   "raised_date": "2026-06-18",
+   "target_date": "2026-09-16",
+   "closed_date": null,
+   "root_cause": "System limitation",
+   "status": "Overdue",
+   "days_overdue": 75
+  },
+  {
+   "capa_id": "CAPA-26-055",
+   "source": "Risk Assessment",
+   "finding_type": "Minor NC",
+   "iso_ref": "A.8.15",
+   "owner_unit": "PMU",
+   "raised_date": "2026-11-21",
+   "target_date": "2027-01-20",
+   "closed_date": null,
+   "root_cause": "Process not documented",
+   "status": "Open (within target)",
+   "days_overdue": null
+  },
+  {
+   "capa_id": "CAPA-26-056",
+   "source": "Internal ISMS Audit",
+   "finding_type": "Minor NC",
+   "iso_ref": "A.8.15",
+   "owner_unit": "PMU",
+   "raised_date": "2026-08-22",
+   "target_date": "2026-10-21",
+   "closed_date": null,
+   "root_cause": "Awareness gap",
+   "status": "Overdue",
+   "days_overdue": 40
+  },
+  {
+   "capa_id": "CAPA-26-057",
+   "source": "Management Review",
+   "finding_type": "OFI",
+   "iso_ref": "A.8.15",
+   "owner_unit": "ICTD",
+   "raised_date": "2026-07-25",
+   "target_date": "2026-10-23",
+   "closed_date": "2026-10-05",
+   "root_cause": "Awareness gap",
+   "status": "Closed on time",
+   "days_overdue": null
+  },
+  {
+   "capa_id": "CAPA-26-058",
+   "source": "Security Incident",
+   "finding_type": "OFI",
+   "iso_ref": "A.8.8",
+   "owner_unit": "OPERA",
+   "raised_date": "2026-05-07",
+   "target_date": "2026-08-05",
+   "closed_date": "2026-07-04",
+   "root_cause": "Evidence not retained",
+   "status": "Closed on time",
+   "days_overdue": null
+  },
+  {
+   "capa_id": "CAPA-26-059",
+   "source": "SIRIM Surveillance Audit",
+   "finding_type": "OFI",
+   "iso_ref": "A.5.30",
+   "owner_unit": "OPERA",
+   "raised_date": "2026-06-18",
+   "target_date": "2026-09-16",
+   "closed_date": "2026-08-25",
+   "root_cause": "System limitation",
+   "status": "Closed on time",
+   "days_overdue": null
+  },
+  {
+   "capa_id": "CAPA-26-060",
+   "source": "SIRIM Surveillance Audit",
+   "finding_type": "Minor NC",
+   "iso_ref": "Clause 6.1.3",
+   "owner_unit": "OPERA",
+   "raised_date": "2026-06-18",
+   "target_date": "2026-08-17",
+   "closed_date": "2026-08-14",
+   "root_cause": "Owner not assigned",
+   "status": "Closed on time",
+   "days_overdue": null
+  },
+  {
+   "capa_id": "CAPA-26-061",
+   "source": "Internal ISMS Audit",
+   "finding_type": "Minor NC",
+   "iso_ref": "A.7.10",
+   "owner_unit": "OPERA",
+   "raised_date": "2026-02-14",
+   "target_date": "2026-04-15",
+   "closed_date": "2026-04-09",
+   "root_cause": "Process not documented",
+   "status": "Closed on time",
+   "days_overdue": null
+  },
+  {
+   "capa_id": "CAPA-26-062",
+   "source": "SIRIM Surveillance Audit",
+   "finding_type": "Minor NC",
+   "iso_ref": "Clause 9.2",
+   "owner_unit": "EMDU",
+   "raised_date": "2026-06-18",
+   "target_date": "2026-08-17",
+   "closed_date": null,
+   "root_cause": "Awareness gap",
+   "status": "Overdue",
+   "days_overdue": 105
+  },
+  {
+   "capa_id": "CAPA-26-063",
+   "source": "Security Incident",
+   "finding_type": "OFI",
+   "iso_ref": "Clause 9.1",
+   "owner_unit": "OSH",
+   "raised_date": "2026-08-14",
+   "target_date": "2026-11-12",
+   "closed_date": "2026-10-06",
+   "root_cause": "Awareness gap",
+   "status": "Closed on time",
+   "days_overdue": null
+  },
+  {
+   "capa_id": "CAPA-26-064",
+   "source": "Risk Assessment",
+   "finding_type": "Minor NC",
+   "iso_ref": "A.6.3",
+   "owner_unit": "STU",
+   "raised_date": "2026-07-20",
+   "target_date": "2026-09-18",
+   "closed_date": "2026-10-04",
+   "root_cause": "Resource constraint",
+   "status": "Closed late",
+   "days_overdue": null
+  },
+  {
+   "capa_id": "CAPA-26-065",
+   "source": "SIRIM Surveillance Audit",
+   "finding_type": "OFI",
+   "iso_ref": "A.8.15",
+   "owner_unit": "ICTD",
+   "raised_date": "2026-06-18",
+   "target_date": "2026-09-16",
+   "closed_date": "2026-08-27",
+   "root_cause": "Owner not assigned",
+   "status": "Closed on time",
+   "days_overdue": null
+  },
+  {
+   "capa_id": "CAPA-26-066",
+   "source": "Internal ISMS Audit",
+   "finding_type": "OFI",
+   "iso_ref": "A.6.3",
+   "owner_unit": "ICTD",
+   "raised_date": "2026-05-13",
+   "target_date": "2026-08-11",
+   "closed_date": "2026-07-27",
+   "root_cause": "Owner not assigned",
+   "status": "Closed on time",
+   "days_overdue": null
+  },
+  {
+   "capa_id": "CAPA-26-067",
+   "source": "Internal ISMS Audit",
+   "finding_type": "Minor NC",
+   "iso_ref": "A.6.3",
+   "owner_unit": "OPERA",
+   "raised_date": "2026-10-30",
+   "target_date": "2026-12-29",
+   "closed_date": null,
+   "root_cause": "Awareness gap",
+   "status": "Open (within target)",
+   "days_overdue": null
+  },
+  {
+   "capa_id": "CAPA-26-068",
+   "source": "Risk Assessment",
+   "finding_type": "Minor NC",
+   "iso_ref": "A.8.15",
+   "owner_unit": "OMQI",
+   "raised_date": "2026-10-16",
+   "target_date": "2026-12-15",
+   "closed_date": "2026-11-11",
+   "root_cause": "Resource constraint",
+   "status": "Closed on time",
+   "days_overdue": null
+  },
+  {
+   "capa_id": "CAPA-26-069",
+   "source": "Management Review",
+   "finding_type": "Minor NC",
+   "iso_ref": "A.7.10",
+   "owner_unit": "CCU",
+   "raised_date": "2026-08-11",
+   "target_date": "2026-10-10",
+   "closed_date": "2026-09-12",
+   "root_cause": "Awareness gap",
+   "status": "Closed on time",
+   "days_overdue": null
+  },
+  {
+   "capa_id": "CAPA-26-070",
+   "source": "Security Incident",
+   "finding_type": "Minor NC",
+   "iso_ref": "A.7.10",
+   "owner_unit": "CCU",
+   "raised_date": "2026-03-24",
+   "target_date": "2026-05-23",
+   "closed_date": null,
+   "root_cause": "Process not documented",
+   "status": "Overdue",
+   "days_overdue": 191
+  },
+  {
+   "capa_id": "CAPA-26-071",
+   "source": "SIRIM Surveillance Audit",
+   "finding_type": "OFI",
+   "iso_ref": "A.5.22",
+   "owner_unit": "OPERA",
+   "raised_date": "2026-06-18",
+   "target_date": "2026-09-16",
+   "closed_date": null,
+   "root_cause": "Process not documented",
+   "status": "Overdue",
+   "days_overdue": 75
+  },
+  {
+   "capa_id": "CAPA-26-072",
+   "source": "SIRIM Surveillance Audit",
+   "finding_type": "OFI",
+   "iso_ref": "A.5.30",
+   "owner_unit": "Unassigned",
+   "raised_date": "2026-06-18",
+   "target_date": "2026-09-16",
+   "closed_date": null,
+   "root_cause": "Process not documented",
+   "status": "Overdue",
+   "days_overdue": 75
+  }
+ ],
+ "capa_by_unit": [
+  {
+   "owner_unit": "PMU",
+   "raised": 5,
+   "open_items": 4,
+   "overdue": 3,
+   "closed_on_time": 1
+  },
+  {
+   "owner_unit": "OPERA",
+   "raised": 13,
+   "open_items": 4,
+   "overdue": 2,
+   "closed_on_time": 8
+  },
+  {
+   "owner_unit": "ICTD",
+   "raised": 20,
+   "open_items": 3,
+   "overdue": 2,
+   "closed_on_time": 15
+  },
+  {
+   "owner_unit": "OSH",
+   "raised": 11,
+   "open_items": 2,
+   "overdue": 1,
+   "closed_on_time": 8
+  },
+  {
+   "owner_unit": "CCU",
+   "raised": 8,
+   "open_items": 2,
+   "overdue": 2,
+   "closed_on_time": 4
+  },
+  {
+   "owner_unit": "Unassigned",
+   "raised": 1,
+   "open_items": 1,
+   "overdue": 1,
+   "closed_on_time": 0
+  },
+  {
+   "owner_unit": "OMQI",
+   "raised": 4,
+   "open_items": 1,
+   "overdue": 1,
+   "closed_on_time": 2
+  },
+  {
+   "owner_unit": "GM-OD",
+   "raised": 2,
+   "open_items": 1,
+   "overdue": 1,
+   "closed_on_time": 1
+  },
+  {
+   "owner_unit": "EMDU",
+   "raised": 2,
+   "open_items": 1,
+   "overdue": 1,
+   "closed_on_time": 1
+  },
+  {
+   "owner_unit": "STU",
+   "raised": 1,
+   "open_items": 0,
+   "overdue": 0,
+   "closed_on_time": 0
+  },
+  {
+   "owner_unit": "AMU",
+   "raised": 5,
+   "open_items": 0,
+   "overdue": 0,
+   "closed_on_time": 5
+  }
+ ],
+ "changes_monthly": [
+  {
+   "opened_month": "2026-01",
+   "standard": 16,
+   "normal": 14,
+   "emergency": 0,
+   "total": 30,
+   "successful": 27,
+   "unauthorised": 0,
+   "success_pct": 90.0
+  },
+  {
+   "opened_month": "2026-02",
+   "standard": 14,
+   "normal": 16,
+   "emergency": 6,
+   "total": 36,
+   "successful": 34,
+   "unauthorised": 2,
+   "success_pct": 94.4
+  },
+  {
+   "opened_month": "2026-03",
+   "standard": 12,
+   "normal": 14,
+   "emergency": 2,
+   "total": 28,
+   "successful": 22,
+   "unauthorised": 0,
+   "success_pct": 78.6
+  },
+  {
+   "opened_month": "2026-04",
+   "standard": 16,
+   "normal": 12,
+   "emergency": 4,
+   "total": 32,
+   "successful": 31,
+   "unauthorised": 0,
+   "success_pct": 96.9
+  },
+  {
+   "opened_month": "2026-05",
+   "standard": 11,
+   "normal": 16,
+   "emergency": 4,
+   "total": 31,
+   "successful": 28,
+   "unauthorised": 0,
+   "success_pct": 90.3
+  },
+  {
+   "opened_month": "2026-06",
+   "standard": 13,
+   "normal": 14,
+   "emergency": 4,
+   "total": 31,
+   "successful": 29,
+   "unauthorised": 1,
+   "success_pct": 93.5
+  },
+  {
+   "opened_month": "2026-07",
+   "standard": 16,
+   "normal": 11,
+   "emergency": 2,
+   "total": 29,
+   "successful": 27,
+   "unauthorised": 0,
+   "success_pct": 93.1
+  },
+  {
+   "opened_month": "2026-08",
+   "standard": 15,
+   "normal": 18,
+   "emergency": 6,
+   "total": 39,
+   "successful": 37,
+   "unauthorised": 1,
+   "success_pct": 94.9
+  },
+  {
+   "opened_month": "2026-09",
+   "standard": 15,
+   "normal": 18,
+   "emergency": 2,
+   "total": 35,
+   "successful": 31,
+   "unauthorised": 0,
+   "success_pct": 88.6
+  },
+  {
+   "opened_month": "2026-10",
+   "standard": 12,
+   "normal": 10,
+   "emergency": 3,
+   "total": 25,
+   "successful": 23,
+   "unauthorised": 0,
+   "success_pct": 92.0
+  },
+  {
+   "opened_month": "2026-11",
+   "standard": 13,
+   "normal": 8,
+   "emergency": 2,
+   "total": 23,
+   "successful": 20,
+   "unauthorised": 0,
+   "success_pct": 87.0
+  }
+ ],
+ "unauthorised_changes": [
+  {
+   "cr_id": "CHG6100150",
+   "change_type": "Normal",
+   "system": "Corporate Website",
+   "risk": "High",
+   "opened_date": "2026-08-03",
+   "implemented_date": "2026-08-06",
+   "outcome": "Successful"
+  },
+  {
+   "cr_id": "CHG6100131",
+   "change_type": "Normal",
+   "system": "Data Warehouse & BI",
+   "risk": "Medium",
+   "opened_date": "2026-06-08",
+   "implemented_date": "2026-06-17",
+   "outcome": "Successful"
+  },
+  {
+   "cr_id": "CHG6100119",
+   "change_type": "Normal",
+   "system": "Finance & GL",
+   "risk": "Low",
+   "opened_date": "2026-02-20",
+   "implemented_date": "2026-02-24",
+   "outcome": "Successful"
+  },
+  {
+   "cr_id": "CHG6100263",
+   "change_type": "Normal",
+   "system": "e-ORI",
+   "risk": "Medium",
+   "opened_date": "2026-02-03",
+   "implemented_date": "2026-02-04",
+   "outcome": "Successful"
+  }
+ ],
+ "activities": [
+  {
+   "activity_id": "ACT-045",
+   "activity": "Review emergency & failed change requests",
+   "frequency": "Monthly",
+   "owner_unit": "ICTD",
+   "period": "2026-01",
+   "due_date": "2026-01-10",
+   "completed_date": "2026-01-05",
+   "on_time": 1,
+   "status": "On time"
+  },
+  {
+   "activity_id": "ACT-056",
+   "activity": "Privileged access log review",
+   "frequency": "Monthly",
+   "owner_unit": "ICTD",
+   "period": "2026-01",
+   "due_date": "2026-01-10",
+   "completed_date": null,
+   "on_time": 0,
+   "status": "Not done"
+  },
+  {
+   "activity_id": "ACT-001",
+   "activity": "Collect & validate security metrics (all owners)",
+   "frequency": "Monthly",
+   "owner_unit": "OPERA",
+   "period": "2026-01",
+   "due_date": "2026-01-15",
+   "completed_date": "2026-01-10",
+   "on_time": 1,
+   "status": "On time"
+  },
+  {
+   "activity_id": "ACT-012",
+   "activity": "Update ISMS_Reporting single-source workbook",
+   "frequency": "Monthly",
+   "owner_unit": "OPERA",
+   "period": "2026-01",
+   "due_date": "2026-01-15",
+   "completed_date": "2026-01-15",
+   "on_time": 1,
+   "status": "On time"
+  },
+  {
+   "activity_id": "ACT-034",
+   "activity": "CAPA follow-up with action owners",
+   "frequency": "Monthly",
+   "owner_unit": "OMQI",
+   "period": "2026-01",
+   "due_date": "2026-01-20",
+   "completed_date": null,
+   "on_time": 0,
+   "status": "Not done"
+  },
+  {
+   "activity_id": "ACT-023",
+   "activity": "Publish InfoSecure Bulletin",
+   "frequency": "Monthly",
+   "owner_unit": "OPERA",
+   "period": "2026-01",
+   "due_date": "2026-01-25",
+   "completed_date": null,
+   "on_time": 0,
+   "status": "Not done"
+  },
+  {
+   "activity_id": "ACT-046",
+   "activity": "Review emergency & failed change requests",
+   "frequency": "Monthly",
+   "owner_unit": "ICTD",
+   "period": "2026-02",
+   "due_date": "2026-02-10",
+   "completed_date": "2026-03-05",
+   "on_time": 0,
+   "status": "Late"
+  },
+  {
+   "activity_id": "ACT-057",
+   "activity": "Privileged access log review",
+   "frequency": "Monthly",
+   "owner_unit": "ICTD",
+   "period": "2026-02",
+   "due_date": "2026-02-10",
+   "completed_date": "2026-02-12",
+   "on_time": 0,
+   "status": "Late"
+  },
+  {
+   "activity_id": "ACT-002",
+   "activity": "Collect & validate security metrics (all owners)",
+   "frequency": "Monthly",
+   "owner_unit": "OPERA",
+   "period": "2026-02",
+   "due_date": "2026-02-15",
+   "completed_date": "2026-02-15",
+   "on_time": 1,
+   "status": "On time"
+  },
+  {
+   "activity_id": "ACT-013",
+   "activity": "Update ISMS_Reporting single-source workbook",
+   "frequency": "Monthly",
+   "owner_unit": "OPERA",
+   "period": "2026-02",
+   "due_date": "2026-02-15",
+   "completed_date": "2026-02-14",
+   "on_time": 1,
+   "status": "On time"
+  },
+  {
+   "activity_id": "ACT-035",
+   "activity": "CAPA follow-up with action owners",
+   "frequency": "Monthly",
+   "owner_unit": "OMQI",
+   "period": "2026-02",
+   "due_date": "2026-02-20",
+   "completed_date": "2026-02-16",
+   "on_time": 1,
+   "status": "On time"
+  },
+  {
+   "activity_id": "ACT-024",
+   "activity": "Publish InfoSecure Bulletin",
+   "frequency": "Monthly",
+   "owner_unit": "OPERA",
+   "period": "2026-02",
+   "due_date": "2026-02-25",
+   "completed_date": "2026-02-21",
+   "on_time": 1,
+   "status": "On time"
+  },
+  {
+   "activity_id": "ACT-047",
+   "activity": "Review emergency & failed change requests",
+   "frequency": "Monthly",
+   "owner_unit": "ICTD",
+   "period": "2026-03",
+   "due_date": "2026-03-10",
+   "completed_date": "2026-03-06",
+   "on_time": 1,
+   "status": "On time"
+  },
+  {
+   "activity_id": "ACT-058",
+   "activity": "Privileged access log review",
+   "frequency": "Monthly",
+   "owner_unit": "ICTD",
+   "period": "2026-03",
+   "due_date": "2026-03-10",
+   "completed_date": "2026-03-09",
+   "on_time": 1,
+   "status": "On time"
+  },
+  {
+   "activity_id": "ACT-003",
+   "activity": "Collect & validate security metrics (all owners)",
+   "frequency": "Monthly",
+   "owner_unit": "OPERA",
+   "period": "2026-03",
+   "due_date": "2026-03-15",
+   "completed_date": "2026-04-06",
+   "on_time": 0,
+   "status": "Late"
+  },
+  {
+   "activity_id": "ACT-014",
+   "activity": "Update ISMS_Reporting single-source workbook",
+   "frequency": "Monthly",
+   "owner_unit": "OPERA",
+   "period": "2026-03",
+   "due_date": "2026-03-15",
+   "completed_date": null,
+   "on_time": 0,
+   "status": "Not done"
+  },
+  {
+   "activity_id": "ACT-036",
+   "activity": "CAPA follow-up with action owners",
+   "frequency": "Monthly",
+   "owner_unit": "OMQI",
+   "period": "2026-03",
+   "due_date": "2026-03-20",
+   "completed_date": "2026-04-12",
+   "on_time": 0,
+   "status": "Late"
+  },
+  {
+   "activity_id": "ACT-025",
+   "activity": "Publish InfoSecure Bulletin",
+   "frequency": "Monthly",
+   "owner_unit": "OPERA",
+   "period": "2026-03",
+   "due_date": "2026-03-25",
+   "completed_date": "2026-03-21",
+   "on_time": 1,
+   "status": "On time"
+  },
+  {
+   "activity_id": "ACT-067",
+   "activity": "Risk register & treatment plan review",
+   "frequency": "Quarterly",
+   "owner_unit": "OPERA",
+   "period": "2026-03",
+   "due_date": "2026-03-28",
+   "completed_date": "2026-03-24",
+   "on_time": 1,
+   "status": "On time"
+  },
+  {
+   "activity_id": "ACT-070",
+   "activity": "Supplier IS evaluation (critical suppliers)",
+   "frequency": "Quarterly",
+   "owner_unit": "OPERA",
+   "period": "2026-03",
+   "due_date": "2026-03-28",
+   "completed_date": "2026-03-28",
+   "on_time": 1,
+   "status": "On time"
+  },
+  {
+   "activity_id": "ACT-073",
+   "activity": "BCM / DR test evidence filing",
+   "frequency": "Quarterly",
+   "owner_unit": "ICTD",
+   "period": "2026-03",
+   "due_date": "2026-03-28",
+   "completed_date": null,
+   "on_time": 0,
+   "status": "Not done"
+  },
+  {
+   "activity_id": "ACT-048",
+   "activity": "Review emergency & failed change requests",
+   "frequency": "Monthly",
+   "owner_unit": "ICTD",
+   "period": "2026-04",
+   "due_date": "2026-04-10",
+   "completed_date": "2026-04-14",
+   "on_time": 0,
+   "status": "Late"
+  },
+  {
+   "activity_id": "ACT-059",
+   "activity": "Privileged access log review",
+   "frequency": "Monthly",
+   "owner_unit": "ICTD",
+   "period": "2026-04",
+   "due_date": "2026-04-10",
+   "completed_date": "2026-04-10",
+   "on_time": 1,
+   "status": "On time"
+  },
+  {
+   "activity_id": "ACT-004",
+   "activity": "Collect & validate security metrics (all owners)",
+   "frequency": "Monthly",
+   "owner_unit": "OPERA",
+   "period": "2026-04",
+   "due_date": "2026-04-15",
+   "completed_date": "2026-04-24",
+   "on_time": 0,
+   "status": "Late"
+  },
+  {
+   "activity_id": "ACT-015",
+   "activity": "Update ISMS_Reporting single-source workbook",
+   "frequency": "Monthly",
+   "owner_unit": "OPERA",
+   "period": "2026-04",
+   "due_date": "2026-04-15",
+   "completed_date": "2026-04-14",
+   "on_time": 1,
+   "status": "On time"
+  },
+  {
+   "activity_id": "ACT-037",
+   "activity": "CAPA follow-up with action owners",
+   "frequency": "Monthly",
+   "owner_unit": "OMQI",
+   "period": "2026-04",
+   "due_date": "2026-04-20",
+   "completed_date": "2026-04-14",
+   "on_time": 1,
+   "status": "On time"
+  },
+  {
+   "activity_id": "ACT-026",
+   "activity": "Publish InfoSecure Bulletin",
+   "frequency": "Monthly",
+   "owner_unit": "OPERA",
+   "period": "2026-04",
+   "due_date": "2026-04-25",
+   "completed_date": "2026-04-22",
+   "on_time": 1,
+   "status": "On time"
+  },
+  {
+   "activity_id": "ACT-049",
+   "activity": "Review emergency & failed change requests",
+   "frequency": "Monthly",
+   "owner_unit": "ICTD",
+   "period": "2026-05",
+   "due_date": "2026-05-10",
+   "completed_date": "2026-05-05",
+   "on_time": 1,
+   "status": "On time"
+  },
+  {
+   "activity_id": "ACT-060",
+   "activity": "Privileged access log review",
+   "frequency": "Monthly",
+   "owner_unit": "ICTD",
+   "period": "2026-05",
+   "due_date": "2026-05-10",
+   "completed_date": "2026-05-08",
+   "on_time": 1,
+   "status": "On time"
+  },
+  {
+   "activity_id": "ACT-005",
+   "activity": "Collect & validate security metrics (all owners)",
+   "frequency": "Monthly",
+   "owner_unit": "OPERA",
+   "period": "2026-05",
+   "due_date": "2026-05-15",
+   "completed_date": "2026-05-15",
+   "on_time": 1,
+   "status": "On time"
+  },
+  {
+   "activity_id": "ACT-016",
+   "activity": "Update ISMS_Reporting single-source workbook",
+   "frequency": "Monthly",
+   "owner_unit": "OPERA",
+   "period": "2026-05",
+   "due_date": "2026-05-15",
+   "completed_date": "2026-05-13",
+   "on_time": 1,
+   "status": "On time"
+  },
+  {
+   "activity_id": "ACT-038",
+   "activity": "CAPA follow-up with action owners",
+   "frequency": "Monthly",
+   "owner_unit": "OMQI",
+   "period": "2026-05",
+   "due_date": "2026-05-20",
+   "completed_date": "2026-05-27",
+   "on_time": 0,
+   "status": "Late"
+  },
+  {
+   "activity_id": "ACT-027",
+   "activity": "Publish InfoSecure Bulletin",
+   "frequency": "Monthly",
+   "owner_unit": "OPERA",
+   "period": "2026-05",
+   "due_date": "2026-05-25",
+   "completed_date": "2026-06-07",
+   "on_time": 0,
+   "status": "Late"
+  },
+  {
+   "activity_id": "ACT-050",
+   "activity": "Review emergency & failed change requests",
+   "frequency": "Monthly",
+   "owner_unit": "ICTD",
+   "period": "2026-06",
+   "due_date": "2026-06-10",
+   "completed_date": "2026-06-23",
+   "on_time": 0,
+   "status": "Late"
+  },
+  {
+   "activity_id": "ACT-061",
+   "activity": "Privileged access log review",
+   "frequency": "Monthly",
+   "owner_unit": "ICTD",
+   "period": "2026-06",
+   "due_date": "2026-06-10",
+   "completed_date": "2026-06-04",
+   "on_time": 1,
+   "status": "On time"
+  },
+  {
+   "activity_id": "ACT-006",
+   "activity": "Collect & validate security metrics (all owners)",
+   "frequency": "Monthly",
+   "owner_unit": "OPERA",
+   "period": "2026-06",
+   "due_date": "2026-06-15",
+   "completed_date": "2026-06-25",
+   "on_time": 0,
+   "status": "Late"
+  },
+  {
+   "activity_id": "ACT-017",
+   "activity": "Update ISMS_Reporting single-source workbook",
+   "frequency": "Monthly",
+   "owner_unit": "OPERA",
+   "period": "2026-06",
+   "due_date": "2026-06-15",
+   "completed_date": null,
+   "on_time": 0,
+   "status": "Not done"
+  },
+  {
+   "activity_id": "ACT-039",
+   "activity": "CAPA follow-up with action owners",
+   "frequency": "Monthly",
+   "owner_unit": "OMQI",
+   "period": "2026-06",
+   "due_date": "2026-06-20",
+   "completed_date": null,
+   "on_time": 0,
+   "status": "Not done"
+  },
+  {
+   "activity_id": "ACT-028",
+   "activity": "Publish InfoSecure Bulletin",
+   "frequency": "Monthly",
+   "owner_unit": "OPERA",
+   "period": "2026-06",
+   "due_date": "2026-06-25",
+   "completed_date": "2026-06-27",
+   "on_time": 0,
+   "status": "Late"
+  },
+  {
+   "activity_id": "ACT-068",
+   "activity": "Risk register & treatment plan review",
+   "frequency": "Quarterly",
+   "owner_unit": "OPERA",
+   "period": "2026-06",
+   "due_date": "2026-06-28",
+   "completed_date": "2026-06-26",
+   "on_time": 1,
+   "status": "On time"
+  },
+  {
+   "activity_id": "ACT-071",
+   "activity": "Supplier IS evaluation (critical suppliers)",
+   "frequency": "Quarterly",
+   "owner_unit": "OPERA",
+   "period": "2026-06",
+   "due_date": "2026-06-28",
+   "completed_date": "2026-07-07",
+   "on_time": 0,
+   "status": "Late"
+  },
+  {
+   "activity_id": "ACT-074",
+   "activity": "BCM / DR test evidence filing",
+   "frequency": "Quarterly",
+   "owner_unit": "ICTD",
+   "period": "2026-06",
+   "due_date": "2026-06-28",
+   "completed_date": "2026-06-28",
+   "on_time": 1,
+   "status": "On time"
+  },
+  {
+   "activity_id": "ACT-076",
+   "activity": "ISMS Management Review pack",
+   "frequency": "Half-yearly",
+   "owner_unit": "OPERA",
+   "period": "2026-06",
+   "due_date": "2026-06-28",
+   "completed_date": null,
+   "on_time": 0,
+   "status": "Not done"
+  },
+  {
+   "activity_id": "ACT-051",
+   "activity": "Review emergency & failed change requests",
+   "frequency": "Monthly",
+   "owner_unit": "ICTD",
+   "period": "2026-07",
+   "due_date": "2026-07-10",
+   "completed_date": "2026-07-10",
+   "on_time": 1,
+   "status": "On time"
+  },
+  {
+   "activity_id": "ACT-062",
+   "activity": "Privileged access log review",
+   "frequency": "Monthly",
+   "owner_unit": "ICTD",
+   "period": "2026-07",
+   "due_date": "2026-07-10",
+   "completed_date": "2026-07-18",
+   "on_time": 0,
+   "status": "Late"
+  },
+  {
+   "activity_id": "ACT-007",
+   "activity": "Collect & validate security metrics (all owners)",
+   "frequency": "Monthly",
+   "owner_unit": "OPERA",
+   "period": "2026-07",
+   "due_date": "2026-07-15",
+   "completed_date": "2026-07-09",
+   "on_time": 1,
+   "status": "On time"
+  },
+  {
+   "activity_id": "ACT-018",
+   "activity": "Update ISMS_Reporting single-source workbook",
+   "frequency": "Monthly",
+   "owner_unit": "OPERA",
+   "period": "2026-07",
+   "due_date": "2026-07-15",
+   "completed_date": "2026-07-13",
+   "on_time": 1,
+   "status": "On time"
+  },
+  {
+   "activity_id": "ACT-040",
+   "activity": "CAPA follow-up with action owners",
+   "frequency": "Monthly",
+   "owner_unit": "OMQI",
+   "period": "2026-07",
+   "due_date": "2026-07-20",
+   "completed_date": "2026-07-15",
+   "on_time": 1,
+   "status": "On time"
+  },
+  {
+   "activity_id": "ACT-029",
+   "activity": "Publish InfoSecure Bulletin",
+   "frequency": "Monthly",
+   "owner_unit": "OPERA",
+   "period": "2026-07",
+   "due_date": "2026-07-25",
+   "completed_date": "2026-08-18",
+   "on_time": 0,
+   "status": "Late"
+  },
+  {
+   "activity_id": "ACT-052",
+   "activity": "Review emergency & failed change requests",
+   "frequency": "Monthly",
+   "owner_unit": "ICTD",
+   "period": "2026-08",
+   "due_date": "2026-08-10",
+   "completed_date": "2026-08-07",
+   "on_time": 1,
+   "status": "On time"
+  },
+  {
+   "activity_id": "ACT-063",
+   "activity": "Privileged access log review",
+   "frequency": "Monthly",
+   "owner_unit": "ICTD",
+   "period": "2026-08",
+   "due_date": "2026-08-10",
+   "completed_date": "2026-08-10",
+   "on_time": 1,
+   "status": "On time"
+  },
+  {
+   "activity_id": "ACT-008",
+   "activity": "Collect & validate security metrics (all owners)",
+   "frequency": "Monthly",
+   "owner_unit": "OPERA",
+   "period": "2026-08",
+   "due_date": "2026-08-15",
+   "completed_date": "2026-08-09",
+   "on_time": 1,
+   "status": "On time"
+  },
+  {
+   "activity_id": "ACT-019",
+   "activity": "Update ISMS_Reporting single-source workbook",
+   "frequency": "Monthly",
+   "owner_unit": "OPERA",
+   "period": "2026-08",
+   "due_date": "2026-08-15",
+   "completed_date": "2026-08-11",
+   "on_time": 1,
+   "status": "On time"
+  },
+  {
+   "activity_id": "ACT-041",
+   "activity": "CAPA follow-up with action owners",
+   "frequency": "Monthly",
+   "owner_unit": "OMQI",
+   "period": "2026-08",
+   "due_date": "2026-08-20",
+   "completed_date": "2026-08-16",
+   "on_time": 1,
+   "status": "On time"
+  },
+  {
+   "activity_id": "ACT-030",
+   "activity": "Publish InfoSecure Bulletin",
+   "frequency": "Monthly",
+   "owner_unit": "OPERA",
+   "period": "2026-08",
+   "due_date": "2026-08-25",
+   "completed_date": "2026-08-20",
+   "on_time": 1,
+   "status": "On time"
+  },
+  {
+   "activity_id": "ACT-053",
+   "activity": "Review emergency & failed change requests",
+   "frequency": "Monthly",
+   "owner_unit": "ICTD",
+   "period": "2026-09",
+   "due_date": "2026-09-10",
+   "completed_date": "2026-09-10",
+   "on_time": 1,
+   "status": "On time"
+  },
+  {
+   "activity_id": "ACT-064",
+   "activity": "Privileged access log review",
+   "frequency": "Monthly",
+   "owner_unit": "ICTD",
+   "period": "2026-09",
+   "due_date": "2026-09-10",
+   "completed_date": "2026-09-10",
+   "on_time": 1,
+   "status": "On time"
+  },
+  {
+   "activity_id": "ACT-009",
+   "activity": "Collect & validate security metrics (all owners)",
+   "frequency": "Monthly",
+   "owner_unit": "OPERA",
+   "period": "2026-09",
+   "due_date": "2026-09-15",
+   "completed_date": "2026-09-12",
+   "on_time": 1,
+   "status": "On time"
+  },
+  {
+   "activity_id": "ACT-020",
+   "activity": "Update ISMS_Reporting single-source workbook",
+   "frequency": "Monthly",
+   "owner_unit": "OPERA",
+   "period": "2026-09",
+   "due_date": "2026-09-15",
+   "completed_date": "2026-09-13",
+   "on_time": 1,
+   "status": "On time"
+  },
+  {
+   "activity_id": "ACT-042",
+   "activity": "CAPA follow-up with action owners",
+   "frequency": "Monthly",
+   "owner_unit": "OMQI",
+   "period": "2026-09",
+   "due_date": "2026-09-20",
+   "completed_date": "2026-09-14",
+   "on_time": 1,
+   "status": "On time"
+  },
+  {
+   "activity_id": "ACT-031",
+   "activity": "Publish InfoSecure Bulletin",
+   "frequency": "Monthly",
+   "owner_unit": "OPERA",
+   "period": "2026-09",
+   "due_date": "2026-09-25",
+   "completed_date": "2026-10-04",
+   "on_time": 0,
+   "status": "Late"
+  },
+  {
+   "activity_id": "ACT-069",
+   "activity": "Risk register & treatment plan review",
+   "frequency": "Quarterly",
+   "owner_unit": "OPERA",
+   "period": "2026-09",
+   "due_date": "2026-09-28",
+   "completed_date": "2026-10-16",
+   "on_time": 0,
+   "status": "Late"
+  },
+  {
+   "activity_id": "ACT-072",
+   "activity": "Supplier IS evaluation (critical suppliers)",
+   "frequency": "Quarterly",
+   "owner_unit": "OPERA",
+   "period": "2026-09",
+   "due_date": "2026-09-28",
+   "completed_date": "2026-09-26",
+   "on_time": 1,
+   "status": "On time"
+  },
+  {
+   "activity_id": "ACT-075",
+   "activity": "BCM / DR test evidence filing",
+   "frequency": "Quarterly",
+   "owner_unit": "ICTD",
+   "period": "2026-09",
+   "due_date": "2026-09-28",
+   "completed_date": "2026-09-22",
+   "on_time": 1,
+   "status": "On time"
+  },
+  {
+   "activity_id": "ACT-054",
+   "activity": "Review emergency & failed change requests",
+   "frequency": "Monthly",
+   "owner_unit": "ICTD",
+   "period": "2026-10",
+   "due_date": "2026-10-10",
+   "completed_date": "2026-10-05",
+   "on_time": 1,
+   "status": "On time"
+  },
+  {
+   "activity_id": "ACT-065",
+   "activity": "Privileged access log review",
+   "frequency": "Monthly",
+   "owner_unit": "ICTD",
+   "period": "2026-10",
+   "due_date": "2026-10-10",
+   "completed_date": "2026-10-06",
+   "on_time": 1,
+   "status": "On time"
+  },
+  {
+   "activity_id": "ACT-010",
+   "activity": "Collect & validate security metrics (all owners)",
+   "frequency": "Monthly",
+   "owner_unit": "OPERA",
+   "period": "2026-10",
+   "due_date": "2026-10-15",
+   "completed_date": "2026-10-15",
+   "on_time": 1,
+   "status": "On time"
+  },
+  {
+   "activity_id": "ACT-021",
+   "activity": "Update ISMS_Reporting single-source workbook",
+   "frequency": "Monthly",
+   "owner_unit": "OPERA",
+   "period": "2026-10",
+   "due_date": "2026-10-15",
+   "completed_date": "2026-10-12",
+   "on_time": 1,
+   "status": "On time"
+  },
+  {
+   "activity_id": "ACT-043",
+   "activity": "CAPA follow-up with action owners",
+   "frequency": "Monthly",
+   "owner_unit": "OMQI",
+   "period": "2026-10",
+   "due_date": "2026-10-20",
+   "completed_date": "2026-10-20",
+   "on_time": 1,
+   "status": "On time"
+  },
+  {
+   "activity_id": "ACT-032",
+   "activity": "Publish InfoSecure Bulletin",
+   "frequency": "Monthly",
+   "owner_unit": "OPERA",
+   "period": "2026-10",
+   "due_date": "2026-10-25",
+   "completed_date": "2026-10-21",
+   "on_time": 1,
+   "status": "On time"
+  },
+  {
+   "activity_id": "ACT-055",
+   "activity": "Review emergency & failed change requests",
+   "frequency": "Monthly",
+   "owner_unit": "ICTD",
+   "period": "2026-11",
+   "due_date": "2026-11-10",
+   "completed_date": "2026-11-09",
+   "on_time": 1,
+   "status": "On time"
+  },
+  {
+   "activity_id": "ACT-066",
+   "activity": "Privileged access log review",
+   "frequency": "Monthly",
+   "owner_unit": "ICTD",
+   "period": "2026-11",
+   "due_date": "2026-11-10",
+   "completed_date": "2026-11-04",
+   "on_time": 1,
+   "status": "On time"
+  },
+  {
+   "activity_id": "ACT-011",
+   "activity": "Collect & validate security metrics (all owners)",
+   "frequency": "Monthly",
+   "owner_unit": "OPERA",
+   "period": "2026-11",
+   "due_date": "2026-11-15",
+   "completed_date": "2026-11-11",
+   "on_time": 1,
+   "status": "On time"
+  },
+  {
+   "activity_id": "ACT-022",
+   "activity": "Update ISMS_Reporting single-source workbook",
+   "frequency": "Monthly",
+   "owner_unit": "OPERA",
+   "period": "2026-11",
+   "due_date": "2026-11-15",
+   "completed_date": "2026-11-11",
+   "on_time": 1,
+   "status": "On time"
+  },
+  {
+   "activity_id": "ACT-044",
+   "activity": "CAPA follow-up with action owners",
+   "frequency": "Monthly",
+   "owner_unit": "OMQI",
+   "period": "2026-11",
+   "due_date": "2026-11-20",
+   "completed_date": "2026-11-16",
+   "on_time": 1,
+   "status": "On time"
+  },
+  {
+   "activity_id": "ACT-033",
+   "activity": "Publish InfoSecure Bulletin",
+   "frequency": "Monthly",
+   "owner_unit": "OPERA",
+   "period": "2026-11",
+   "due_date": "2026-11-25",
+   "completed_date": "2026-11-22",
+   "on_time": 1,
+   "status": "On time"
+  }
+ ],
+ "awareness": [
+  {
+   "unit": "GM-OD",
+   "headcount": 6,
+   "completed": 5,
+   "bulletin_issue": "10/2026",
+   "bulletin_ack": 5
+  },
+  {
+   "unit": "OPERA",
+   "headcount": 24,
+   "completed": 19,
+   "bulletin_issue": "10/2026",
+   "bulletin_ack": 23
+  },
+  {
+   "unit": "OSH",
+   "headcount": 14,
+   "completed": 11,
+   "bulletin_issue": "10/2026",
+   "bulletin_ack": 9
+  },
+  {
+   "unit": "ICTD",
+   "headcount": 58,
+   "completed": 55,
+   "bulletin_issue": "10/2026",
+   "bulletin_ack": 51
+  },
+  {
+   "unit": "CCU",
+   "headcount": 26,
+   "completed": 22,
+   "bulletin_issue": "10/2026",
+   "bulletin_ack": 20
+  },
+  {
+   "unit": "EMDU",
+   "headcount": 38,
+   "completed": 38,
+   "bulletin_issue": "10/2026",
+   "bulletin_ack": 27
+  },
+  {
+   "unit": "AMU",
+   "headcount": 30,
+   "completed": 30,
+   "bulletin_issue": "10/2026",
+   "bulletin_ack": 28
+  },
+  {
+   "unit": "PMU",
+   "headcount": 25,
+   "completed": 20,
+   "bulletin_issue": "10/2026",
+   "bulletin_ack": 17
+  },
+  {
+   "unit": "OMQI",
+   "headcount": 15,
+   "completed": 15,
+   "bulletin_issue": "10/2026",
+   "bulletin_ack": 13
+  },
+  {
+   "unit": "STU",
+   "headcount": 22,
+   "completed": 19,
+   "bulletin_issue": "10/2026",
+   "bulletin_ack": 19
+  }
+ ],
+ "dq": [
+  {
+   "check_id": "DQ-01",
+   "description": "Metric submission for a metric not in the catalogue",
+   "severity": "BLOCKER",
+   "failed_rows": 0,
+   "status": "PASS"
+  },
+  {
+   "check_id": "DQ-02",
+   "description": "Percentage metric outside 0-100 (quarantined, owner asked to resubmit)",
+   "severity": "WARN",
+   "failed_rows": 1,
+   "status": "WARN"
+  },
+  {
+   "check_id": "DQ-03",
+   "description": "Duplicate submission for the same metric and period (first received kept)",
+   "severity": "WARN",
+   "failed_rows": 1,
+   "status": "WARN"
+  },
+  {
+   "check_id": "DQ-04",
+   "description": "Duplicate CAPA or change request IDs",
+   "severity": "BLOCKER",
+   "failed_rows": 0,
+   "status": "PASS"
+  },
+  {
+   "check_id": "DQ-05",
+   "description": "CAPA closed before it was raised",
+   "severity": "BLOCKER",
+   "failed_rows": 0,
+   "status": "PASS"
+  },
+  {
+   "check_id": "DQ-06",
+   "description": "CAPA without an accountable owner unit",
+   "severity": "WARN",
+   "failed_rows": 1,
+   "status": "WARN"
+  },
+  {
+   "check_id": "DQ-07",
+   "description": "Change implemented before it was opened",
+   "severity": "BLOCKER",
+   "failed_rows": 0,
+   "status": "PASS"
+  },
+  {
+   "check_id": "DQ-08",
+   "description": "Unit code not in the OD dept/unit list",
+   "severity": "WARN",
+   "failed_rows": 0,
+   "status": "PASS"
+  }
+ ]
+}

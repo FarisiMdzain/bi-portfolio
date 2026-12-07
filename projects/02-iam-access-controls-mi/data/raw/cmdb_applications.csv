@@ -1,0 +1,15 @@
+app_id,app_name,criticality_tier,owning_business_unit,app_owner_id,regulated,onecert_onboarded,hosting
+APP0001,e-ORI (e-Origination),1,ICTD,E100505,Y,Y,SaaS
+APP0002,ADAM Procurement,1,OPERA,E100186,Y,Y,SaaS
+APP0003,Finance & General Ledger,1,GM-OD,E100021,Y,Y,On-prem
+APP0004,Financing & Collection System,1,ICTD,E100393,Y,Y,Private Cloud
+APP0005,HR Management System,2,GM-OD,E100142,Y,Y,SaaS
+APP0006,Microsoft 365 / Exchange Online,2,ICTD,E100468,Y,Y,Private Cloud
+APP0007,Server & Network Infrastructure,1,ICTD,E100448,Y,Y,On-prem
+APP0008,Log Monitoring (SIEM),1,ICTD,E100482,Y,Y,SaaS
+APP0009,Data Warehouse & BI,2,OPERA,E100440,Y,Y,SaaS
+APP0010,Asset & Facilities Management,2,AMU,E100469,Y,Y,Private Cloud
+APP0011,Document Management System,3,OMQI,E100503,N,Y,SaaS
+APP0012,Corporate Website CMS,3,CCU,E100391,N,Y,SaaS
+APP0013,Entrepreneur Events Portal,3,EMDU,E100162,N,N,SaaS
+APP0014,Legacy Reporting Tool,3,OPERA,,N,N,On-prem

@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IAM Access Controls MI | Farisi BI Portfolio</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <div class="brand">Farisi Zain <small>BI Portfolio</small></div>
+  <nav class="tabs" aria-label="Dashboards"></nav>
+  <button id="theme" type="button" aria-label="Toggle dark mode">◐ Theme</button>
+</div></header>
+
+<main class="wrap">
+  <div class="page-head">
+    <div>
+      <h1>IAM Access Controls MI <span class="badge-synth">Synthetic data</span></h1>
+      <p>Access-control monitoring for ISO/IEC 27001:2022 A.5.15–A.5.18 and A.8.2, built from HR, CMDB, ServiceNow and OneCert-style extracts for OD Dept/Units.
+        Business date <b id="asof"></b>. Thresholds come from the <a href="https://github.com/FarisiMdzain/bi-portfolio/blob/main/projects/02-iam-access-controls-mi/docs/metric_dictionary.md">metric dictionary</a>.</p>
+    </div>
+    <div class="filters">
+      <label for="bu">Dept/Unit</label>
+      <select id="bu"></select>
+    </div>
+  </div>
+
+  <section class="grid" id="kpis" aria-label="Control scorecard"></section>
+
+  <section class="grid">
+    <div class="card span-8" id="c-sla">
+      <div class="card-head"><div><h2>Access request SLA attainment</h2>
+        <p class="sub">ServiceNow "New Access" requests fulfilled within SLA, by month opened. Dashed line = 90% target</p></div>
+        <button class="toggle" type="button" aria-pressed="false">Table</button></div>
+      <div class="body"></div>
+    </div>
+    <div class="card span-4" id="c-leaver">
+      <div class="card-head"><div><h2>Leaver access: time to revoke</h2>
+        <p class="sub">Grants held by leavers, by days from exit to revocation</p></div>
+        <button class="toggle" type="button" aria-pressed="false">Table</button></div>
+      <div class="body"></div>
+    </div>
+  </section>
+
+  <section class="grid">
+    <div class="card span-5" id="c-recert">
+      <div class="card-head"><div><h2>Recertification campaigns (OneCert)</h2>
+        <p class="sub">Q4 is still in progress (due 15 Dec), so it is shown as progress and not scored</p></div>
+        <button class="toggle" type="button" aria-pressed="false">Table</button></div>
+      <div class="body"></div>
+    </div>
+    <div class="card span-7" id="c-priv">
+      <div class="card-head"><div><h2>Active privileged access by application</h2>
+        <p class="sub">Certified in the last 120 days vs not yet certified (OneCert-onboarded apps)</p></div>
+        <button class="toggle" type="button" aria-pressed="false">Table</button></div>
+      <div class="body"></div>
+    </div>
+  </section>
+
+  <section class="grid">
+    <div class="card span-7">
+      <div class="card-head"><div><h2>Exceptions: orphaned accounts</h2>
+        <p class="sub">Leavers whose access is still active. Privileged access first, then oldest. Names masked (IDs only)</p></div></div>
+      <div class="scroll" id="t-orphan"></div>
+    </div>
+    <div class="card span-5">
+      <div class="card-head"><div><h2>Exceptions: segregation-of-duties conflicts</h2>
+        <p class="sub">Users holding both roles of a toxic combination</p></div></div>
+      <div class="scroll" id="t-sod"></div>
+    </div>
+  </section>
+
+  <section class="grid">
+    <div class="card span-6">
+      <div class="card-head"><div><h2>Data-quality gate (pre-publish)</h2>
+        <p class="sub">Any BLOCKER failure stops the cube refresh and dashboard publish</p></div></div>
+      <div id="t-dq"></div>
+    </div>
+    <div class="card span-6">
+      <div class="card-head"><div><h2>Governance coverage: CMDB vs OneCert</h2>
+        <p class="sub">Every application should be in recertification scope and have an accountable owner</p></div></div>
+      <div class="scroll" id="t-apps"></div>
+    </div>
+  </section>
+  <footer>Built with SQL (SQLite), Python and a dependency-free SVG chart kit. Mirrors the MicroStrategy dossier design in
+    <code>projects/02-iam-access-controls-mi/microstrategy/semantic_layer.md</code>. All people, applications and figures are synthetic.</footer>
+</main>
+
+<script src="assets/charts.js"></script>
+<script src="assets/nav.js"></script>
+<script src="data/iam.js"></script>
+<script>
+const D = window.IAM_DATA, K = window.Kit;
+const pct = v => v == null ? "–" : (Math.round(v * 10) / 10) + "%";
+const num = v => v == null ? "–" : Number(v).toLocaleString("en-MY");
+const C1 = "var(--series-1)", C2 = "var(--series-2)", C3 = "var(--series-3)";
+const monthLbl = m => new Date(m + "-01").toLocaleString("en", { month: "short" }) + " " + m.slice(2, 4);
+document.getElementById("asof").textContent = D.as_of;
+
+const META = [
+  ["leaver_1day_pct", "Leaver access revoked ≤ 1 day", pct, c => `${num(c.leaver_grants)} leaver grants`],
+  ["orphaned_accounts", "Orphaned accounts", num, () => "Leaver access still active"],
+  ["sla_attainment_pct", "Request SLA attainment (12m)", pct, c => `median ${c.median_fulfilment_hours}h · ${num(c.requests)} requests`],
+  ["recert_on_time_pct", "Recertification on-time", pct, c => c.last_closed_campaign],
+  ["priv_certified_pct", "Privileged access certified (120d)", pct, c => `${num(c.privileged_grants)} privileged grants`],
+  ["sod_conflicts", "SoD conflicts", num, () => "Toxic role combinations"],
+];
+const thr = (k) => { const t = D.thresholds[k], op = t.higher_is_better ? "≥" : "≤", u = k.endsWith("pct") ? "%" : "";
+  return `Green ${op}${t.green}${u} · Amber ${op}${t.amber}${u}`; };
+
+const sel = document.getElementById("bu");
+["All", ...D.business_units].forEach(b => sel.appendChild(h("option", { value: b }, b === "All" ? "All OD Dept/Units" : b)));
+
+function render() {
+  K.clearRenders();
+  const bu = sel.value, S = D.slices[bu];
+  // KPI tiles
+  const kp = document.getElementById("kpis"); kp.replaceChildren();
+  for (const [k, label, f, foot] of META) {
+    const v = S.kpis[k];
+    const card = h("div", { class: "card span-2 kpi" });
+    card.appendChild(h("div", { class: "label" }, label));
+    card.appendChild(h("div", { class: "value" }, f(v.value)));
+    card.appendChild(K.rag(v.rag));
+    card.appendChild(h("div", { class: "foot" }, foot(S.kpi_context)));
+    card.appendChild(h("div", { class: "foot" }, thr(k)));
+    kp.appendChild(card);
+  }
+  // SLA trend
+  const sla = S.sla_trend, slaCard = document.getElementById("c-sla"), slaBody = slaCard.querySelector(".body");
+  K.line(slaBody, { labels: sla.map(r => r.month), series: [{ name: "SLA attainment", values: sla.map(r => r.pct), color: C1 }],
+    yMin: 60, yMax: 100, fmt: pct, xFmt: monthLbl, tipTitle: monthLbl, ref: { value: 90, label: "Target 90%" },
+    extra: [{ name: "requests", values: sla.map(r => r.n), fmt: num }, { name: "avg hours", values: sla.map(r => r.avg_h), fmt: v => v + "h" }],
+    ariaLabel: "Monthly access request SLA attainment" });
+  K.toggle(slaCard, slaBody, () => K.table(["Month", "Requests", "Within SLA %", "Avg hours"], sla.map(r => [monthLbl(r.month), num(r.n), pct(r.pct), r.avg_h]), [1, 2, 3]));
+  // Leaver buckets
+  const lv = S.leaver_buckets, lvCard = document.getElementById("c-leaver"), lvBody = lvCard.querySelector(".body");
+  const lvTot = lv.reduce((a, r) => a + r.count, 0);
+  K.bar(lvBody, { categories: lv.map(r => r.bucket), series: [{ name: "Grants", values: lv.map(r => r.count), color: C1 }], fmt: num,
+    tipExtra: i => [{ name: "share", value: pct(100 * lv[i].count / lvTot) }], ariaLabel: "Leaver revocation timeliness" });
+  K.toggle(lvCard, lvBody, () => K.table(["Bucket", "Grants", "Share"], lv.map(r => [r.bucket, num(r.count), pct(100 * r.count / lvTot)]), [1, 2]));
+  // Recert
+  const rc = S.recert, rcCard = document.getElementById("c-recert"), rcBody = rcCard.querySelector(".body");
+  const camp = c => c.replace("CERT-2026-", "") + (c.endsWith("Q4") ? " (in flight)" : "");
+  K.bar(rcBody, { categories: rc.map(r => camp(r.campaign)), series: [
+      { name: "Completed on time", values: rc.map(r => r.on_time_pct), color: C1 },
+      { name: "Completed (any time)", values: rc.map(r => r.completion_pct), color: C2 }],
+    max: 100, fmt: pct, tipExtra: i => [{ name: "review items", value: num(rc[i].items) }, { name: "revoke rate", value: pct(rc[i].revoke_rate_pct) }],
+    ariaLabel: "Recertification completion by campaign" });
+  K.toggle(rcCard, rcBody, () => K.table(["Campaign", "Items", "On time", "Completed", "Overdue", "Revoke rate"],
+    rc.map(r => [r.campaign, num(r.items), pct(r.on_time_pct), pct(r.completion_pct), num(r.overdue), pct(r.revoke_rate_pct)]), [1, 2, 3, 4, 5]));
+  // Privileged stacked
+  const pa = S.privileged_by_app, paCard = document.getElementById("c-priv"), paBody = paCard.querySelector(".body");
+  K.bar(paBody, { horizontal: true, stacked: true, categories: pa.map(r => r.app), labelWidth: 180, band: 26,
+    series: [{ name: "Certified ≤120d", values: pa.map(r => r.certified), color: C1 }, { name: "Not certified", values: pa.map(r => r.uncertified), color: C2 }],
+    fmt: num, totalFmt: (t, i) => `${num(t)} · ${pa[i].uncertified} open`, ariaLabel: "Privileged access certification by application" });
+  K.toggle(paCard, paBody, () => K.table(["Application", "Active privileged", "Certified", "Not certified"], pa.map(r => [r.app, num(r.total), num(r.certified), num(r.uncertified)]), [1, 2, 3]));
+  // Exceptions
+  const orph = D.exceptions.orphaned.filter(r => bu === "All" || r.business_unit === bu);
+  document.getElementById("t-orphan").replaceChildren(K.table(["Employee", "Dept/Unit", "Application", "Tier", "Privileged", "Exit date", "Days open"],
+    orph.map(r => [r.employee_id, r.business_unit, r.app_name, r.criticality_tier, r.is_privileged ? "Yes" : "No", r.termination_date, r.days_after_exit]), [3, 6]));
+  const sod = D.exceptions.sod.filter(r => bu === "All" || r.business_unit === bu);
+  document.getElementById("t-sod").replaceChildren(K.table(["Rule", "Employee", "Application", "Roles"],
+    sod.map(r => [r.rule_id, r.employee_id, r.app_name, `${r.role_a} + ${r.role_b}`])));
+}
+// static tables (OD-wide)
+const stat = s => K.rag(s === "PASS" ? "Green" : s === "WARN" ? "Amber" : "Red");
+document.getElementById("t-dq").replaceChildren(K.table(["Check", "Description", "Severity", "Failed", "Status"],
+  D.dq.map(r => { const st = stat(r.status); st.lastChild.textContent = r.status; return [r.check_id, r.description, r.severity, r.failed_rows, st]; }), [3]));
+document.getElementById("t-apps").replaceChildren(K.table(["Application", "Tier", "OneCert", "Owner", "Active grants"],
+  D.apps.map(r => [r.app_name, r.criticality_tier, r.is_onecert_onboarded ? "✓ Onboarded" : "✗ Not onboarded", r.has_owner ? "✓" : "✗ Missing", num(r.active_grants)]), [1, 4]));
+sel.addEventListener("change", render);
+K.initTheme(); render();
+</script>
+</body>
+</html>

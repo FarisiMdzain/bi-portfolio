@@ -1,0 +1,18 @@
+initiative_id,initiative_name,unit,spend_type,category,approved_budget_rm,planned_progress_pct
+INI-26-001,ISMS Document Review & Standardisation,OPERA,OPEX,Project,180000,90
+INI-26-002,BCM Simulation Exercise,OPERA,OPEX,Project,95000,100
+INI-26-003,Security Log Monitoring Service,OPERA,OPEX,Routine,420000,92
+INI-26-004,ISO/IEC 27001 Surveillance Audit,OPERA,OPEX,Routine,60000,100
+INI-26-005,HIRARC Review & Safety Training,OSH,OPEX,Project,75000,80
+INI-26-006,Core Network Refresh,ICTD,CAPEX,Project,2400000,85
+INI-26-007,Endpoint Security (EDR) Upgrade,ICTD,CAPEX,Project,950000,90
+INI-26-008,Microsoft 365 Licence Renewal,ICTD,OPEX,Routine,1600000,92
+INI-26-009,e-ORI Enhancement Phase 2,ICTD,CAPEX,Project,3100000,60
+INI-26-010,Brand Awareness Campaign,CCU,OPEX,Project,780000,75
+INI-26-011,Media Monitoring Service,CCU,OPEX,Routine,220000,92
+INI-26-012,Entrepreneur Showcase Programme,EMDU,OPEX,Project,340000,70
+INI-26-013,Office Space Renovation,AMU,CAPEX,Project,1250000,70
+INI-26-014,Building Maintenance Contract,AMU,OPEX,Routine,640000,92
+INI-26-015,Property Insurance Renewal,PMU,OPEX,Routine,320000,100
+INI-26-016,Process Improvement Pilot,OMQI,OPEX,Project,120000,55
+INI-26-017,Sustainability Reporting Framework,STU,OPEX,Project,90000,65

@@ -1,0 +1,4 @@
+rule_id,app_name,role_a,role_b,risk,Risk Rating
+SOD-01,ADAM Procurement,Requisitioner,PO Approver,Self-approved purchase order,High
+SOD-1,ADAM,Journal Maker,,Fraudulent journal posting,Hi
+SOD-01,Asset & Facilities Management,Asset Officer,Work Order Approver,Self-approved maintenance spend,Medium

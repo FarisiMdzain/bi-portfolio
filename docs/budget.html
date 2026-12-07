@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OD Budget &amp; Initiatives | Farisi BI Portfolio</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <div class="brand">Farisi Zain <small>BI Portfolio</small></div>
+  <nav class="tabs" aria-label="Dashboards"></nav>
+  <button id="theme" type="button" aria-label="Toggle dark mode">◐ Theme</button>
+</div></header>
+
+<main class="wrap">
+  <div class="page-head">
+    <div>
+      <h1>OD Budget &amp; Initiative Tracker <span class="badge-synth">Synthetic data</span></h1>
+      <p>Management view of approved Operations Division (OD) initiatives by Dept/Unit: budget vs PO commitment vs payment, with progress against plan (RAG).
+        Built on an untouched ADAM procurement export plus a governed PO-to-initiative map. As of <b id="asof"></b>.</p>
+    </div>
+    <div class="filters"><label for="unit">Dept/Unit</label><select id="unit"></select></div>
+  </div>
+
+  <section class="grid" id="kpis"></section>
+
+  <section class="grid">
+    <div class="card span-7" id="c-units">
+      <div class="card-head"><div><h2>Budget, commitment and payment by Dept/Unit</h2>
+        <p class="sub">RM million · committed = PO value raised · paid = payment completed</p></div>
+        <button class="toggle" type="button" aria-pressed="false">Table</button></div>
+      <div class="body"></div>
+    </div>
+    <div class="card span-5" id="c-var">
+      <div class="card-head"><div><h2>Spend progress vs plan</h2>
+        <p class="sub">Distance between paid % of budget and planned progress %, largest first. Beyond 10 pp = Amber, beyond 20 pp = Red</p></div>
+        <button class="toggle" type="button" aria-pressed="false">Table</button></div>
+      <div class="body"></div>
+    </div>
+  </section>
+
+  <section class="grid">
+    <div class="card span-12">
+      <div class="card-head"><div><h2>Initiative status</h2>
+        <p class="sub">Red = over-committed (PO value above budget) or more than 20 pp off plan</p></div></div>
+      <div class="scroll" id="t-init" style="max-height:none"></div>
+    </div>
+  </section>
+
+  <section class="grid">
+    <div class="card span-6">
+      <h2>PO value bands</h2><p class="sub">Supports the procurement-threshold filter (above or below RM300K total PO value)</p>
+      <div id="t-bands" style="margin-top:8px"></div>
+    </div>
+    <div class="card span-6">
+      <h2>Reconciliation: unmapped POs</h2><p class="sub">POs in the export that are not yet tagged to an initiative. They must be zero before sign-off</p>
+      <div id="t-unmapped" style="margin-top:8px"></div>
+    </div>
+  </section>
+  <footer>Based on the OD dashboard I built in my current role (Power BI / Power Query on ADAM procurement exports). Dept/Unit codes follow PUNB OD naming. Initiatives, vendors and amounts are generic and synthetic. See the <a href="glossary.html">Abbreviations</a> tab.</footer>
+</main>
+
+<script src="assets/charts.js"></script>
+<script src="assets/nav.js"></script>
+<script src="data/ops_budget.js"></script>
+<script>
+const D = window.BUDGET_DATA, K = window.Kit;
+const rm = v => "RM" + (v / 1e6).toFixed(2) + "m";
+const pct = v => (Math.round(v * 10) / 10) + "%";
+document.getElementById("asof").textContent = D.as_of;
+const sel = document.getElementById("unit");
+["All", ...D.units.map(u => u.unit)].forEach(u => sel.appendChild(h("option", { value: u }, u === "All" ? "All OD Dept/Units" : u)));
+
+function render() {
+  K.clearRenders();
+  const u = sel.value, I = D.initiatives.filter(r => u === "All" || r.unit === u);
+  const sum = f => I.reduce((a, r) => a + r[f], 0);
+  const B = sum("budget_rm"), C = sum("committed_rm"), P = sum("paid_rm");
+  const kp = document.getElementById("kpis"); kp.replaceChildren();
+  const tile = (l, v, f) => { const c = h("div", { class: "card span-2 kpi" }); c.appendChild(h("div", { class: "label" }, l));
+    c.appendChild(h("div", { class: "value" }, v)); c.appendChild(h("div", { class: "foot" }, f)); kp.appendChild(c); };
+  tile("Approved budget", rm(B), `${I.length} initiatives`);
+  tile("Committed (PO raised)", pct(100 * C / B), rm(C));
+  tile("Paid", pct(100 * P / B), rm(P));
+  tile("Initiatives Red", I.filter(r => r.rag === "Red").length, "Over-committed or >20 pp off plan");
+  tile("Initiatives Amber", I.filter(r => r.rag === "Amber").length, "10–20 pp off plan");
+  tile("Unmapped POs", D.unmapped_po.length, "Must be zero before sign-off");
+
+  const units = D.units.filter(x => u === "All" || x.unit === u);
+  const uc = document.getElementById("c-units"), ub = uc.querySelector(".body");
+  K.bar(ub, { horizontal: true, categories: units.map(x => x.unit), labelWidth: 150, band: 46,
+    series: [{ name: "Budget", values: units.map(x => x.budget_rm / 1e6), color: "var(--series-1)" },
+             { name: "Committed", values: units.map(x => x.committed_rm / 1e6), color: "var(--series-2)" },
+             { name: "Paid", values: units.map(x => x.paid_rm / 1e6), color: "var(--series-3)" }],
+    fmt: v => v.toFixed(1), tipExtra: i => [{ name: "utilisation", value: pct(units[i].utilisation_pct) }], ariaLabel: "Budget vs commitment vs paid by unit" });
+  K.toggle(uc, ub, () => K.table(["Unit", "Budget", "Committed", "Paid", "Utilisation"], units.map(x => [x.unit, rm(x.budget_rm), rm(x.committed_rm), rm(x.paid_rm), pct(x.utilisation_pct)]), [1, 2, 3, 4]));
+
+  // diverging-style variance shown as a sorted table-chart (no dual scales, sign spelled out)
+  const vc = document.getElementById("c-var"), vb = vc.querySelector(".body");
+  const sorted = [...I].sort((a, b) => Math.abs(b.variance_pp) - Math.abs(a.variance_pp));
+  const mk = () => K.table(["Initiative", "Planned", "Paid", "Variance", "RAG"],
+    sorted.map(r => [r.initiative_name, pct(r.planned_pct), pct(r.utilisation_pct), (r.variance_pp > 0 ? "+" : "") + r.variance_pp + " pp", K.rag(r.rag)]), [1, 2, 3]);
+  K.bar(vb, { horizontal: true, categories: sorted.map(r => r.initiative_name), labelWidth: 190, band: 24,
+    series: [{ name: "Absolute variance (pp)", values: sorted.map(r => Math.abs(r.variance_pp)), color: "var(--series-1)" }],
+    fmt: v => Math.round(v), max: 40, labelFmt: (v, i) => Math.round(v) === 0 ? "on plan" : (sorted[i].variance_pp < 0 ? "−" : "+") + Math.round(v) + " pp " + (sorted[i].variance_pp < 0 ? "behind" : "ahead"),
+    tipExtra: i => [{ name: "direction", value: sorted[i].variance_pp < 0 ? "behind plan" : "ahead of plan" }, { name: "RAG", value: sorted[i].rag }],
+    ariaLabel: "Absolute variance from planned progress" });
+  K.toggle(vc, vb, mk);
+
+  document.getElementById("t-init").replaceChildren(K.table(
+    ["RAG", "Initiative", "Unit", "Type", "Category", "Budget", "Committed", "Paid", "Planned %", "Paid %", "Variance"],
+    I.map(r => [K.rag(r.rag), r.initiative_name, r.unit, r.spend_type, r.category, rm(r.budget_rm), rm(r.committed_rm), rm(r.paid_rm),
+      pct(r.planned_pct), pct(r.utilisation_pct), (r.variance_pp > 0 ? "+" : "") + r.variance_pp + " pp"]), [5, 6, 7, 8, 9, 10]));
+}
+document.getElementById("t-bands").replaceChildren(K.table(["Band", "POs", "Total value"], D.po_bands.map(b => [b.band, b.pos, rm(b.value_rm)]), [1, 2]));
+document.getElementById("t-unmapped").replaceChildren(K.table(["PO number", "PO date", "Value"], D.unmapped_po.map(p => [p.po_number, p.po_date, "RM" + Math.round(p.po_value_rm).toLocaleString()]), [2]));
+sel.addEventListener("change", render);
+K.initTheme(); render();
+</script>
+</body>
+</html>

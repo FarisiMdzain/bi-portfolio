@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Guide | Farisi BI Portfolio</title>
+<link rel="stylesheet" href="assets/style.css">
+<style>
+  .doc { max-width: 920px; margin: 24px auto 0; }
+  .doc h1 { font-size: 26px; letter-spacing: -.015em; }
+  .doc h2 { font-size: 19px; margin-top: 34px; padding-top: 18px; border-top: 1px solid var(--border); }
+  .doc h3 { font-size: 15px; margin-top: 22px; }
+  .doc p, .doc li { font-size: 14.5px; line-height: 1.65; }
+  .doc pre { background: var(--surface-2); border: 1px solid var(--border); border-radius: 8px; padding: 12px 14px; overflow-x: auto; }
+  .doc pre code { background: none; padding: 0; font-size: 12.5px; }
+  .doc blockquote { border-left: 3px solid var(--accent); margin: 12px 0; padding: 4px 14px; background: var(--surface-2); border-radius: 0 8px 8px 0; }
+  .doc table.data { margin: 8px 0 14px; }
+  .doc table.data td { white-space: normal; }
+  .doc hr { border: none; }
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <div class="brand">Farisi Zain <small>BI Portfolio</small></div>
+  <nav class="tabs" aria-label="Dashboards"></nav>
+  <button id="theme" type="button" aria-label="Toggle dark mode">◐ Theme</button>
+</div></header>
+<main class="wrap"><article class="card doc">
+<h1>Portfolio Manual &amp; Guidelines</h1>
+<p>A step-by-step guide to <strong>publishing</strong>, <strong>running</strong>, <strong>using</strong>, <strong>updating</strong> and <strong>presenting</strong> this portfolio.
+It is also shown on the website under the <strong>Guide</strong> tab.</p>
+<table class="data">
+<thead>
+<tr>
+  <th>Part</th>
+  <th>What it covers</th>
+  <th>When you need it</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><a href="#part-a-publish-the-portfolio-on-github">A</a></td>
+  <td>Publish the portfolio on GitHub</td>
+  <td>Once, before you send the link</td>
+</tr>
+<tr>
+  <td><a href="#part-b-run-it-on-your-own-laptop">B</a></td>
+  <td>Run it on your laptop</td>
+  <td>Before any change, and before the interview</td>
+</tr>
+<tr>
+  <td><a href="#part-c-how-to-use-each-dashboard-tab">C</a></td>
+  <td>How to use each dashboard tab</td>
+  <td>To understand and demo it</td>
+</tr>
+<tr>
+  <td><a href="#part-d-how-to-update-the-portfolio">D</a></td>
+  <td>How to update the content</td>
+  <td>When you change metrics, units, dates or text</td>
+</tr>
+<tr>
+  <td><a href="#part-e-interview-guide">E</a></td>
+  <td>Interview guide: demo script and Q&amp;A</td>
+  <td>The day before the interview</td>
+</tr>
+<tr>
+  <td><a href="#part-f-data-confidentiality-guidelines">F</a></td>
+  <td>Data confidentiality rules</td>
+  <td>Always</td>
+</tr>
+<tr>
+  <td><a href="#part-g-troubleshooting">G</a></td>
+  <td>Troubleshooting</td>
+  <td>When something does not work</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="part-a-publish-the-portfolio-on-github">Part A: Publish the portfolio on GitHub</h2>
+<p><strong>Step A1: Create or sign in to your GitHub account.</strong>
+Go to github.com and sign in. Note your <strong>username</strong>: your site address will be <code>https://&lt;username&gt;.github.io/bi-portfolio/</code>.</p>
+<p><strong>Step A2: Replace the placeholders.</strong>
+Open the unzipped <code>bi-portfolio</code> folder in VS Code (free). Press <code>Ctrl+Shift+H</code> (Replace in Files) and replace:</p>
+<table class="data">
+<thead>
+<tr>
+  <th>Find</th>
+  <th>Replace with</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><code>FarisiMdzain</code></td>
+  <td>your GitHub username</td>
+</tr>
+<tr>
+  <td><code>YOUR-LINKEDIN</code></td>
+  <td>the handle at the end of your LinkedIn profile URL</td>
+</tr>
+</tbody>
+</table>
+<p>Click <strong>Replace All</strong>.</p>
+<p><strong>Step A3: Check the abbreviations.</strong>
+Open <code>tools/glossary.py</code> and check the full names of the OD Dept/Units. <strong>OMQI</strong> has no expansion yet, so add its full name if you
+want one. Then run <code>python tools/build_site_docs.py</code> so the Abbreviations tab updates (see Part B for running Python).</p>
+<p><strong>Step A4: Create the repository.</strong>
+On GitHub, click <strong>+ → New repository</strong>. Settings:</p>
+<ul>
+<li>Repository name: <code>bi-portfolio</code></li>
+<li>Visibility: <strong>Public</strong> (GitHub Pages is free for public repositories)</li>
+<li>Do <strong>not</strong> tick &quot;Add a README&quot; (the portfolio already has one)</li>
+</ul>
+<p>Click <strong>Create repository</strong>.</p>
+<p><strong>Step A5: Upload the files. Choose one route.</strong></p>
+<p><em>Route 1, no Git (easiest):</em> on the new empty repository page, click <strong>uploading an existing file</strong>.
+Open the <code>bi-portfolio</code> folder, select <strong>everything inside it</strong> (not the folder itself), and drag it into the browser.
+Wait until all files are listed, then click <strong>Commit changes</strong>.
+Check that <code>README.md</code>, <code>docs/</code>, <code>projects/</code> and <code>.github/</code> are at the top level of the repository.</p>
+<blockquote>
+<p>If the <code>.github</code> folder does not upload (some browsers hide folders that start with a dot), create it on
+GitHub instead: <strong>Add file → Create new file</strong>, type <code>.github/workflows/ci.yml</code> as the name, and paste the
+contents of that file from your computer.</p>
+</blockquote>
+<p><em>Route 2, Git command line:</em> open a terminal inside the <code>bi-portfolio</code> folder and run:</p>
+<pre><code class="language-bash">git init -b main
+git add .
+git commit -m &quot;BI portfolio: ISMS compliance, IAM access controls, refresh ops, OD budget&quot;
+git remote add origin https://github.com/&lt;username&gt;/bi-portfolio.git
+git push -u origin main
+</code></pre>
+<p><strong>Step A6: Turn on GitHub Pages.</strong>
+In the repository: <strong>Settings → Pages</strong>. Under <em>Build and deployment</em> choose <strong>Deploy from a branch</strong>, Branch <strong>main</strong>,
+folder <strong>/docs</strong>, then <strong>Save</strong>. After 1–2 minutes the site appears at <code>https://&lt;username&gt;.github.io/bi-portfolio/</code>.</p>
+<p><strong>Step A7: Check that the automated build is green.</strong>
+Open the <strong>Actions</strong> tab. The workflow <strong>build-and-reconcile</strong> should show a green tick ✓. It rebuilds all data
+and runs the reconciliation tests on every push. The badge at the top of the README shows the same status.</p>
+<p><strong>Step A8: Make the repository easy to find.</strong></p>
+<ul>
+<li>On your GitHub profile, click <strong>Customize your pins</strong> and pin <code>bi-portfolio</code>.</li>
+<li>In the repository's <strong>About</strong> box (gear icon), add the website link and topics: <code>business-intelligence</code>,
+<code>iso27001</code>, <code>isms</code>, <code>iam</code>, <code>microstrategy</code>, <code>sql</code>, <code>python</code>, <code>dashboard</code>.</li>
+</ul>
+<p><strong>Step A9: Add the link to your CV and LinkedIn.</strong></p>
+<ul>
+<li>CV header: <code>Portfolio: &lt;username&gt;.github.io/bi-portfolio</code></li>
+<li>LinkedIn: <strong>Featured → Add → Link</strong>, using the website address.</li>
+</ul>
+<p><strong>Step A10: Final check on a phone.</strong>
+Open the website on your phone and click every tab. Interviewers often open links on mobile.</p>
+<hr />
+<h2 id="part-b-run-it-on-your-own-laptop">Part B: Run it on your own laptop</h2>
+<p><strong>Step B1: Install Python 3.10 or newer.</strong>
+Download it from python.org. On Windows, tick <strong>&quot;Add python.exe to PATH&quot;</strong> in the installer.
+Check by typing <code>python --version</code> in a terminal.</p>
+<p><strong>Step B2: Open a terminal in the portfolio folder.</strong>
+In File Explorer, open the <code>bi-portfolio</code> folder, click the address bar, type <code>cmd</code> and press Enter.</p>
+<p><strong>Step B3: Build everything.</strong></p>
+<pre><code class="language-bash">python run_all.py
+</code></pre>
+<p>This runs, in order: generate synthetic data → data-quality gate → build SQL models → publish dashboard data and
+reports → reconciliation tests. It takes about 5 seconds and needs <strong>no extra installs</strong>.
+The last line should read <code>OK</code>.</p>
+<p><strong>Step B4: Open the dashboards.</strong>
+Double-click <code>docs/index.html</code>. It opens in your browser from your own disk, so no internet or server is needed.</p>
+<p><strong>Step B5: Read the generated reports</strong> (they open in VS Code or on GitHub):</p>
+<table class="data">
+<thead>
+<tr>
+  <th>Report</th>
+  <th>Location</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>ISMS Management Review pack</td>
+  <td><code>projects/01-isms-compliance-mi/reports/</code></td>
+</tr>
+<tr>
+  <td>IAM Access Controls MI pack</td>
+  <td><code>projects/02-iam-access-controls-mi/reports/</code></td>
+</tr>
+<tr>
+  <td>BI Refresh health report</td>
+  <td><code>projects/03-bi-refresh-ops-monitor/reports/</code></td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="part-c-how-to-use-each-dashboard-tab">Part C: How to use each dashboard tab</h2>
+<p><strong>Things that work the same on every tab:</strong></p>
+<ul>
+<li><strong>Dept/Unit filter</strong> (top right): filters the page to one OD Dept/Unit (GM-OD, OPERA, OSH, ICTD, CCU, EMDU, AMU, PMU, OMQI, STU).</li>
+<li><strong>Hover</strong> over any bar or line to see exact values. With a keyboard, press <strong>Tab</strong> to reach a chart and use the <strong>← →</strong> keys on line charts.</li>
+<li><strong>Table</strong> button on each chart: switches the chart to a data table, for exact numbers and accessibility.</li>
+<li><strong>◐ Theme</strong>: switches between light and dark mode.</li>
+<li><strong>RAG:</strong> 🟢 Green = on target · 🟠 Amber = within tolerance · 🔴 Red = off target. Each KPI tile prints its own thresholds.</li>
+</ul>
+<h3 id="tab-1-overview">Tab 1: Overview</h3>
+<p>Your profile, the four projects, and a table that maps each requirement of the target role to where it is shown.</p>
+<h3 id="tab-2-isms-compliance-project-01">Tab 2: ISMS Compliance (Project 01)</h3>
+<p><em>Question it answers: is the ISMS performing, and is the reporting itself on time?</em></p>
+<table class="data">
+<thead>
+<tr>
+  <th>Visual</th>
+  <th>How to read it</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>8 KPI tiles</td>
+  <td>ISMS scorecard: metrics on target, submissions by the 15th, overdue CAPA, CAPA closed on time, unauthorised changes, change success, awareness completion, routine activities on time</td>
+</tr>
+<tr>
+  <td>Security metrics by month</td>
+  <td>One row per metric (SM-01 to SM-08) and one column per month. The coloured dot is the RAG. A <strong>dotted underline</strong> means the owner submitted after the 15th</td>
+</tr>
+<tr>
+  <td>Reporting discipline</td>
+  <td>Two lines: share of metric submissions by the 15th, and share of routine ISMS activities done by their due date. Shows the improvement from July onwards</td>
+</tr>
+<tr>
+  <td>CAPA by Dept/Unit</td>
+  <td>Closed, overdue and open corrective actions per unit</td>
+</tr>
+<tr>
+  <td>Change requests by month</td>
+  <td>Standard, normal and emergency changes. Hover for success rate and unauthorised changes</td>
+</tr>
+<tr>
+  <td>IS awareness by Dept/Unit</td>
+  <td>Completion % of the awareness module (target 90%)</td>
+</tr>
+<tr>
+  <td>Overdue CAPA action list</td>
+  <td>What to escalate, oldest first</td>
+</tr>
+<tr>
+  <td>Metric governance log</td>
+  <td>Why SM-03 is replaced by a supplier-evaluation metric from Dec 2026 (SIRIM OFI on A.5.22)</td>
+</tr>
+<tr>
+  <td>Validation of owner submissions</td>
+  <td>The checks that run before consolidation</td>
+</tr>
+</tbody>
+</table>
+<h3 id="tab-3-iam-access-controls-project-02">Tab 3: IAM Access Controls (Project 02)</h3>
+<p><em>Question it answers: are access controls (A.5.15–A.5.18, A.8.2) working, and which accounts need action?</em>
+KPIs: leaver access removed within 1 day, orphaned accounts, access-request SLA, recertification on time,
+privileged access certified, SoD conflicts. The exception tables show <strong>employee IDs only</strong> (no names).</p>
+<h3 id="tab-4-bi-refresh-ops-project-03">Tab 4: BI Refresh Ops (Project 03)</h3>
+<p><em>Question it answers: at 07:00, did every Intelligent Cube publish by 07:30 with correct data?</em>
+Start with the <strong>Alerts</strong> table (P1 first). The <strong>Cube health</strong> table explains each alert: rows against the
+14-day median (row drift), duration trend, and attempts. The <strong>Manual upload gate</strong> shows a bad file being rejected.</p>
+<h3 id="tab-5-od-budget-initiatives-project-04">Tab 5: OD Budget &amp; Initiatives (Project 04)</h3>
+<p><em>Question it answers: are OD initiatives committing and spending in line with plan?</em>
+Budget vs committed (PO) vs paid per Dept/Unit, variance from planned progress, and the reconciliation of unmapped POs.</p>
+<h3 id="tab-6-abbreviations">Tab 6: Abbreviations</h3>
+<p>Every short form used in the portfolio, grouped by category and searchable. Type in the search box to filter.</p>
+<h3 id="tab-7-guide">Tab 7: Guide</h3>
+<p>This manual.</p>
+<hr />
+<h2 id="part-d-how-to-update-the-portfolio">Part D: How to update the portfolio</h2>
+<p>Always follow the same cycle: <strong>edit → <code>python run_all.py</code> → check <code>OK</code> → open <code>docs/index.html</code> → upload/push.</strong></p>
+<p><strong>D1: Change the reporting date.</strong>
+Each project sets <code>AS_OF</code> at the top of its <code>src/</code> scripts (<code>generate_data.py</code>, <code>build_*.py</code>). Change all of them to the
+same date. For ISMS, also set <code>LATEST_PERIOD</code> in <code>build_isms.py</code> to the latest month whose 15th deadline has passed.</p>
+<p><strong>D2: Add or replace a security metric (ISMS).</strong></p>
+<ol>
+<li>Open <code>projects/01-isms-compliance-mi/src/generate_data.py</code> and find <code>CATALOGUE</code>.</li>
+<li>To <strong>replace</strong> a metric, do not delete it. Set <code>effective_to</code> on the old one and add the new one with <code>effective_from</code>
+(see SM-03 → SM-03R). This keeps history correct.</li>
+<li>Add its monthly values in the <code>base</code> dictionary in the same file (start value and monthly step).</li>
+<li>Add a line to <code>metric_change_log</code> in <code>build_isms.py</code> with the effective month, the change and the reason.</li>
+<li>Update <code>projects/01-isms-compliance-mi/docs/metric_dictionary.md</code>.</li>
+</ol>
+<p><strong>D3: Change a RAG threshold.</strong>
+Edit <code>THRESHOLDS</code> in the project's build script, and the same line in its <code>docs/metric_dictionary.md</code>. The two must match.</p>
+<p><strong>D4: Add or rename a Dept/Unit.</strong>
+Update the unit lists in: <code>01-isms-compliance-mi/src/generate_data.py</code> (<code>UNITS</code>, <code>HEADCOUNT</code>), <code>01-isms-compliance-mi/sql/01_model.sql</code>
+(<code>dim_unit</code>) and <code>03_dq_checks.sql</code> (DQ-08), <code>02-iam-access-controls-mi/src/generate_data.py</code> (<code>BUSINESS_UNITS</code>), and <code>tools/glossary.py</code>.</p>
+<p><strong>D5: Add an abbreviation.</strong>
+Add one line to <code>TERMS</code> in <code>tools/glossary.py</code>, then run <code>python tools/build_site_docs.py</code>.</p>
+<p><strong>D6: Edit this manual.</strong>
+Edit <code>MANUAL.md</code>, then run <code>python tools/build_site_docs.py</code> to regenerate the Guide tab. This step needs the <code>mistune</code> package:
+<code>pip install mistune</code>.</p>
+<p><strong>D7: Publish your changes.</strong>
+Web route: open the changed file on GitHub → pencil icon → paste → <strong>Commit changes</strong>, or drag the changed files into
+<strong>Add file → Upload files</strong>. Git route: <code>git add . &amp;&amp; git commit -m &quot;Update ...&quot; &amp;&amp; git push</code>.
+Then check that the <strong>Actions</strong> tab is green.</p>
+<hr />
+<h2 id="part-e-interview-guide">Part E: Interview guide</h2>
+<p><strong>E1: The 5-minute demo (follow this order).</strong></p>
+<ol>
+<li><strong>Overview tab, 30 seconds.</strong> &quot;I built this around the three parts of the role: IAM reporting, cube refresh operations
+and metrics governance. My edge is that I'm an ISO 27001 Lead Auditor who builds the reporting.&quot;</li>
+<li><strong>ISMS Compliance tab, 90 seconds.</strong> Point at the metrics heat table and the dotted underlines: &quot;Metric owners submit by the 15th.
+I track both the security result <em>and</em> whether the reporting arrived on time.&quot; Then the governance log: &quot;When SIRIM raised an OFI on supplier review,
+the metric set changed through a versioned catalogue, so history is not rewritten.&quot;</li>
+<li><strong>IAM Access Controls tab, 90 seconds.</strong> Leaver KPI and orphaned-account list: &quot;14 accounts are still active after the person left.
+Seven are on Tier-1 systems such as ADAM and the Financing &amp; Collection System, so those are escalated first.
+IDs only, no names, because of PII minimisation.&quot;</li>
+<li><strong>BI Refresh Ops tab, 60 seconds.</strong> The P1 row-drift alert: &quot;The cube said SUCCESS but loaded 41% of its rows. Without this check, orphaned
+accounts would have looked like they disappeared. I treat that as a failure.&quot;</li>
+<li><strong>Close, 30 seconds.</strong> Open <code>tests/test_pipelines.py</code> on GitHub: &quot;Every headline number is recalculated a second way. If the two disagree, the build fails.&quot;</li>
+</ol>
+<p><strong>E2: Likely questions and how to answer them.</strong></p>
+<table class="data">
+<thead>
+<tr>
+  <th>Question</th>
+  <th>Suggested answer</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Have you used MicroStrategy?</td>
+  <td>Be honest: &quot;Not in production yet. I've designed the schema objects, metrics and cubes for this portfolio (<code>semantic_layer.md</code>), and I've built the same pattern in Power BI and Power Query at work, so I can be productive in MSTR quickly.&quot;</td>
+</tr>
+<tr>
+  <td>What would you do if a cube refresh fails at 06:30?</td>
+  <td>Follow <code>runbook.md</code>: check the error code, hold the dashboard if it is a P1, fix the cause, re-publish, send the resolution notice, log the time to recover.</td>
+</tr>
+<tr>
+  <td>How do you make sure the numbers are right?</td>
+  <td>DQ gate before publish, one definition per metric, independent reconciliation tests, and row-count drift checks on each refresh.</td>
+</tr>
+<tr>
+  <td>What is an orphaned account and why does it matter?</td>
+  <td>Access that is still active after the person has left. It is an ISO 27001 A.5.18 failure and a common audit finding.</td>
+</tr>
+<tr>
+  <td>How do you handle late or wrong data from owners?</td>
+  <td>A single-source workbook with a deadline (the 15th), automatic validation (duplicates, out-of-range values, missing owner), quarantine and a resubmission request. Timeliness is reported as its own KPI.</td>
+</tr>
+<tr>
+  <td>Why is your data synthetic?</td>
+  <td>Confidentiality: I never publish employer data. The structure matches real work, and the values are generated by seeded scripts.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>E3: What to prepare.</strong></p>
+<ul>
+<li>The website open on your laptop <strong>and</strong> your phone (in case of no screen-share).</li>
+<li>The ISMS Management Review pack open in a second tab.</li>
+<li>One real example from your current role, told without confidential details (e.g. how you moved ISMS reporting to a single monthly source).</li>
+</ul>
+<hr />
+<h2 id="part-f-data-confidentiality-guidelines">Part F: Data confidentiality guidelines</h2>
+<ol>
+<li><strong>Only synthetic data goes into this repository.</strong> Never upload real ADAM exports, budget files, audit reports, CAPA registers or ISMS records.</li>
+<li><strong>No people.</strong> No staff names, superiors, auditors or consultants. Exception lists use generated IDs.</li>
+<li><strong>No vendors or real PO numbers.</strong> Use generic vendors (&quot;Vendor A Sdn Bhd&quot;) and generated numbers.</li>
+<li><strong>Unit codes and system names</strong> (OD Dept/Unit codes, ADAM, e-ORI) are used because they help explain the context. If you are unsure whether
+your employer is comfortable with this, ask your superior, or rename them in <code>tools/glossary.py</code> and the generators.</li>
+<li><strong>Keep the &quot;Synthetic data&quot; badges</strong> on every page and the note at the bottom of the README.</li>
+<li><strong>Never commit passwords or keys.</strong> The MicroStrategy adapter reads credentials from environment variables only.</li>
+</ol>
+<hr />
+<h2 id="part-g-troubleshooting">Part G: Troubleshooting</h2>
+<table class="data">
+<thead>
+<tr>
+  <th>Problem</th>
+  <th>Fix</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><code>python</code> is not recognised</td>
+  <td>Reinstall Python and tick &quot;Add to PATH&quot;, or use <code>py run_all.py</code> on Windows</td>
+</tr>
+<tr>
+  <td>A dashboard page is blank</td>
+  <td>Run <code>python run_all.py</code> first. The pages read <code>docs/data/*.js</code>, which the build creates</td>
+</tr>
+<tr>
+  <td>GitHub Pages shows 404</td>
+  <td>Check Settings → Pages uses branch <code>main</code>, folder <code>/docs</code>. Wait 2 minutes and refresh</td>
+</tr>
+<tr>
+  <td>Actions tab shows a red ✗</td>
+  <td>Open the failed run and read the last lines. Usually a reconciliation test caught a number that changed. Run <code>python run_all.py</code> locally to see the same message</td>
+</tr>
+<tr>
+  <td>Links point to <code>FarisiMdzain</code></td>
+  <td>Repeat Step A2</td>
+</tr>
+<tr>
+  <td>Guide tab did not update after editing <code>MANUAL.md</code></td>
+  <td>Run <code>pip install mistune</code>, then <code>python tools/build_site_docs.py</code></td>
+</tr>
+<tr>
+  <td>Upload limit on the GitHub website</td>
+  <td>Upload in two batches (e.g. <code>docs/</code> first, then the rest)</td>
+</tr>
+</tbody>
+</table>
+
+</article>
+<footer>Generated from <code>MANUAL.md</code> by <code>tools/build_site_docs.py</code>.</footer>
+</main>
+<script src="assets/charts.js"></script>
+<script src="assets/nav.js"></script>
+<script>Kit.initTheme();</script>
+</body>
+</html>

@@ -1,0 +1,10 @@
+metric_id,metric_name,iso_ref,owner_unit,uom,target,amber_threshold,higher_is_better,data_source,effective_from,effective_to
+SM-01,Critical patches applied within 30 days,A.8.8,ICTD,%,95,90,1,Patch management console,2026-01,
+SM-02,Endpoints with active EDR protection,A.8.7,ICTD,%,98,95,1,EDR console / CMDB,2026-01,
+SM-03,Changes implemented with an approved CR,A.8.32,ICTD,%,100,95,1,ServiceNow CHG,2026-01,2026-11
+SM-03R,Critical suppliers evaluated for IS requirements,A.5.22,OPERA,%,100,90,1,Supplier evaluation register,2026-12,
+SM-04,User access reviews completed on time,A.5.18,OPERA,%,95,90,1,OneCert / access review records,2026-01,
+SM-05,Backup restore tests successful,A.8.13,ICTD,%,100,90,1,Backup restore test log,2026-01,
+SM-06,Phishing simulation click rate,A.6.3,OPERA,%,5,10,0,Phishing simulation platform,2026-01,
+SM-07,Security incidents responded to within SLA,A.5.26,ICTD,%,90,80,1,ServiceNow incident,2026-01,
+SM-08,Staff completed IS awareness (YTD),A.6.3,OPERA,%,90,80,1,LMS completion report,2026-01,

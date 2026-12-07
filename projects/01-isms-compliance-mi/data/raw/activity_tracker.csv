@@ -1,0 +1,77 @@
+activity_id,activity,frequency,owner_unit,period,due_date,completed_date
+ACT-001,Collect & validate security metrics (all owners),Monthly,OPERA,2026-01,2026-01-15,2026-01-10
+ACT-002,Collect & validate security metrics (all owners),Monthly,OPERA,2026-02,2026-02-15,2026-02-15
+ACT-003,Collect & validate security metrics (all owners),Monthly,OPERA,2026-03,2026-03-15,2026-04-06
+ACT-004,Collect & validate security metrics (all owners),Monthly,OPERA,2026-04,2026-04-15,2026-04-24
+ACT-005,Collect & validate security metrics (all owners),Monthly,OPERA,2026-05,2026-05-15,2026-05-15
+ACT-006,Collect & validate security metrics (all owners),Monthly,OPERA,2026-06,2026-06-15,2026-06-25
+ACT-007,Collect & validate security metrics (all owners),Monthly,OPERA,2026-07,2026-07-15,2026-07-09
+ACT-008,Collect & validate security metrics (all owners),Monthly,OPERA,2026-08,2026-08-15,2026-08-09
+ACT-009,Collect & validate security metrics (all owners),Monthly,OPERA,2026-09,2026-09-15,2026-09-12
+ACT-010,Collect & validate security metrics (all owners),Monthly,OPERA,2026-10,2026-10-15,2026-10-15
+ACT-011,Collect & validate security metrics (all owners),Monthly,OPERA,2026-11,2026-11-15,2026-11-11
+ACT-012,Update ISMS_Reporting single-source workbook,Monthly,OPERA,2026-01,2026-01-15,2026-01-15
+ACT-013,Update ISMS_Reporting single-source workbook,Monthly,OPERA,2026-02,2026-02-15,2026-02-14
+ACT-014,Update ISMS_Reporting single-source workbook,Monthly,OPERA,2026-03,2026-03-15,
+ACT-015,Update ISMS_Reporting single-source workbook,Monthly,OPERA,2026-04,2026-04-15,2026-04-14
+ACT-016,Update ISMS_Reporting single-source workbook,Monthly,OPERA,2026-05,2026-05-15,2026-05-13
+ACT-017,Update ISMS_Reporting single-source workbook,Monthly,OPERA,2026-06,2026-06-15,
+ACT-018,Update ISMS_Reporting single-source workbook,Monthly,OPERA,2026-07,2026-07-15,2026-07-13
+ACT-019,Update ISMS_Reporting single-source workbook,Monthly,OPERA,2026-08,2026-08-15,2026-08-11
+ACT-020,Update ISMS_Reporting single-source workbook,Monthly,OPERA,2026-09,2026-09-15,2026-09-13
+ACT-021,Update ISMS_Reporting single-source workbook,Monthly,OPERA,2026-10,2026-10-15,2026-10-12
+ACT-022,Update ISMS_Reporting single-source workbook,Monthly,OPERA,2026-11,2026-11-15,2026-11-11
+ACT-023,Publish InfoSecure Bulletin,Monthly,OPERA,2026-01,2026-01-25,
+ACT-024,Publish InfoSecure Bulletin,Monthly,OPERA,2026-02,2026-02-25,2026-02-21
+ACT-025,Publish InfoSecure Bulletin,Monthly,OPERA,2026-03,2026-03-25,2026-03-21
+ACT-026,Publish InfoSecure Bulletin,Monthly,OPERA,2026-04,2026-04-25,2026-04-22
+ACT-027,Publish InfoSecure Bulletin,Monthly,OPERA,2026-05,2026-05-25,2026-06-07
+ACT-028,Publish InfoSecure Bulletin,Monthly,OPERA,2026-06,2026-06-25,2026-06-27
+ACT-029,Publish InfoSecure Bulletin,Monthly,OPERA,2026-07,2026-07-25,2026-08-18
+ACT-030,Publish InfoSecure Bulletin,Monthly,OPERA,2026-08,2026-08-25,2026-08-20
+ACT-031,Publish InfoSecure Bulletin,Monthly,OPERA,2026-09,2026-09-25,2026-10-04
+ACT-032,Publish InfoSecure Bulletin,Monthly,OPERA,2026-10,2026-10-25,2026-10-21
+ACT-033,Publish InfoSecure Bulletin,Monthly,OPERA,2026-11,2026-11-25,2026-11-22
+ACT-034,CAPA follow-up with action owners,Monthly,OMQI,2026-01,2026-01-20,
+ACT-035,CAPA follow-up with action owners,Monthly,OMQI,2026-02,2026-02-20,2026-02-16
+ACT-036,CAPA follow-up with action owners,Monthly,OMQI,2026-03,2026-03-20,2026-04-12
+ACT-037,CAPA follow-up with action owners,Monthly,OMQI,2026-04,2026-04-20,2026-04-14
+ACT-038,CAPA follow-up with action owners,Monthly,OMQI,2026-05,2026-05-20,2026-05-27
+ACT-039,CAPA follow-up with action owners,Monthly,OMQI,2026-06,2026-06-20,
+ACT-040,CAPA follow-up with action owners,Monthly,OMQI,2026-07,2026-07-20,2026-07-15
+ACT-041,CAPA follow-up with action owners,Monthly,OMQI,2026-08,2026-08-20,2026-08-16
+ACT-042,CAPA follow-up with action owners,Monthly,OMQI,2026-09,2026-09-20,2026-09-14
+ACT-043,CAPA follow-up with action owners,Monthly,OMQI,2026-10,2026-10-20,2026-10-20
+ACT-044,CAPA follow-up with action owners,Monthly,OMQI,2026-11,2026-11-20,2026-11-16
+ACT-045,Review emergency & failed change requests,Monthly,ICTD,2026-01,2026-01-10,2026-01-05
+ACT-046,Review emergency & failed change requests,Monthly,ICTD,2026-02,2026-02-10,2026-03-05
+ACT-047,Review emergency & failed change requests,Monthly,ICTD,2026-03,2026-03-10,2026-03-06
+ACT-048,Review emergency & failed change requests,Monthly,ICTD,2026-04,2026-04-10,2026-04-14
+ACT-049,Review emergency & failed change requests,Monthly,ICTD,2026-05,2026-05-10,2026-05-05
+ACT-050,Review emergency & failed change requests,Monthly,ICTD,2026-06,2026-06-10,2026-06-23
+ACT-051,Review emergency & failed change requests,Monthly,ICTD,2026-07,2026-07-10,2026-07-10
+ACT-052,Review emergency & failed change requests,Monthly,ICTD,2026-08,2026-08-10,2026-08-07
+ACT-053,Review emergency & failed change requests,Monthly,ICTD,2026-09,2026-09-10,2026-09-10
+ACT-054,Review emergency & failed change requests,Monthly,ICTD,2026-10,2026-10-10,2026-10-05
+ACT-055,Review emergency & failed change requests,Monthly,ICTD,2026-11,2026-11-10,2026-11-09
+ACT-056,Privileged access log review,Monthly,ICTD,2026-01,2026-01-10,
+ACT-057,Privileged access log review,Monthly,ICTD,2026-02,2026-02-10,2026-02-12
+ACT-058,Privileged access log review,Monthly,ICTD,2026-03,2026-03-10,2026-03-09
+ACT-059,Privileged access log review,Monthly,ICTD,2026-04,2026-04-10,2026-04-10
+ACT-060,Privileged access log review,Monthly,ICTD,2026-05,2026-05-10,2026-05-08
+ACT-061,Privileged access log review,Monthly,ICTD,2026-06,2026-06-10,2026-06-04
+ACT-062,Privileged access log review,Monthly,ICTD,2026-07,2026-07-10,2026-07-18
+ACT-063,Privileged access log review,Monthly,ICTD,2026-08,2026-08-10,2026-08-10
+ACT-064,Privileged access log review,Monthly,ICTD,2026-09,2026-09-10,2026-09-10
+ACT-065,Privileged access log review,Monthly,ICTD,2026-10,2026-10-10,2026-10-06
+ACT-066,Privileged access log review,Monthly,ICTD,2026-11,2026-11-10,2026-11-04
+ACT-067,Risk register & treatment plan review,Quarterly,OPERA,2026-03,2026-03-28,2026-03-24
+ACT-068,Risk register & treatment plan review,Quarterly,OPERA,2026-06,2026-06-28,2026-06-26
+ACT-069,Risk register & treatment plan review,Quarterly,OPERA,2026-09,2026-09-28,2026-10-16
+ACT-070,Supplier IS evaluation (critical suppliers),Quarterly,OPERA,2026-03,2026-03-28,2026-03-28
+ACT-071,Supplier IS evaluation (critical suppliers),Quarterly,OPERA,2026-06,2026-06-28,2026-07-07
+ACT-072,Supplier IS evaluation (critical suppliers),Quarterly,OPERA,2026-09,2026-09-28,2026-09-26
+ACT-073,BCM / DR test evidence filing,Quarterly,ICTD,2026-03,2026-03-28,
+ACT-074,BCM / DR test evidence filing,Quarterly,ICTD,2026-06,2026-06-28,2026-06-28
+ACT-075,BCM / DR test evidence filing,Quarterly,ICTD,2026-09,2026-09-28,2026-09-22
+ACT-076,ISMS Management Review pack,Half-yearly,OPERA,2026-06,2026-06-28,

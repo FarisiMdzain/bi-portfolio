@@ -1,0 +1,18 @@
+{
+  "name": "SoD Rulebook",
+  "version": "1.2",
+  "owner": "OPERA (ISMS)",
+  "target_cube": "IC_SoD_Rulebook",
+  "columns": {
+    "rule_id":  {"required": true, "pattern": "SOD-\\d{2}"},
+    "app_name": {"required": true, "allowed": ["ADAM Procurement", "Finance & General Ledger", "Asset & Facilities Management", "Financing & Collection System"]},
+    "role_a":   {"required": true},
+    "role_b":   {"required": true},
+    "risk":     {"required": true},
+    "risk_rating": {"required": true, "allowed": ["High", "Medium", "Low"]}
+  },
+  "unique_key": ["rule_id"],
+  "min_rows": 1,
+  "max_row_change_pct": 50,
+  "allow_extra_columns": false
+}
